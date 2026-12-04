@@ -19830,11 +19830,16 @@
               "sviluppo": 160.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2533.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/sella-prima-torre-freccia/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Sella-PrimaTorre-viaFreccia/404/",
                   "siteName": null
                 }
               ]
@@ -20155,34 +20160,6 @@
                 {
                   "provider": "onice",
                   "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=3&id=68",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.509175,
-          "lon": 11.7582768
-        },
-        {
-          "nome": "Prima Torre del Sella",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-climbing:0695",
-              "nome": "via Freccia (sperone sud-est)",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "IV",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2533.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Sella-PrimaTorre-viaFreccia/404/",
                   "siteName": null
                 }
               ]

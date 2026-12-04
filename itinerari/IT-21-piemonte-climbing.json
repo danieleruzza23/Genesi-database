@@ -1928,25 +1928,6 @@
               ]
             },
             {
-              "id": "IT-21:routes:routes-climbing:0070",
-              "nome": "Voie Bonino - Perino - Girodo",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "D+",
-              "spittatura": "P1+",
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2402,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/917651",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "IT-21:routes:routes-climbing:0071",
               "nome": "Voie Motti",
               "gradoObbligatorio": null,
@@ -2404,16 +2385,21 @@
               "nome": "Via Bonino-Perino-Girodo",
               "gradoObbligatorio": "5a",
               "gradoMassimo": "6a",
-              "spittatura": null,
+              "spittatura": "P1+",
               "tiri": null,
               "sviluppo": 400.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2402,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/provenzale-rocca-via-bonino-perino-girodo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/917651",
                   "siteName": null
                 }
               ]
@@ -34087,11 +34073,16 @@
               "sviluppo": 250.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 3360.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/tribolazione-becco-meridionale-della-grassi-re/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Tribolazione-GrassiRe/273/",
                   "siteName": null
                 }
               ]
@@ -34570,34 +34561,6 @@
           ],
           "lat": 45.51018,
           "lon": 7.37188
-        },
-        {
-          "nome": "Becco Meridionale della Tribolazione",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-21:routes:routes-climbing:1239",
-              "nome": "via Grassi-Re (parete SE, settore di sinistra)",
-              "gradoObbligatorio": "VI/A0",
-              "gradoMassimo": "6a/6a+",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3360.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Tribolazione-GrassiRe/273/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.49948907,
-          "lon": 7.336120605
         },
         {
           "nome": "Becco Meridionale della Tribolazione",

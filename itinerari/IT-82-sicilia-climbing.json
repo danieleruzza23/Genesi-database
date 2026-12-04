@@ -472,25 +472,6 @@
                   "siteName": null
                 }
               ]
-            },
-            {
-              "id": "IT-82:routes:routes-climbing:0016",
-              "nome": "L' abito non fa il monaco",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "TD+",
-              "spittatura": "P1+",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 225,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1260527",
-                  "siteName": null
-                }
-              ]
             }
           ],
           "lat": 38.16918161,
@@ -570,16 +551,21 @@
               "nome": "Abito non fa il Monaco",
               "gradoObbligatorio": "6a+",
               "gradoMassimo": "6b",
-              "spittatura": null,
+              "spittatura": "P1+",
               "tiri": null,
               "sviluppo": 230.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 225,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/monaco-pizzo-abito-non-fa-il-monaco/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1260527",
                   "siteName": null
                 }
               ]

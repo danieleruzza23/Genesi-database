@@ -2381,15 +2381,20 @@
               "gradoObbligatorio": "5c",
               "gradoMassimo": "6a+",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 5,
               "sviluppo": 130.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1179.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/zucco-teral-via-miro/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Grigna-Teral-viaMiro/115/",
                   "siteName": null
                 }
               ]
@@ -3273,11 +3278,16 @@
               "sviluppo": 140.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1743.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/cinquantenario-torrione-fantasma-della-liberta/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Grigna-Cinquantenario-viaFantasmaLiberta/86/",
                   "siteName": null
                 }
               ]
@@ -4012,34 +4022,6 @@
           "lon": 9.384595862
         },
         {
-          "nome": "Torrione del Cinquantenario",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-climbing:0148",
-              "nome": "via Il fantasma della libertà (parete SSW)",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "6a+ e A0",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1743.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Grigna-Cinquantenario-viaFantasmaLiberta/86/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.91768715,
-          "lon": 9.384595862
-        },
-        {
           "nome": "Torrione Fiorelli",
           "disciplina": "climbing",
           "esposizione": "s",
@@ -4115,34 +4097,6 @@
                 {
                   "provider": "guidodellatorre",
                   "url": "https://www.scuolaguidodellatorre.it/relazioni/Grigna-Ratti-viaScudo/131/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.91768715,
-          "lon": 9.384595862
-        },
-        {
-          "nome": "Zucco di Teral",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-climbing:0152",
-              "nome": "via del Miro (parete sw)",
-              "gradoObbligatorio": "6a obb.",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1179.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Grigna-Teral-viaMiro/115/",
                   "siteName": null
                 }
               ]
@@ -12974,11 +12928,16 @@
               "sviluppo": 240.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1029.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/medale-corna-di-breakdance/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaBreakdance/42/",
                   "siteName": null
                 }
               ]
@@ -13054,15 +13013,25 @@
               "gradoObbligatorio": "6a",
               "gradoMassimo": "6a",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 12,
               "sviluppo": 400.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1029.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/medale-corna-di-formica/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaFormica/416/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=3&id=37",
                   "siteName": null
                 }
               ]
@@ -13236,7 +13205,7 @@
               "sviluppo": 335.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1029.0,
               "links": [
                 {
                   "provider": "gulliver",
@@ -13246,6 +13215,11 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1433793",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaRachelDavide/150/",
                   "siteName": null
                 }
               ]
@@ -13380,95 +13354,6 @@
           ],
           "lat": 45.873017,
           "lon": 9.384276
-        },
-        {
-          "nome": "Corna di Medale",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-climbing:0465",
-              "nome": "via Breakdance (pilastro SSE)",
-              "gradoObbligatorio": "7b",
-              "gradoMassimo": "6a+ e A0",
-              "spittatura": null,
-              "tiri": 8,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1029.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaBreakdance/42/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.8760269,
-          "lon": 9.39502716
-        },
-        {
-          "nome": "Corna di Medale",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-climbing:0466",
-              "nome": "via Formica (con uscita su via dell'Anniversario)",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "VI+ e A1",
-              "spittatura": null,
-              "tiri": 12,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1029.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaFormica/416/",
-                  "siteName": null
-                },
-                {
-                  "provider": "onice",
-                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=3&id=37",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.8760269,
-          "lon": 9.39502716
-        },
-        {
-          "nome": "Corna di Medale",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-climbing:0467",
-              "nome": "via Rachel e Davide (con uscita Gogna)",
-              "gradoObbligatorio": "VII- e A0",
-              "gradoMassimo": "VIII-",
-              "spittatura": null,
-              "tiri": 12,
-              "sviluppo": 335.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1029.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Medale-viaRachelDavide/150/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.8760269,
-          "lon": 9.39502716
         },
         {
           "nome": "Monte San Martino",

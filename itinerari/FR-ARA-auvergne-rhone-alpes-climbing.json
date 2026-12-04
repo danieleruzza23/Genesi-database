@@ -2114,16 +2114,21 @@
               "nome": "Via Gervasutti",
               "gradoObbligatorio": "5c",
               "gradoMassimo": "6a+",
-              "spittatura": null,
+              "spittatura": "P2",
               "tiri": null,
               "sviluppo": 250.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 3535,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-via-gervasutti/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/544605",
                   "siteName": null
                 }
               ]
@@ -2223,25 +2228,6 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-police-des-glaciers/",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "FR-ARA:routes:routes-climbing:0079",
-              "nome": "Voie Gervasutti",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "TD+",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3535,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/544605",
                   "siteName": null
                 }
               ]

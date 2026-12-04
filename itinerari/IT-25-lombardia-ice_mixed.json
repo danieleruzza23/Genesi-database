@@ -4265,54 +4265,6 @@
                   "siteName": null
                 }
               ]
-            },
-            {
-              "id": "IT-25:routes:routes-ice_mixed:0308",
-              "nome": "cascata Ghiaccio Bollente",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "3+/II",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 230.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1300.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Masino-cascataGhiaccioBollente/503/",
-                  "siteName": null
-                },
-                {
-                  "provider": "onice",
-                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=151",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "IT-25:routes:routes-ice_mixed:0309",
-              "nome": "cascata Merdarola",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "4/III",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1300.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Masino-cascataMerdarola/504/",
-                  "siteName": null
-                },
-                {
-                  "provider": "onice",
-                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=157",
-                  "siteName": null
-                }
-              ]
             }
           ],
           "lat": 46.26406197409991,
@@ -4460,15 +4412,25 @@
               "gradoObbligatorio": "III",
               "gradoMassimo": "3+",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 7,
               "sviluppo": 300.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1300.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/merdarola-cascata/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Masino-cascataMerdarola/504/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=157",
                   "siteName": null
                 }
               ]
@@ -4689,15 +4651,25 @@
               "gradoObbligatorio": "II",
               "gradoMassimo": "3+",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 4,
               "sviluppo": 150.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1300.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/ghiaccio-bollente-cascata-2/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Masino-cascataGhiaccioBollente/503/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=151",
                   "siteName": null
                 }
               ]

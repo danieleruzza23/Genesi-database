@@ -3765,7 +3765,7 @@
               "nome": "Italia Liberata",
               "gradoObbligatorio": "5a",
               "gradoMassimo": "5c",
-              "spittatura": null,
+              "spittatura": "P1",
               "tiri": null,
               "sviluppo": 110.0,
               "lunghezzaKm": null,
@@ -3775,6 +3775,11 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-italia-liberata/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1829802",
                   "siteName": null
                 }
               ]
@@ -3902,25 +3907,6 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-kill-bill/",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "IT-88:routes:routes-climbing:0144",
-              "nome": "L'italia liberata",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "D+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1829802",
                   "siteName": null
                 }
               ]

@@ -5168,11 +5168,11 @@
               "gradoObbligatorio": "III",
               "gradoMassimo": "5",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 3,
               "sviluppo": 120.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1950.0,
               "links": [
                 {
                   "provider": "gulliver",
@@ -5182,6 +5182,11 @@
                 {
                   "provider": "onice",
                   "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=83",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataMistiria/519/",
                   "siteName": null
                 }
               ]
@@ -5608,11 +5613,11 @@
               "gradoObbligatorio": "III",
               "gradoMassimo": "6",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 6,
               "sviluppo": 220.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2050.0,
               "links": [
                 {
                   "provider": "gulliver",
@@ -5622,6 +5627,11 @@
                 {
                   "provider": "onice",
                   "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=93",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataRepentanceSuper/19/",
                   "siteName": null
                 }
               ]
@@ -5641,11 +5651,11 @@
               "gradoObbligatorio": "II",
               "gradoMassimo": "4",
               "spittatura": null,
-              "tiri": null,
+              "tiri": 3,
               "sviluppo": 200.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2050.0,
               "links": [
                 {
                   "provider": "gulliver",
@@ -5655,6 +5665,11 @@
                 {
                   "provider": "onice",
                   "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=99",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataMondayMoney/15/",
                   "siteName": null
                 }
               ]
@@ -5873,90 +5888,6 @@
           ],
           "lat": 45.577290955118066,
           "lon": 7.3872884282133855
-        },
-        {
-          "nome": "Valnontey",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-ice_mixed:0207",
-              "nome": "cascata Mistiria",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "4+ o 5-/III",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1950.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataMistiria/519/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.56893745755761,
-          "lon": 7.327769278483194
-        },
-        {
-          "nome": "Valnontey",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-ice_mixed:0208",
-              "nome": "cascata Monday Money",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "4+/IV",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 115.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2050.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataMondayMoney/15/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.56893745755761,
-          "lon": 7.327769278483194
-        },
-        {
-          "nome": "Valnontey",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-ice_mixed:0209",
-              "nome": "cascata Repentance Super",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "5+/III",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2050.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Valnontey-cascataRepentanceSuper/19/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.56893745755761,
-          "lon": 7.327769278483194
         },
         {
           "nome": "Valnontey",
