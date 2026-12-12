@@ -1,8 +1,40 @@
 {
   "formato": "4monkeys-itinerari",
   "versione": 1,
-  "esportato": "2026-12-10T19:28:53.294319+00:00",
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
   "luoghi": [
+    {
+      "nome": "Bludenz",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Schesaplana",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0016",
+              "nome": "Schesaplana",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/schesaplana-bergtour-raetikon_337.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "nome": "Braunarlspitze",
       "paese": "AT",
@@ -164,6 +196,64 @@
       ]
     },
     {
+      "nome": "Montafon",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Drusenfluh-Rundtour - Drusentor",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0017",
+              "nome": "Drusenfluh-Rundtour - Drusentor",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 930.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/drusenfluh-rundwanderung-bergtour-drusentor_1992.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Geißspitze - Rundtour",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0018",
+              "nome": "Geißspitze - Rundtour",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 710.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/geissspitze-bergtour-raetikon-montafon_2021.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Muttjöchle",
       "paese": "AT",
       "pareti": [
@@ -277,6 +367,116 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1531325",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "St. Antönien",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Chrüz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0019",
+              "nome": "Chrüz",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/chruez-bergwanderung_442.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Eggberg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0020",
+              "nome": "Eggberg",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 550.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/eggberg-bergwanderung_444.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Hasenflüeli",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0021",
+              "nome": "Hasenflüeli",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/hasenflueeli-bergtour-st-antnien_441.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Sulzfluh",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-hiking:0022",
+              "nome": "Sulzfluh",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1050.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/sulzfluh-bergtour_438.html",
                   "siteName": null
                 }
               ]

@@ -1,7 +1,7 @@
 {
   "formato": "4monkeys-itinerari",
   "versione": 1,
-  "esportato": "2026-12-10T19:28:53.294319+00:00",
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
   "luoghi": [
     {
       "nome": "Bleis Muntaneala",
@@ -3918,6 +3918,64 @@
       ]
     },
     {
+      "nome": "Oberengadin",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Munt Pers",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-GR:routes:routes-hiking:0247",
+              "nome": "Munt Pers",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 950.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/munt-pers-bergtour-engadin_611.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Piz Languard",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-GR:routes:routes-hiking:0248",
+              "nome": "Piz Languard",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-languard-bergtour-engadin_607.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Parpaner Rothorn",
       "paese": "CH",
       "pareti": [
@@ -7197,6 +7255,90 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/48640",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Unterengadin",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Mot dal Gajer",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-GR:routes:routes-hiking:0249",
+              "nome": "Mot dal Gajer",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/mot-dal-gajer-bergtour-scuol_241.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Piz Lischana - Uina Schlucht",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-GR:routes:routes-hiking:0250",
+              "nome": "Piz Lischana - Uina Schlucht",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-lischana-bergtour-uina-schlucht_523.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Piz d'Immez",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-GR:routes:routes-hiking:0251",
+              "nome": "Piz d'Immez",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-dimmez-bergtour-engadin_240.html",
                   "siteName": null
                 }
               ]

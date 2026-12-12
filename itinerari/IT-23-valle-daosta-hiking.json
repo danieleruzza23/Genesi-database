@@ -1,7 +1,7 @@
 {
   "formato": "4monkeys-itinerari",
   "versione": 1,
-  "esportato": "2026-12-10T19:28:53.294319+00:00",
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
   "luoghi": [
     {
       "nome": "Aiguille d'Artanavaz",
@@ -5314,11 +5314,16 @@
               "sviluppo": 1500.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 3050.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/montagnaya-punta-di-da-la-ferrera-per-il-colle-di-montagnaya/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/658114",
                   "siteName": null
                 }
               ]
@@ -10924,38 +10929,6 @@
       ]
     },
     {
-      "nome": "Cima Nera",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Cima Nera – Da Cloutraz",
-          "disciplina": "hiking",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-hiking:0383",
-              "nome": "Nord",
-              "gradoObbligatorio": "T3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1641.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2698.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/737742",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Cogne",
       "paese": "IT",
       "pareti": [
@@ -12760,7 +12733,7 @@
               "id": "IT-23:routes:routes-hiking:0448",
               "nome": "Punta Rossa della Grivola, dal Bivacco Gratton",
               "gradoObbligatorio": "F",
-              "gradoMassimo": null,
+              "gradoMassimo": "F",
               "spittatura": null,
               "tiri": null,
               "sviluppo": 2200.0,
@@ -12771,6 +12744,11 @@
                 {
                   "provider": "onice",
                   "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=17",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/56909",
                   "siteName": null
                 }
               ]
@@ -21149,32 +21127,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/56606",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Grivola - Punta Rossa – Dal Bivacco Gratton",
-          "disciplina": "hiking",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-hiking:0744",
-              "nome": "Est",
-              "gradoObbligatorio": "T4",
-              "gradoMassimo": "F",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 2200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3630.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/56909",
                   "siteName": null
                 }
               ]
@@ -30207,11 +30159,16 @@
               "sviluppo": 1670.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2698.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/nera-cima-da-cloutraz/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/737742",
                   "siteName": null
                 }
               ]
@@ -30822,38 +30779,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/184492",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "nome": "Punta Montagnaya",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Punta Montagnaya – da La Ferrera per il Colle di Montagnaya",
-          "disciplina": "hiking",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-23:routes:routes-hiking:1079",
-              "nome": "Nord-ovest",
-              "gradoObbligatorio": "T4",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3050.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/658114",
                   "siteName": null
                 }
               ]

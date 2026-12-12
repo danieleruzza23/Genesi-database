@@ -1,8 +1,40 @@
 {
   "formato": "4monkeys-itinerari",
   "versione": 1,
-  "esportato": "2026-12-10T19:28:53.294319+00:00",
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
   "luoghi": [
+    {
+      "nome": "Ahrntal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Wolfskofel - Wolfeskofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0721",
+              "nome": "Wolfskofel - Wolfeskofel",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/wolfskofel-bergtour-ahrntal_1492.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "nome": "Aldino",
       "paese": "IT",
@@ -66,38 +98,6 @@
       ]
     },
     {
-      "nome": "Almerhorn",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Almerhorn – dal Lago di Anterselva",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-hiking:0003",
-              "nome": "Sud",
-              "gradoObbligatorio": "T4",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1343.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2985.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/664398",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Alpe Pampeago",
       "paese": "IT",
       "pareti": [
@@ -121,6 +121,43 @@
                 {
                   "provider": "onice",
                   "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=70",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/58123",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Alta Badia",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Lavarella",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0722",
+              "nome": "Lavarella",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1330.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/lavarella-bergtour-dolomiten_435.html",
                   "siteName": null
                 }
               ]
@@ -340,6 +377,110 @@
           ],
           "lat": 45.91830848705,
           "lon": 10.887542566166
+        },
+        {
+          "nome": "Cima Baone - La Via del 92° Congresso",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0723",
+              "nome": "Cima Baone - La Via del 92° Congresso",
+              "gradoObbligatorio": "5/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 340.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-baone-la-via-del-92-congresso-klettern-bergtour_1544.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Colodri - Cima Colt",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0724",
+              "nome": "Colodri - Cima Colt",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 450.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/colodri-cima-colt-bergtour-arco_360.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Lago di Tenno",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0725",
+              "nome": "Lago di Tenno",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/lago-di-tenno-wanderung-gardaseeberge_1684.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Stivo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0726",
+              "nome": "Monte Stivo",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 830.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-stivo-bergtour-gardasee_451.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -576,6 +717,38 @@
           ],
           "lat": 46.575847331173,
           "lon": 11.89448465795
+        }
+      ]
+    },
+    {
+      "nome": "Barbian",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Rittner Horn",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0727",
+              "nome": "Rittner Horn",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 650.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/rittner-horn-wanderung-ritten-suedtirol_1806.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -960,6 +1133,43 @@
           ],
           "lat": 46.0531899,
           "lon": 11.4559477
+        }
+      ]
+    },
+    {
+      "nome": "Bozen",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Schlern - Petz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0728",
+              "nome": "Schlern - Petz",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/schlern-petz-westroute-bergtour-voels_361.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/schlern-bergtour-dolomiten-suedtirol-seiser-alm_1586.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1452,6 +1662,101 @@
       ]
     },
     {
+      "nome": "Brentonico",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Altissimo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0729",
+              "nome": "Monte Altissimo",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 900.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-altissimo-bergtour-gardasee_1434.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-altissimo-bergtour-nago-gardasee_1487.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Brixen",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Großer Gabler - Plose",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0730",
+              "nome": "Großer Gabler - Plose",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 720.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/grosser-gabler-plose-suedtirol-bergwanderung_2066.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Peitlerkofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0731",
+              "nome": "Peitlerkofel",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 950.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/peitlerkofel-bergtour-dolomiten_247.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Caldaro/Kaltern",
       "paese": "IT",
       "pareti": [
@@ -1766,11 +2071,16 @@
               "sviluppo": 1700.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 3237.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/sasso-lungo-lenkstein-da-riva-di-tueres/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/794646",
                   "siteName": null
                 }
               ]
@@ -2042,6 +2352,32 @@
           ],
           "lat": 46.458510910033,
           "lon": 11.788142315082
+        },
+        {
+          "nome": "Contrin-Tal Runde",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0732",
+              "nome": "Contrin-Tal Runde",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1050.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/val-contrin-tal-wanderung-dolomiten-canazei_1798.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         },
         {
           "nome": "Fedaia (Lago di) dal Col de Rosc",
@@ -2882,38 +3218,6 @@
       ]
     },
     {
-      "nome": "Cimon del Latemar",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Cimon del Latemar – Ferrata dei Campanili",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-hiking:0097",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2842.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/58123",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Cles",
       "paese": "IT",
       "pareti": [
@@ -3158,6 +3462,147 @@
           ],
           "lat": 46.30071075,
           "lon": 10.97894624
+        }
+      ]
+    },
+    {
+      "nome": "Cortina d'Ampezzo",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Col di Lana",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0733",
+              "nome": "Col di Lana",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 450.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/col-di-lana-bergtour-dolomiten_1794.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Croda da Lago Rundtour",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0734",
+              "nome": "Croda da Lago Rundtour",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/croda-da-lago-bergtour_597.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Pelmo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0735",
+              "nome": "Monte Pelmo",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-pelmo-bergtour-dolomiten_1507.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Seekofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0736",
+              "nome": "Seekofel",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1230.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/seekofel-bergtour-dolomiten_418.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/seekofel-bergtour-pragser-wildsee-dolomiten_1752.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Tofana di Rozes",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0737",
+              "nome": "Tofana di Rozes",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 920.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/tofana-di-rozes-bergwanderung_336.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -3670,6 +4115,38 @@
       ]
     },
     {
+      "nome": "Defereggental",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Lenkstein",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0738",
+              "nome": "Lenkstein",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/lenkstein-bergtour-defereggental_1994.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Dimaro Folgarida",
       "paese": "IT",
       "pareti": [
@@ -3972,6 +4449,38 @@
       ]
     },
     {
+      "nome": "Durnholz",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Jakobsspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0739",
+              "nome": "Jakobsspitze",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/jakobsspitze-bergtour-sarntal-suedtirol_2080.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Falzes/Pfalzen",
       "paese": "IT",
       "pareti": [
@@ -4061,6 +4570,69 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1942701",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Ferrara di Monte Baldo",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Cima Telegrafo (Monte Maggiore)",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0740",
+              "nome": "Cima Telegrafo (Monte Maggiore)",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 950.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-telegrafo-monte-maggiore-bergtour-gardasee_1532.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-telegrafo-bergtour-gardasee_413.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Cima Valdritta",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0741",
+              "nome": "Cima Valdritta",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-valdritta-bergtour-gardasee_1460.html",
                   "siteName": null
                 }
               ]
@@ -5814,6 +6386,148 @@
       ]
     },
     {
+      "nome": "Garda",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "La Rocca",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0742",
+              "nome": "La Rocca",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/la-rocca-bergwanderung-gardasee-bardolino_1537.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Luppia",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0743",
+              "nome": "Monte Luppia",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 320.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-luppia-garda-wanderung_2063.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Gargnano",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Cima Comer",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0744",
+              "nome": "Cima Comer",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 750.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-comer-bergwanderung-gardasee_760.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Castello di Gaino",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0745",
+              "nome": "Monte Castello di Gaino",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 380.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-castello-di-gaino-wanderung-gardasee_1765.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Denervo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0746",
+              "nome": "Monte Denervo",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 490.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-denervo-bergtour-gardasee_1968.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Giustino",
       "paese": "IT",
       "pareti": [
@@ -5903,6 +6617,231 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/794607",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Grödnertal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Große Cirspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0747",
+              "nome": "Große Cirspitze",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 450.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/grosse-cirspitze-bergtour-groedner-joch_542.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Kleine Fermeda",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0748",
+              "nome": "Kleine Fermeda",
+              "gradoObbligatorio": "6/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/kleine-fermeda-normalweg-klettern_1938.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Langkofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0749",
+              "nome": "Langkofel",
+              "gradoObbligatorio": "6/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 750.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/langkofel-bergtour-klettern_1497.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Pic",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0750",
+              "nome": "Monte Pic",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 630.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-pic-bergtour-groednertal_1508.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Piz Boè",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0751",
+              "nome": "Piz Boè",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 920.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-boe-bergtour-dolomiten_1455.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-boe-bergtour-ueberschreitung-sella_437.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Plattkofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0752",
+              "nome": "Plattkofel",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/plattkofel-bergtour-dolomiten_538.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Plattkofel - Oskar Schuster Steig",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0753",
+              "nome": "Plattkofel - Oskar Schuster Steig",
+              "gradoObbligatorio": "5/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/plattkofel-oscar-schuster-klettersteig-bergtour_601.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Gufidaun",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Gufidauner Wasserfall-Wanderung",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0754",
+              "nome": "Gufidauner Wasserfall-Wanderung",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/gufidaun-suedtirol-wasserfall-wanderung_1983.html",
                   "siteName": null
                 }
               ]
@@ -6006,6 +6945,237 @@
           ],
           "lat": 46.14373426,
           "lon": 11.79619109
+        }
+      ]
+    },
+    {
+      "nome": "Jenesien",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Möltner Joch",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0755",
+              "nome": "Möltner Joch",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/moeltner-joch-wanderung-suedtirol-bozen_2056.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Stoanerne Mandln",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0756",
+              "nome": "Stoanerne Mandln",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/stoanerne-mandln-bergtour-suedtirol_1847.html",
+                  "siteName": null
+                },
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/stoanerne-mandln-wanderung-auener-alm-nordroute_2075.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Klausen im Eisacktal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Kassianspitze - Samspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0757",
+              "nome": "Kassianspitze - Samspitze",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 780.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/kassianspitze-samspitze-sarntaler-alpen_2054.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Kassianspitze via Klausener Hütte",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0758",
+              "nome": "Kassianspitze via Klausener Hütte",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/kassianspitze-bergtour-suedtirol_72.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Latzfonser Kreuz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0759",
+              "nome": "Latzfonser Kreuz",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/latzfonser-kreuz-bergtour-eisacktal_73.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Lorenzispitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0760",
+              "nome": "Lorenzispitze",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 940.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/lorenzispitze-bergwanderung-eisacktal_692.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Villandererberg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0761",
+              "nome": "Villandererberg",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 770.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/villandererberg-bergtour-eisacktal-suedtirol_619.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Kolfuschg",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Sassongher",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0762",
+              "nome": "Sassongher",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/sassongher-bergtour_1506.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6136,6 +7306,38 @@
       ]
     },
     {
+      "nome": "Lago di Ledro",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Corno dell Avrinone",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0763",
+              "nome": "Corno dell Avrinone",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 890.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/corno-dell-avrinone-bergtour-gardasee_1554.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Lagundo/Algund",
       "paese": "IT",
       "pareti": [
@@ -6166,6 +7368,38 @@
           ],
           "lat": 46.68312783,
           "lon": 11.09545856
+        }
+      ]
+    },
+    {
+      "nome": "Latzfons",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Königsangerspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0764",
+              "nome": "Königsangerspitze",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 860.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/koenigsangerspitze-bergtour-radlseehuette_248.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -6584,38 +7818,6 @@
       ]
     },
     {
-      "nome": "Lenkstein / Sasso Lungo",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Lenkstein / Sasso Lungo – da Riva di Tures",
-          "disciplina": "hiking",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-hiking:0222",
-              "nome": "Ovest",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1700.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3237.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/794646",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Levico Terme",
       "paese": "IT",
       "pareti": [
@@ -6674,6 +7876,38 @@
           ],
           "lat": 46.04183,
           "lon": 11.31086
+        }
+      ]
+    },
+    {
+      "nome": "Limone sul Garda",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Cima Sospiri",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0765",
+              "nome": "Cima Sospiri",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-sospiri-bergwanderung-gardasee_1681.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -7132,6 +8366,38 @@
       ]
     },
     {
+      "nome": "Meran",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Pfitschkopf",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0766",
+              "nome": "Pfitschkopf",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 820.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/pfitschkopf-bergwanderung-meran_1839.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Merano",
       "paese": "IT",
       "pareti": [
@@ -7256,6 +8522,38 @@
           ],
           "lat": 46.12782037,
           "lon": 11.8049705
+        }
+      ]
+    },
+    {
+      "nome": "Misurina",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Große Zinne",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0767",
+              "nome": "Große Zinne",
+              "gradoObbligatorio": "6/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/grosse-zinne-normalweg-klettern_1750.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -8108,6 +9406,38 @@
       ]
     },
     {
+      "nome": "Mori",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Biaena",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0768",
+              "nome": "Monte Biaena",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 830.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-biaena-bergtour-gardasee_1766.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Moso In Passiria",
       "paese": "IT",
       "pareti": [
@@ -8822,6 +10152,64 @@
       ]
     },
     {
+      "nome": "Passeiertal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Hochwilde",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0769",
+              "nome": "Hochwilde",
+              "gradoObbligatorio": "5/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 610.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/hochwilde-bergtour-oetztaler-alpen_2051.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Hohe Weiße",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0770",
+              "nome": "Hohe Weiße",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/hohe-weisse-bergtour_2052.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Passo Pordoi (parch. Monumento ai caduti)",
       "paese": "IT",
       "pareti": [
@@ -8918,6 +10306,58 @@
           "lon": 10.695398
         },
         {
+          "nome": "Cima Marmotta - Köllkuppe",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0771",
+              "nome": "Cima Marmotta - Köllkuppe",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-marmotta-koellkuppe-bergtour_2027.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Vioz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0772",
+              "nome": "Monte Vioz",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1365.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-vioz-bergtour-peio_2025.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Pian Palù (Lago di) dal Fontanino",
           "disciplina": "hiking",
           "esposizione": "w",
@@ -9000,6 +10440,64 @@
           ],
           "lat": 46.363563460123,
           "lon": 10.675413153815
+        }
+      ]
+    },
+    {
+      "nome": "Penser Joch",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Astenberg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0773",
+              "nome": "Astenberg",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/astenberg-bergwanderung-penser-joch_2076.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Sarner Weißhorn",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0774",
+              "nome": "Sarner Weißhorn",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/sarner-weisshorn-bergtour-penserjoch_694.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -9679,6 +11177,38 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/688535",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Prags",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Dürrenstein",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0775",
+              "nome": "Dürrenstein",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 900.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/duerrenstein-bergtour-pragser-dolomiten_1753.html",
                   "siteName": null
                 }
               ]
@@ -13456,11 +14986,16 @@
               "sviluppo": 1400.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2985.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/almerhorn-dal-lago-di-anterselva/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/664398",
                   "siteName": null
                 }
               ]
@@ -13850,6 +15385,58 @@
           "lon": 10.786152613229
         },
         {
+          "nome": "Cima d Oro",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0776",
+              "nome": "Cima d Oro",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 940.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-doro-bergwanderung-gardasee_731.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Cima della Nara / Cima al Bal",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0777",
+              "nome": "Cima della Nara / Cima al Bal",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 870.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-della-nara-cima-al-bal-bergtour_623.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Dosso della Torta da Malga Trat per la cresta sud",
           "disciplina": "hiking",
           "esposizione": "n",
@@ -13876,6 +15463,84 @@
           ],
           "lat": 45.922484133153,
           "lon": 10.7592228
+        },
+        {
+          "nome": "Mazza di Pichea",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0778",
+              "nome": "Mazza di Pichea",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 840.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/mazza-di-pichea-bergtour-gardasee_1745.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Brione",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0779",
+              "nome": "Monte Brione",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 280.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-brione-riva-del-garda-bergtour_1585.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Misone",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0780",
+              "nome": "Monte Misone",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 860.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-misone-bergtour-trentino_548.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         },
         {
           "nome": "Nara (Cima) da Pregasina, anello delle creste",
@@ -13998,6 +15663,38 @@
           ],
           "lat": 46.7749553,
           "lon": 11.7275315
+        }
+      ]
+    },
+    {
+      "nome": "Rovereto",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Creino",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0781",
+              "nome": "Monte Creino",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 530.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-creino-bergwanderung-gardasee_351.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -15914,6 +17611,238 @@
       ]
     },
     {
+      "nome": "San Vigilio in Enneberg",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Antonispitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0782",
+              "nome": "Antonispitze",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/antonispitze-bergtour_1448.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Col Becchei",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0783",
+              "nome": "Col Becchei",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 750.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/col-becchei-bergtour-fanes_1441.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Fanes-Rundwanderung",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0784",
+              "nome": "Fanes-Rundwanderung",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 450.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/fanes-rundwanderung-bergtour_1493.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Heiligkreuzkofel – Zehnerspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0785",
+              "nome": "Heiligkreuzkofel – Zehnerspitze",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/heiligkreuzkofel-bergtour-fanes_1443.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "San Zeno di Montagna",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Belpo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0786",
+              "nome": "Monte Belpo",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-belpo-bergtour-gardasee_1644.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Sparviero",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0787",
+              "nome": "Monte Sparviero",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 780.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-sparviero-bergtour-gardasee-san-zeno_2067.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sand in Taufers",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Arthur Hartdegen Weg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0788",
+              "nome": "Arthur Hartdegen Weg",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1030.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/arthur-hartdegen-weg-bergwanderung_349.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Sankt Vigil in Enneberg",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Piz da Peres",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0789",
+              "nome": "Piz da Peres",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/piz-da-peres-bergtour-wanderung_2032.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Santa Cristina Valgardena",
       "paese": "IT",
       "pareti": [
@@ -16032,6 +17961,90 @@
       ]
     },
     {
+      "nome": "Sarcatal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Casale",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0790",
+              "nome": "Monte Casale",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 720.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-casale-wanderung-gardaseeberge_2004.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Garzolet - Piccolo Dain",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0791",
+              "nome": "Monte Garzolet - Piccolo Dain",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 810.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-garzolet-bergtour-sarche-gardasee_1604.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Palon",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0792",
+              "nome": "Palon",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 550.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/palon-bergtour-gardaseeberge-drena_1998.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Sarentino",
       "paese": "IT",
       "pareti": [
@@ -16118,6 +18131,116 @@
           ],
           "lat": 46.6695822,
           "lon": 11.3540778
+        }
+      ]
+    },
+    {
+      "nome": "Sarntal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Getrum Kammweg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0793",
+              "nome": "Getrum Kammweg",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/getrum-kammweg-bergtour-sarntaler-alpen_2074.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Großer Mittager",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0794",
+              "nome": "Großer Mittager",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/grosser-mittager-bergtour-sarntaler-alpen_2073.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Kreuzjoch - Karkofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0795",
+              "nome": "Kreuzjoch - Karkofel",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 540.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/kreuzjoch-karkofel-wanderung-sarntal_1975.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Leiterspitz - Radlspitz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0796",
+              "nome": "Leiterspitz - Radlspitz",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/leiterspitz-radlspitz-bergtour-sarntal_1942.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -19084,6 +21207,122 @@
       ]
     },
     {
+      "nome": "Tiers",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Maximilian Klettersteig - Rosszahn - Roterdspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0797",
+              "nome": "Maximilian Klettersteig - Rosszahn - Roterdspitze",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/maximilian-klettersteig-dolomiten_1880.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Tignale",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Dosso Piemp",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0798",
+              "nome": "Dosso Piemp",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 330.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/dosso-piemp-wanderung-tignale-gardasee_1987.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Montecastello di Tignale",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0799",
+              "nome": "Montecastello di Tignale",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/montecastello-wanderung-tignale-gardasee_1926.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Tignale Wasserfall Rundweg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0800",
+              "nome": "Tignale Wasserfall Rundweg",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/tignale-wasserfall-wanderung-gardasee_1799.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Tires",
       "paese": "IT",
       "pareti": [
@@ -19328,6 +21567,38 @@
       ]
     },
     {
+      "nome": "Toscolano Maderno",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Pizzocolo",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0801",
+              "nome": "Monte Pizzocolo",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 820.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-pizzocolo-bergtour-gardasee_759.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Trambileno",
       "paese": "IT",
       "pareti": [
@@ -19394,6 +21665,64 @@
       ]
     },
     {
+      "nome": "Tremosine sul Garda",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Dalvra Alta",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0802",
+              "nome": "Dalvra Alta",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 360.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/dalvra-alta-bergtour-gardasee_1700.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Bestone",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0803",
+              "nome": "Monte Bestone",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/monte-bestone-bergtour-tremosine_1842.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Trento",
       "paese": "IT",
       "pareti": [
@@ -19426,6 +21755,32 @@
           "lon": 11.1444177
         },
         {
+          "nome": "La Rosta",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0804",
+              "nome": "La Rosta",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 900.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/la-rosta-bergtour-gardaseeberge_2035.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Marzola (Cima) dal Rifugio Bindesi",
           "disciplina": "hiking",
           "esposizione": "n",
@@ -19452,6 +21807,32 @@
           ],
           "lat": 46.04047168,
           "lon": 11.15395545
+        },
+        {
+          "nome": "Monte Cornetto",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0805",
+              "nome": "Monte Cornetto",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 650.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cornetto-monte-bondone-bergtour-trentino_1645.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -20392,6 +22773,96 @@
       ]
     },
     {
+      "nome": "Valsertal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Wilde Kreuzspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0806",
+              "nome": "Wilde Kreuzspitze",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 850.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/wilde-kreuzspitze-bergtour-suedtirol_1934.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Wurmaulspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0807",
+              "nome": "Wurmaulspitze",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/wurmaulspitze-bergtour-suedtirol_1933.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Valvestino",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Cima Tombea",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0808",
+              "nome": "Cima Tombea",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 810.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/cima-tombea-bergwanderung_1491.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Vandoies",
       "paese": "IT",
       "pareti": [
@@ -20512,6 +22983,38 @@
           ],
           "lat": 46.262946205397,
           "lon": 10.59084137116
+        }
+      ]
+    },
+    {
+      "nome": "Vigo di Fassa",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Rosengarten Umrundung",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0809",
+              "nome": "Rosengarten Umrundung",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/rosengarten-umrundung-bergtour_258.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -20786,6 +23289,148 @@
       ]
     },
     {
+      "nome": "Villnösstal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Medalges - Sobutsch",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0810",
+              "nome": "Medalges - Sobutsch",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/medalges-sobutsch-bergtour-dolomiten-villnoess_1973.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Zendleser Kofel",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0811",
+              "nome": "Zendleser Kofel",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 750.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/zendleser-kofel-bergtour-villnoesstal_616.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Villnößtal",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Adolf Munkel Weg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0812",
+              "nome": "Adolf Munkel Weg",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/adolf-munkel-weg-geislerspitzen_74.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Günther Messner Steig - Tullen - Wälscher Ring",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0813",
+              "nome": "Günther Messner Steig - Tullen - Wälscher Ring",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/guenther-messner-steig-bergtour-klettersteig_317.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Inner Raschötz",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0814",
+              "nome": "Inner Raschötz",
+              "gradoObbligatorio": "1/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1050.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/inner-raschtz-bergtour-villnoesstal_688.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "nome": "Vipiteno",
       "paese": "IT",
       "pareti": [
@@ -20927,6 +23572,38 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1932885",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Welschnofen",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Rosengartenspitze",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-32:routes:routes-hiking:0815",
+              "nome": "Rosengartenspitze",
+              "gradoObbligatorio": "6/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 775.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/rosengartenspitze-normalweg-bergtour-dolomiten_1993.html",
                   "siteName": null
                 }
               ]

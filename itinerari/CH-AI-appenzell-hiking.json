@@ -1,0 +1,123 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
+  "luoghi": [
+    {
+      "nome": "Walenstadt",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Hinterrugg",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-AI:routes:routes-hiking:0001",
+              "nome": "Hinterrugg",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/churfirsten-hinterrugg-bergtour_521.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Selun - Frümsel (der Churfirsten)",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-AI:routes:routes-hiking:0002",
+              "nome": "Selun - Frümsel (der Churfirsten)",
+              "gradoObbligatorio": "3/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/selun-fruemsel-bergtour-churfirsten_537.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Wildhaus",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Altmann",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-AI:routes:routes-hiking:0003",
+              "nome": "Altmann",
+              "gradoObbligatorio": "4/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1450.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/altmann-wandern-schweiz_1940.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Mutschen",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-AI:routes:routes-hiking:0004",
+              "nome": "Mutschen",
+              "gradoObbligatorio": "2/6",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "tourentipp",
+                  "url": "https://www.tourentipp.com/de/touren/mutschen-bergtour-toggenburg_1896.html",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

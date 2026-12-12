@@ -1,7 +1,7 @@
 {
   "formato": "4monkeys-itinerari",
   "versione": 1,
-  "esportato": "2026-12-10T19:28:53.294319+00:00",
+  "esportato": "2026-12-12T19:08:23.380889+00:00",
   "luoghi": [
     {
       "nome": "Abbadia Lariana",
@@ -232,11 +232,16 @@
               "sviluppo": 420.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1317.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/bolettone-monte-dallalpe-del-vicere-2/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/52289",
                   "siteName": null
                 }
               ]
@@ -316,11 +321,16 @@
               "sviluppo": 600.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1436.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/palanzone-monte-dallalpe-del-vicere/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/425481",
                   "siteName": null
                 }
               ]
@@ -7250,38 +7260,6 @@
       ]
     },
     {
-      "nome": "Colma di Sormano",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Palanzone, dalla Colma di Sormano",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0240",
-              "nome": "Monte Palanzone, dalla Colma di Sormano",
-              "gradoObbligatorio": "E",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1436.0,
-              "links": [
-                {
-                  "provider": "onice",
-                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=84",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Colma di Val Ravella",
       "paese": "IT",
       "pareti": [
@@ -7655,32 +7633,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/424843",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Cornizzolo – Da Suello per la \"Direttissima\"",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0253",
-              "nome": "Sud",
-              "gradoObbligatorio": "T2",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1000.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1241.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/507915",
                   "siteName": null
                 }
               ]
@@ -8942,11 +8894,16 @@
               "sviluppo": 1850.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2521.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/cardinello-monte-dalla-val-fiumetto/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=74",
                   "siteName": null
                 }
               ]
@@ -10898,11 +10855,16 @@
               "sviluppo": 650.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2316.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/marmontana-monte-dal-passo-del-giovo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/313611",
                   "siteName": null
                 }
               ]
@@ -15261,32 +15223,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Marmontana – dal Passo de Il Giovo",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0510",
-              "nome": "Sud",
-              "gradoObbligatorio": "T3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 610.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2316.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/313611",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -16093,32 +16029,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Monte Berlinghera – da San Bartolomeo",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0538",
-              "nome": "Sud",
-              "gradoObbligatorio": "T2",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 730.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1930.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/307402",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -16450,32 +16360,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1257502",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Monte Bolettone – dall' Alpe del Vicerè",
-          "disciplina": "hiking",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0551",
-              "nome": "Sud",
-              "gradoObbligatorio": "T1",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 420.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1317.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/52289",
                   "siteName": null
                 }
               ]
@@ -17859,32 +17743,6 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Moregallo – Canalone Belasa",
-          "disciplina": "hiking",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0598",
-              "nome": "Sud-est",
-              "gradoObbligatorio": "T5",
-              "gradoMassimo": "F",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1035.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1276.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/616669",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Monte Moregallo – Cresta W",
           "disciplina": "hiking",
           "esposizione": "w",
@@ -18046,32 +17904,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/498165",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Monte Palanzone – dall'Alpe del Vicerè",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0605",
-              "nome": "dall'Alpe del Vicerè",
-              "gradoObbligatorio": "T2",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 680.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1436.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/425481",
                   "siteName": null
                 }
               ]
@@ -21373,38 +21205,6 @@
       ]
     },
     {
-      "nome": "Pian del Castagno, Dosso del Liro",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Cardinello, dalla Val Fiumetto",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0716",
-              "nome": "Monte Cardinello, dalla Val Fiumetto",
-              "gradoObbligatorio": "EE",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1800.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2521.0,
-              "links": [
-                {
-                  "provider": "onice",
-                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=74",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "nome": "Pianezza",
       "paese": "IT",
       "pareti": [
@@ -23637,11 +23437,16 @@
               "sviluppo": 1900.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 3134.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/ron-vetta-di-da-san-bernardo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=49",
                   "siteName": null
                 }
               ]
@@ -23711,38 +23516,6 @@
           ],
           "lat": 46.298653878773,
           "lon": 10.548300059969
-        }
-      ]
-    },
-    {
-      "nome": "Ponte in Valtellina, fraz. S. Bernardo",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Vetta di Ron, da San Bernardo",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0792",
-              "nome": "Vetta di Ron, da San Bernardo",
-              "gradoObbligatorio": "EE",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1880.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3134.0,
-              "links": [
-                {
-                  "provider": "onice",
-                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=49",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -26241,32 +26014,6 @@
           ]
         },
         {
-          "nome": "Rifugio Omio – Da Bagni Masino",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0885",
-              "nome": "Da Bagni Masino",
-              "gradoObbligatorio": "T2",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 930.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2100.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/709950",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Rifugio Pizzini - Frattola – depuis Forni",
           "disciplina": "hiking",
           "esposizione": "s",
@@ -27419,38 +27166,6 @@
           ],
           "lat": 46.264087,
           "lon": 9.377838
-        }
-      ]
-    },
-    {
-      "nome": "San Bartolomeo",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Sasso Canale, da San Bartolomeo",
-          "disciplina": "hiking",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-25:routes:routes-hiking:0924",
-              "nome": "Sasso Canale, da San Bartolomeo",
-              "gradoObbligatorio": "E",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2412.0,
-              "links": [
-                {
-                  "provider": "onice",
-                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=64",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ]
     },
@@ -29175,11 +28890,16 @@
               "sviluppo": 730.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1930.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/berlinghera-monte-da-san-bartolomeo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/307402",
                   "siteName": null
                 }
               ]
@@ -29231,11 +28951,16 @@
               "sviluppo": 1207.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2412.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/sasso-canale-da-san-bartolomeo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=64",
                   "siteName": null
                 }
               ]
@@ -29325,11 +29050,16 @@
               "sviluppo": 320.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1436.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/palanzone-monte-dalla-colma-di-sormano/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=2&id=84",
                   "siteName": null
                 }
               ]
@@ -29447,11 +29177,16 @@
               "sviluppo": 900.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1241.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/cornizzolo-direttissima-da-suello/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/507915",
                   "siteName": null
                 }
               ]
@@ -30949,11 +30684,16 @@
               "sviluppo": 928.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 2100.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/omio-rifugio-da-bagni-di-masino/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/709950",
                   "siteName": null
                 }
               ]
@@ -33419,17 +33159,22 @@
               "id": "IT-25:routes:routes-hiking:1127",
               "nome": "Sud",
               "gradoObbligatorio": "EEA",
-              "gradoMassimo": null,
+              "gradoMassimo": "F",
               "spittatura": null,
               "tiri": null,
               "sviluppo": 950.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": null,
+              "quotaMassima": 1276.0,
               "links": [
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/moregallo-monte-canalone-belasa/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/616669",
                   "siteName": null
                 }
               ]
