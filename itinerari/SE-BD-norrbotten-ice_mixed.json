@@ -1,0 +1,71 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Norrbotten",
+      "paese": "SE",
+      "pareti": [
+        {
+          "nome": "traversée",
+          "disciplina": "ice_mixed",
+          "esposizione": "SE",
+          "itinerari": [
+            {
+              "id": "SE-BD:routes:routes-ice_mixed:0001",
+              "nome": "traversée",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2076.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1297350",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 67.942217,
+          "lon": 18.583316
+        },
+        {
+          "nome": "Halspasset",
+          "disciplina": "ice_mixed",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "SE-BD:routes:routes-ice_mixed:0002",
+              "nome": "Halspasset",
+              "gradoObbligatorio": "PD",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2113.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1297249",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 67.911436,
+          "lon": 18.542988
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

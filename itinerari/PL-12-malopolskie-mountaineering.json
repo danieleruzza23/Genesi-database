@@ -1,0 +1,127 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Malopolskie",
+      "paese": "PL",
+      "pareti": [
+        {
+          "nome": "\"Przypadek\"",
+          "disciplina": "mountaineering",
+          "esposizione": "E",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0001",
+              "nome": "\"Przypadek\"",
+              "gradoObbligatorio": "D",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2220.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/652582",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.223739,
+          "lon": 20.035932
+        },
+        {
+          "nome": "The Gypsy's Route",
+          "disciplina": "mountaineering",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0002",
+              "nome": "The Gypsy's Route",
+              "gradoObbligatorio": "PD",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2655.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/552764",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.162342,
+          "lon": 20.130594
+        },
+        {
+          "nome": "Długosz",
+          "disciplina": "mountaineering",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0003",
+              "nome": "Długosz",
+              "gradoObbligatorio": "TD",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2159.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/266903",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.184722,
+          "lon": 20.070833
+        },
+        {
+          "nome": "Voie Normale",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0004",
+              "nome": "Voie Normale",
+              "gradoObbligatorio": "PD",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2655.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/57873",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.15445,
+          "lon": 20.128026
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Innlandet",
+      "paese": "NO",
+      "pareti": [
+        {
+          "nome": "Face NE",
+          "disciplina": "ice_mixed",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-ice_mixed:0001",
+              "nome": "Face NE",
+              "gradoObbligatorio": "AD+",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2147.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1018221",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.460561,
+          "lon": 7.827994
+        },
+        {
+          "nome": "depuis Juvasshytta",
+          "disciplina": "ice_mixed",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-ice_mixed:0002",
+              "nome": "depuis Juvasshytta",
+              "gradoObbligatorio": "F",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 640.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2469.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/468354",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.636389,
+          "lon": 8.3128
+        },
+        {
+          "nome": "In My Dreams With You [ébauche]",
+          "disciplina": "ice_mixed",
+          "esposizione": "N",
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-ice_mixed:0003",
+              "nome": "In My Dreams With You [ébauche]",
+              "gradoObbligatorio": "D+",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2469.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/350758",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.636389,
+          "lon": 8.3128
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

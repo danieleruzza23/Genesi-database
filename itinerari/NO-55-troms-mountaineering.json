@@ -1,0 +1,71 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Troms",
+      "paese": "NO",
+      "pareti": [
+        {
+          "nome": "Fjort Hjort",
+          "disciplina": "mountaineering",
+          "esposizione": "S",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0001",
+              "nome": "Fjort Hjort",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1340807",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.762275,
+          "lon": 18.553062
+        },
+        {
+          "nome": "Himmel og hav",
+          "disciplina": "mountaineering",
+          "esposizione": "S",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0002",
+              "nome": "Himmel og hav",
+              "gradoObbligatorio": "AD",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 636.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1340697",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.772857,
+          "lon": 18.337069
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

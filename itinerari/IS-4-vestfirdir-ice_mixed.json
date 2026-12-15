@@ -1,0 +1,99 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Vestfirdir",
+      "paese": "IS",
+      "pareti": [
+        {
+          "nome": "Captain Haddock",
+          "disciplina": "ice_mixed",
+          "esposizione": "E",
+          "itinerari": [
+            {
+              "id": "IS-4:routes:routes-ice_mixed:0001",
+              "nome": "Captain Haddock",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 290.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 300.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1205315",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 66.123637,
+          "lon": -23.130278
+        },
+        {
+          "nome": "La Plage",
+          "disciplina": "ice_mixed",
+          "esposizione": "E",
+          "itinerari": [
+            {
+              "id": "IS-4:routes:routes-ice_mixed:0002",
+              "nome": "La Plage",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 260.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1205126",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 66.122708,
+          "lon": -23.127438
+        },
+        {
+          "nome": "Cascade du Tunnel",
+          "disciplina": "ice_mixed",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IS-4:routes:routes-ice_mixed:0003",
+              "nome": "Cascade du Tunnel",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1191460",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 66.017268,
+          "lon": -23.360839
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

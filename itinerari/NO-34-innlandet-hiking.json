@@ -1,0 +1,71 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-12-15T17:04:33Z",
+  "luoghi": [
+    {
+      "nome": "Innlandet",
+      "paese": "NO",
+      "pareti": [
+        {
+          "nome": "Crête de Besseggen",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-hiking:0001",
+              "nome": "Crête de Besseggen",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1743.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/901763",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.501978,
+          "lon": 8.721394
+        },
+        {
+          "nome": "from Eidsbugarden",
+          "disciplina": "hiking",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-hiking:0002",
+              "nome": "from Eidsbugarden",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1010.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2075.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/355207",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.38101,
+          "lon": 8.442047
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}
