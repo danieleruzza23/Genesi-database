@@ -66,16 +66,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.57927667,
-          "lon": 8.935403823
-        },
-        {
-          "nome": "Ghirone",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-ice_mixed:0003",
               "nome": "Cascata Incentivi per la Rottamazione",
@@ -96,8 +87,8 @@
               ]
             }
           ],
-          "lat": 46.57909968,
-          "lon": 8.93626213
+          "lat": 46.57927667,
+          "lon": 8.935403823
         }
       ],
       "lat": null,
@@ -330,6 +321,63 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-TI:routes:routes-ice_mixed:0012",
+              "nome": "Cascata Centrale",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-cascata-centrale/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-TI:routes:routes-ice_mixed:0013",
+              "nome": "Candela Andrin",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 45.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-candela-andrin/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-TI:routes:routes-ice_mixed:0014",
+              "nome": "Cascata Sipario",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-sipario-del-campo-tencia/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.44118386,
@@ -362,90 +410,6 @@
           ],
           "lat": 46.43798998,
           "lon": 8.747477531
-        },
-        {
-          "nome": "Pizzo Campo Tencia",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-ice_mixed:0012",
-              "nome": "Cascata Centrale",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-cascata-centrale/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.43725052,
-          "lon": 8.747741546
-        },
-        {
-          "nome": "Pizzo Campo Tencia",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-ice_mixed:0013",
-              "nome": "Candela Andrin",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 45.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-candela-andrin/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.43643728,
-          "lon": 8.749837875
-        },
-        {
-          "nome": "Pizzo Campo Tencia",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-ice_mixed:0014",
-              "nome": "Cascata Sipario",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/campo-tencia-pizzo-sipario-del-campo-tencia/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.43625983,
-          "lon": 8.752841949
         }
       ],
       "lat": null,
@@ -542,16 +506,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.33762487,
-          "lon": 8.822278976
-        },
-        {
-          "nome": "Cima di Scaiee",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-ice_mixed:0018",
               "nome": "Cascata Ellecinquesseuno",
@@ -572,8 +527,8 @@
               ]
             }
           ],
-          "lat": 46.33987663,
-          "lon": 8.802366256
+          "lat": 46.33762487,
+          "lon": 8.822278976
         },
         {
           "nome": "Sonogno",
@@ -598,16 +553,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.36013833,
-          "lon": 8.798761367
-        },
-        {
-          "nome": "Sonogno",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-ice_mixed:0020",
               "nome": "Cascata 3 Spit per San Valentino",
@@ -628,8 +574,8 @@
               ]
             }
           ],
-          "lat": 46.36437338,
-          "lon": 8.800778388
+          "lat": 46.36013833,
+          "lon": 8.798761367
         }
       ],
       "lat": null,
@@ -698,16 +644,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.38187279,
-          "lon": 8.892402648
-        },
-        {
-          "nome": "Giornico",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-ice_mixed:0023",
               "nome": "Cascata Wikisex",
@@ -728,8 +665,8 @@
               ]
             }
           ],
-          "lat": 46.3978276,
-          "lon": 8.86270523
+          "lat": 46.38187279,
+          "lon": 8.892402648
         }
       ],
       "lat": null,

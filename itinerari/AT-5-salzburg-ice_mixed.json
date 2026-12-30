@@ -178,16 +178,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.6009,
-          "lon": 13.0758
-        },
-        {
-          "nome": "Hoher Göll",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0007",
               "nome": "Präludium Göll Ostwand",
@@ -208,8 +199,8 @@
               ]
             }
           ],
-          "lat": 47.60055,
-          "lon": 13.06918
+          "lat": 47.6009,
+          "lon": 13.0758
         }
       ],
       "lat": null,
@@ -306,16 +297,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0669,
-          "lon": 13.1285
-        },
-        {
-          "nome": "Anlauftal",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0011",
               "nome": "Fenstergucker",
@@ -334,10 +316,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0013",
+              "nome": "Mordor",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/mordor/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 47.0666,
-          "lon": 13.1289
+          "lat": 47.0669,
+          "lon": 13.1285
         },
         {
           "nome": "Böckstein",
@@ -368,34 +369,6 @@
           "lon": 13.1128
         },
         {
-          "nome": "Anlauftal",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0013",
-              "nome": "Mordor",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/mordor/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0677,
-          "lon": 13.1259
-        },
-        {
           "nome": "Alraunewand",
           "disciplina": "ice_mixed",
           "esposizione": "se",
@@ -418,16 +391,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0868,
-          "lon": 13.1006
-        },
-        {
-          "nome": "Alraunewand",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0015",
               "nome": "Adrenalin",
@@ -448,8 +412,8 @@
               ]
             }
           ],
-          "lat": 47.0838,
-          "lon": 13.0917
+          "lat": 47.0868,
+          "lon": 13.1006
         },
         {
           "nome": "Bereich Mautstation",
@@ -474,16 +438,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0772,
-          "lon": 13.0947
-        },
-        {
-          "nome": "Bereich Mautstation",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0017",
               "nome": "Linker Doppellutscher",
@@ -504,8 +459,8 @@
               ]
             }
           ],
-          "lat": 47.0775,
-          "lon": 13.0941
+          "lat": 47.0772,
+          "lon": 13.0947
         },
         {
           "nome": "Siglitztal",
@@ -614,6 +569,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0025",
+              "nome": "Black Pearl",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M9",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2386.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25259&cHash=9121a2840e3acc0486c330e2b638ff09",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 47.0666,
@@ -693,34 +667,6 @@
           ],
           "lat": 47.048,
           "lon": 13.0136
-        },
-        {
-          "nome": "Anlauftal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0025",
-              "nome": "Black Pearl",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M9",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2386.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25259&cHash=9121a2840e3acc0486c330e2b638ff09",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0656678,
-          "lon": 13.1358814
         }
       ],
       "lat": null,
@@ -1272,16 +1218,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.25749404,
-          "lon": 12.737199069999999
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0043",
               "nome": "Oberer Teil / Thun-Klamm",
@@ -1300,16 +1237,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2575086,
-          "lon": 12.74111509
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0044",
               "nome": "Unterer Teil / Thun-Klamm",
@@ -1328,16 +1256,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.25882305,
-          "lon": 12.73826122
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0045",
               "nome": "Schnapp Dir die ....",
@@ -1356,16 +1275,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2588,
-          "lon": 12.7379
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0046",
               "nome": "Frohes Alles",
@@ -1384,16 +1294,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2586,
-          "lon": 12.738
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0047",
               "nome": "Traumsprung",
@@ -1412,16 +1313,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2582,
-          "lon": 12.737400000000001
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0048",
               "nome": "Zong",
@@ -1440,16 +1332,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2582,
-          "lon": 12.7381
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0049",
               "nome": "Spaß Sport..",
@@ -1468,16 +1351,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2571,
-          "lon": 12.737
-        },
-        {
-          "nome": "Sigmund-Thun-Klamm",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0050",
               "nome": "Sonnentempler",
@@ -1498,8 +1372,8 @@
               ]
             }
           ],
-          "lat": 47.25812026,
-          "lon": 12.7372098
+          "lat": 47.25749404,
+          "lon": 12.737199069999999
         },
         {
           "nome": "Sigmund-Thun-Klamm",
@@ -1608,16 +1482,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.203,
-          "lon": 12.7149
-        },
-        {
-          "nome": "Kaprunertal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0055",
               "nome": "Eissalon",
@@ -1638,8 +1503,8 @@
               ]
             }
           ],
-          "lat": 47.2085,
-          "lon": 12.7184
+          "lat": 47.203,
+          "lon": 12.7149
         },
         {
           "nome": "Kaprunertal",
@@ -1683,16 +1548,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2063,
-          "lon": 12.7314
-        },
-        {
-          "nome": "Kaprunertal",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0058",
               "nome": "Singing in the Rain",
@@ -1711,16 +1567,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.2064,
-          "lon": 12.7316
-        },
-        {
-          "nome": "Kaprunertal",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0059",
               "nome": "Christmas Present",
@@ -1741,8 +1588,8 @@
               ]
             }
           ],
-          "lat": 47.2064,
-          "lon": 12.731
+          "lat": 47.2063,
+          "lon": 12.7314
         },
         {
           "nome": "Nordwand Couloir",
@@ -1803,16 +1650,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.6446,
-          "lon": 13.1183
-        },
-        {
-          "nome": "Zinkenkopf",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0062",
               "nome": "Aramis Eisfall",
@@ -1833,8 +1671,8 @@
               ]
             }
           ],
-          "lat": 47.6443,
-          "lon": 13.1182
+          "lat": 47.6446,
+          "lon": 13.1183
         },
         {
           "nome": "Göll Ostwand",
@@ -2023,6 +1861,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0072",
+              "nome": "Zylinder",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 65.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/zylinder/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 47.1552,
@@ -2048,6 +1905,25 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/reiteralm-eisfall/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0081",
+              "nome": "Eisiges Klassenzimmer",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI4",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2131.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/eisiges-klassenzimmer-felbertauern/",
                   "siteName": null
                 }
               ]
@@ -2115,34 +1991,6 @@
         {
           "nome": "Felbertauerntunnel",
           "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0072",
-              "nome": "Zylinder",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 65.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/zylinder/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.1589,
-          "lon": 12.534
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
           "esposizione": "e",
           "itinerari": [
             {
@@ -2163,16 +2011,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1648,
-          "lon": 12.5345
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0074",
               "nome": "Linker Nordportalfall",
@@ -2191,16 +2030,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1642,
-          "lon": 12.5341
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0075",
               "nome": "Links Aussen",
@@ -2219,16 +2049,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1639,
-          "lon": 12.5343
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0076",
               "nome": "Mittlerer Nordportalfall",
@@ -2247,10 +2068,86 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0080",
+              "nome": "Nordportal Gully",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 145.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/nordportal-gully/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0082",
+              "nome": "Lumberjack",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M7",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 115.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/lumberjack/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0083",
+              "nome": "Queen",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M6",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/queen/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0091",
+              "nome": "Schau mal Mama, Ich bin ein Kletterer!",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M5-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 30.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/schau-mal-mama-ich-bin-ein-kletterer/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 47.1643,
-          "lon": 12.5341
+          "lat": 47.1648,
+          "lon": 12.5345
         },
         {
           "nome": "Lärchberg",
@@ -2275,16 +2172,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.20144243,
-          "lon": 12.50946879
-        },
-        {
-          "nome": "Lärchberg",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0078",
               "nome": "Wageralm Gully",
@@ -2305,8 +2193,8 @@
               ]
             }
           ],
-          "lat": 47.19856303,
-          "lon": 12.51061678
+          "lat": 47.20144243,
+          "lon": 12.50946879
         },
         {
           "nome": "Lung",
@@ -2335,118 +2223,6 @@
           ],
           "lat": 47.2078786,
           "lon": 12.5138998
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0080",
-              "nome": "Nordportal Gully",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 145.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/nordportal-gully/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.1668,
-          "lon": 12.5334
-        },
-        {
-          "nome": "Felbertauern",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0081",
-              "nome": "Eisiges Klassenzimmer",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI4",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2131.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/eisiges-klassenzimmer-felbertauern/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.23690087,
-          "lon": 12.48925567
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0082",
-              "nome": "Lumberjack",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M7",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 115.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/lumberjack/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.1649,
-          "lon": 12.5343
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0083",
-              "nome": "Queen",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M6",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/queen/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.1669,
-          "lon": 12.532399999999999
         },
         {
           "nome": "Felbertauern Nord",
@@ -2490,16 +2266,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1668,
-          "lon": 12.5334
-        },
-        {
-          "nome": "Felbertauern Nord",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0086",
               "nome": "El Aspirante",
@@ -2520,8 +2287,8 @@
               ]
             }
           ],
-          "lat": 47.1641,
-          "lon": 12.5339
+          "lat": 47.1668,
+          "lon": 12.5334
         },
         {
           "nome": "Hintersee",
@@ -2616,34 +2383,6 @@
           ],
           "lat": 47.1639,
           "lon": 12.5343
-        },
-        {
-          "nome": "Felbertauerntunnel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0091",
-              "nome": "Schau mal Mama, Ich bin ein Kletterer!",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M5-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 30.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/schau-mal-mama-ich-bin-ein-kletterer/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.1490902,
-          "lon": 12.5401533
         }
       ],
       "lat": null,
@@ -2704,16 +2443,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.154378,
-          "lon": 12.544189
-        },
-        {
-          "nome": "Felbertauern Nord",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0094",
               "nome": "Steinkar Galerie",
@@ -2734,8 +2464,8 @@
               ]
             }
           ],
-          "lat": 47.15030936,
-          "lon": 12.54388265
+          "lat": 47.154378,
+          "lon": 12.544189
         }
       ],
       "lat": null,
@@ -3112,16 +2842,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1641,
-          "lon": 12.5339
-        },
-        {
-          "nome": "Felbertauern Nord",
-          "disciplina": "ice_mixed",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0106",
               "nome": "Toolf(l)ight",
@@ -3142,8 +2863,8 @@
               ]
             }
           ],
-          "lat": 47.172,
-          "lon": 12.533
+          "lat": 47.1641,
+          "lon": 12.5339
         }
       ],
       "lat": null,
@@ -3320,16 +3041,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1569,
-          "lon": 12.6166
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0112",
               "nome": "Devils Dance",
@@ -3348,16 +3060,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1574,
-          "lon": 12.616
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0113",
               "nome": "Eisfreundschaft",
@@ -3376,16 +3079,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1571,
-          "lon": 12.6157
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0114",
               "nome": "Eiskanal",
@@ -3404,16 +3098,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.1572,
-          "lon": 12.6165
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0115",
               "nome": "Gläserne Madonna",
@@ -3451,10 +3136,67 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0122",
+              "nome": "Fahrenheit",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M8",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1850.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/fahrenheit-gruenseefaelle/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0123",
+              "nome": "Triptychon",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M7+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 175.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1850.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/triptychon-gruenseefaelle/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-5:routes:routes-ice_mixed:0124",
+              "nome": "Aug um Aug",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2323.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/aug-um-aug/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 47.1572,
-          "lon": 12.6162
+          "lat": 47.1569,
+          "lon": 12.6166
         },
         {
           "nome": "Enzinger Boden",
@@ -3597,90 +3339,6 @@
           "lon": 12.544189
         },
         {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0122",
-              "nome": "Fahrenheit",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M8",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1850.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/fahrenheit-gruenseefaelle/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.154846,
-          "lon": 12.618614
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0123",
-              "nome": "Triptychon",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M7+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 175.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1850.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/triptychon-gruenseefaelle/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.156925,
-          "lon": 12.615599
-        },
-        {
-          "nome": "Grünseefälle",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-5:routes:routes-ice_mixed:0124",
-              "nome": "Aug um Aug",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2323.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/aug-um-aug/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.157214,
-          "lon": 12.616682
-        },
-        {
           "nome": "Enzingerboden",
           "disciplina": "ice_mixed",
           "esposizione": "n",
@@ -3811,16 +3469,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.4987,
-          "lon": 12.8041
-        },
-        {
-          "nome": "Kopfstein",
-          "disciplina": "ice_mixed",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-5:routes:routes-ice_mixed:0129",
               "nome": "Kruch Zapfen",
@@ -3841,8 +3490,8 @@
               ]
             }
           ],
-          "lat": 47.5019,
-          "lon": 12.7902
+          "lat": 47.4987,
+          "lon": 12.8041
         }
       ],
       "lat": null,

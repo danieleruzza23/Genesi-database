@@ -126,6 +126,46 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0006",
+              "nome": "Les Jardins de Neptune",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/balme-les-jardins-de-neptune/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0007",
+              "nome": "Un Apres Midi de Chien",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/balme-un-apres-midi-de-chien/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 46.0403932,
@@ -155,68 +195,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0009",
+              "nome": "Le Vieux de la Montagne",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/balme-le-vieux-de-la-montagne/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 46.04076957,
           "lon": 6.620914936
-        },
-        {
-          "nome": "Balme",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0006",
-              "nome": "Les Jardins de Neptune",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/balme-les-jardins-de-neptune/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.03802887,
-          "lon": 6.6235381359999845
-        },
-        {
-          "nome": "Balme",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0007",
-              "nome": "Un Apres Midi de Chien",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/balme-un-apres-midi-de-chien/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.03695638,
-          "lon": 6.623382568
         },
         {
           "nome": "Balme",
@@ -246,35 +248,6 @@
           ],
           "lat": 46.0368968,
           "lon": 6.62364006
-        },
-        {
-          "nome": "Balme",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0009",
-              "nome": "Le Vieux de la Montagne",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/balme-le-vieux-de-la-montagne/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.04129636774491,
-          "lon": 6.621364975997075
         },
         {
           "nome": "Balme Andromède",
@@ -428,6 +401,135 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0016",
+              "nome": "Xenon",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maladiere-la-xenon/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/167121",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0018",
+              "nome": "No Angel",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maladiere-la-no-angel/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/264062",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0019",
+              "nome": "Magic Line",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 260.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maladiere-la-magic-line/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/439075",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0020",
+              "nome": "Cobra-Cabana",
+              "gradoObbligatorio": "6c+",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 260.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maladiere-lacobra-cabana/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/56539",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0022",
+              "nome": "Indiana Jaune",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maladiere-la-indiana-jaune/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/55705",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
             }
           ],
           "lat": 46.05317355,
@@ -457,51 +559,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.05238627,
-          "lon": 6.606108426
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0016",
-              "nome": "Xenon",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maladiere-la-xenon/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/167121",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.05354418,
-          "lon": 6.603733688
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0017",
               "nome": "Qui s’y Frotte s’y Pique",
@@ -521,120 +579,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.05268409,
-          "lon": 6.605485527
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0018",
-              "nome": "No Angel",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maladiere-la-no-angel/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/264062",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.05313829,
-          "lon": 6.605186462
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0019",
-              "nome": "Magic Line",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 260.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maladiere-la-magic-line/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/439075",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.05335969,
-          "lon": 6.604477788
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0020",
-              "nome": "Cobra-Cabana",
-              "gradoObbligatorio": "6c+",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 260.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maladiere-lacobra-cabana/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/56539",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.0530023,
-          "lon": 6.605271722
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0021",
               "nome": "Les Tropiques",
@@ -662,43 +607,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 46.05334696,
-          "lon": 6.60412977
-        },
-        {
-          "nome": "La Maladière",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0022",
-              "nome": "Indiana Jaune",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maladiere-la-indiana-jaune/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/55705",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.0531161,
-          "lon": 6.60485601
+          "lat": 46.05238627,
+          "lon": 6.606108426
         }
       ],
       "lat": null,
@@ -738,16 +648,7 @@
               ],
               "tipoRoccia": "quarzite",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.2582179009069,
-          "lon": 6.723497216796894
-        },
-        {
-          "nome": "Le Grand Chatelard",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0024",
               "nome": "Marjo’line",
@@ -817,8 +718,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.273540874625404,
-          "lon": 6.733494694912618
+          "lat": 45.2582179009069,
+          "lon": 6.723497216796894
         },
         {
           "nome": "Le Grand Chatelard",
@@ -873,16 +774,7 @@
                 }
               ],
               "tipoRoccia": "quarzite"
-            }
-          ],
-          "lat": 45.27494134,
-          "lon": 6.724071719
-        },
-        {
-          "nome": "Pointe de Léché",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0029",
               "nome": "Le Cavalier d’Argentine",
@@ -904,8 +796,8 @@
               "tipoRoccia": "quarzite"
             }
           ],
-          "lat": 45.27655563,
-          "lon": 6.725302608
+          "lat": 45.27494134,
+          "lon": 6.724071719
         },
         {
           "nome": "Fort Marie Christine",
@@ -1221,16 +1113,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.90215674,
-          "lon": 6.907192468
-        },
-        {
-          "nome": "Pilier Rouge",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0042",
               "nome": "Fidel Fiasco",
@@ -1251,72 +1134,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.90144168740651,
-          "lon": 6.9074505465863645
-        },
-        {
-          "nome": "Pointe d’Orient",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0043",
-              "nome": "Magie d’Orient",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/blaitiere-aiguille-de-torri-della-cresta-semagie-dorient/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/54223",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
             },
-            {
-              "id": "FR-ARA:routes:routes-climbing:0044",
-              "nome": "Opium du peuple",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "TD",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3040,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/55796",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.894798,
-          "lon": 6.919501
-        },
-        {
-          "nome": "Pilier Rouge",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
             {
               "id": "FR-ARA:routes:routes-climbing:0045",
               "nome": "L’eau rance d’arabie",
@@ -1385,8 +1203,64 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.90255243407484,
-          "lon": 6.906715034483462
+          "lat": 45.90215674,
+          "lon": 6.907192468
+        },
+        {
+          "nome": "Pointe d’Orient",
+          "disciplina": "climbing",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0043",
+              "nome": "Magie d’Orient",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/blaitiere-aiguille-de-torri-della-cresta-semagie-dorient/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/54223",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0044",
+              "nome": "Opium du peuple",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "TD",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3040,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/55796",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
+            }
+          ],
+          "lat": 45.894798,
+          "lon": 6.919501
         },
         {
           "nome": "Pilier Rouge",
@@ -1631,6 +1505,26 @@
                 }
               ],
               "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0057",
+              "nome": "Postcriptome",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 10,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/peigne-aiguille-gendarme-rouge-postcriptome/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
           "lat": 45.89571751,
@@ -1664,35 +1558,6 @@
           ],
           "lat": 45.91294412,
           "lon": 6.907653808
-        },
-        {
-          "nome": "Gendarme Rouge",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0057",
-              "nome": "Postcriptome",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 10,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/peigne-aiguille-gendarme-rouge-postcriptome/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 45.89628065,
-          "lon": 6.889715194
         }
       ],
       "lat": null,
@@ -1747,51 +1612,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.849615744008126,
-          "lon": 6.896957158721175
-        },
-        {
-          "nome": "Pilier Rouge",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0060",
-              "nome": "Kousmine",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/tacul-clocher-du-piler-rouge-kousmine/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/671578",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.8495484861666,
-          "lon": 6.896742582163933
-        },
-        {
-          "nome": "Pilier Rouge",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0061",
               "nome": "L’Ivresse des Latitudes",
@@ -1838,16 +1659,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.849668051118876,
-          "lon": 6.896152495573222
-        },
-        {
-          "nome": "Pilier Rouge",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0063",
               "nome": "Via Pifferaio di Spit",
@@ -1875,8 +1687,43 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.84979684614413,
-          "lon": 6.897465636249018
+          "lat": 45.849615744008126,
+          "lon": 6.896957158721175
+        },
+        {
+          "nome": "Pilier Rouge",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0060",
+              "nome": "Kousmine",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/tacul-clocher-du-piler-rouge-kousmine/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/671578",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
+            }
+          ],
+          "lat": 45.8495484861666,
+          "lon": 6.896742582163933
         }
       ],
       "lat": null,
@@ -2027,6 +1874,52 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0069",
+              "nome": "Super Lionel",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-super-lionel/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/642876",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0073",
+              "nome": "Via Salluard",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 9,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-via-salluard/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
             }
           ],
           "lat": 45.85486162,
@@ -2056,51 +1949,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85360625232326,
-          "lon": 6.904724685969379
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0069",
-              "nome": "Super Lionel",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-super-lionel/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/642876",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.85469722,
-          "lon": 6.90600425
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0070",
               "nome": "Cache Cache",
@@ -2147,16 +1996,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.85470096,
-          "lon": 6.905797719
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0072",
               "nome": "Coup de Foudre",
@@ -2176,45 +2016,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.853583810869864,
-          "lon": 6.90539138368905
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0073",
-              "nome": "Via Salluard",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 9,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-via-salluard/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85469722,
-          "lon": 6.905905008
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0074",
               "nome": "Via Gervasutti",
@@ -2240,10 +2042,56 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0077",
+              "nome": "Total Plook",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-total-plook/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0078",
+              "nome": "Police des glaciers",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "ED-",
+              "spittatura": "P2+",
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3535,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/657700",
+                  "siteName": null
+                },
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-police-des-glaciers/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
             }
           ],
-          "lat": 45.854156,
-          "lon": 6.904055
+          "lat": 45.85360625232326,
+          "lon": 6.904724685969379
         },
         {
           "nome": "Pic Adolphe Rey",
@@ -2294,61 +2142,6 @@
           ],
           "lat": 45.85348658814526,
           "lon": 6.9038919869975235
-        },
-        {
-          "nome": "Pic Adolphe Rey",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0077",
-              "nome": "Total Plook",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-total-plook/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            },
-            {
-              "id": "FR-ARA:routes:routes-climbing:0078",
-              "nome": "Police des glaciers",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "ED-",
-              "spittatura": "P2+",
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3535,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/657700",
-                  "siteName": null
-                },
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/adolphe-rey-pic-police-des-glaciers/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.85409943,
-          "lon": 6.905282735
         },
         {
           "nome": "Pic Adolphe Rey",
@@ -4009,16 +3802,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 45.97358317,
-          "lon": 6.869802474
-        },
-        {
-          "nome": "Aiguille de la Floria",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0147",
               "nome": "La Plage",
@@ -4038,16 +3822,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 45.97155499,
-          "lon": 6.866626739
-        },
-        {
-          "nome": "Aiguille de la Floria",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0148",
               "nome": "Saga Africa + uscita Hotel Rwanda",
@@ -4069,8 +3844,8 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 45.97513899,
-          "lon": 6.86951883
+          "lat": 45.97358317,
+          "lon": 6.869802474
         },
         {
           "nome": "Aiguille de la Floria",
@@ -4343,16 +4118,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85164465744275,
-          "lon": 6.899102926131211
-        },
-        {
-          "nome": "Grand Capucin",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0159",
               "nome": "O Sole Mio",
@@ -4399,16 +4165,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.85146157,
-          "lon": 6.899027824
-        },
-        {
-          "nome": "Grand Capucin",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0161",
               "nome": "Voyages Selon Gulliver",
@@ -4430,8 +4187,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.85144662,
-          "lon": 6.899135112
+          "lat": 45.85164465744275,
+          "lon": 6.899102926131211
         },
         {
           "nome": "Grand Capucin",
@@ -4457,16 +4214,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85140918004186,
-          "lon": 6.899774636836069
-        },
-        {
-          "nome": "Grand Capucin",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0163",
               "nome": "Via dei Ragni",
@@ -4508,8 +4256,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.85143168,
-          "lon": 6.899070739
+          "lat": 45.85140918004186,
+          "lon": 6.899774636836069
         },
         {
           "nome": "Grand Capucin Eau et gaz à toutes les étages",
@@ -4830,74 +4578,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.86444787929352,
-          "lon": 6.898003219647015
-        },
-        {
-          "nome": "Pointe Lachenal",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0178",
-              "nome": "Harold e Maude (variante)",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 230.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/lachenal-pointe-harold-e-maude-variante/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.86379042,
-          "lon": 6.897912025
-        },
-        {
-          "nome": "Pointe Lachenal",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0179",
-              "nome": "Conséquence photo",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "ED-",
-              "spittatura": "P2+",
-              "tiri": null,
-              "sviluppo": 3300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3613,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/783812",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.86400708,
-          "lon": 6.898373365
-        },
-        {
-          "nome": "Pointe Lachenal",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0180",
               "nome": "Via Contamine",
@@ -4929,8 +4610,57 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.86390996,
-          "lon": 6.898083686
+          "lat": 45.86444787929352,
+          "lon": 6.898003219647015
+        },
+        {
+          "nome": "Pointe Lachenal",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0178",
+              "nome": "Harold e Maude (variante)",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 230.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/lachenal-pointe-harold-e-maude-variante/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0179",
+              "nome": "Conséquence photo",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "ED-",
+              "spittatura": "P2+",
+              "tiri": null,
+              "sviluppo": 3300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3613,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/783812",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            }
+          ],
+          "lat": 45.86379042,
+          "lon": 6.897912025
         },
         {
           "nome": "Les Dalles de l’Arveyron, settore destro",
@@ -5025,16 +4755,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.87802124,
-          "lon": 6.889554262
-        },
-        {
-          "nome": "Aiguille du Midi",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0184",
               "nome": "Via Contamine",
@@ -5393,16 +5114,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.87796895,
-          "lon": 6.889361143
-        },
-        {
-          "nome": "Aiguille du Midi",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0201",
               "nome": "Via Mazeaud+Ma Dalton",
@@ -5424,8 +5136,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.8793111,
-          "lon": 6.887424299999999
+          "lat": 45.87802124,
+          "lon": 6.889554262
         },
         {
           "nome": "Le Minaret",
@@ -6082,6 +5794,46 @@
                 }
               ],
               "tipoRoccia": "granito"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0230",
+              "nome": "Roy du Siam Dans Qual Sens?",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/petit-capucin-roy-du-siam-dans-qual-sens/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0232",
+              "nome": "Via Normale o Boccalatte",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/petit-capucin-via-normale-o-boccalatte/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
             }
           ],
           "lat": 45.85316536,
@@ -6119,35 +5871,6 @@
         {
           "nome": "Petit Capucin",
           "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0230",
-              "nome": "Roy du Siam Dans Qual Sens?",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/petit-capucin-roy-du-siam-dans-qual-sens/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85349415,
-          "lon": 6.902589797
-        },
-        {
-          "nome": "Petit Capucin",
-          "disciplina": "climbing",
           "esposizione": "e",
           "itinerari": [
             {
@@ -6178,35 +5901,6 @@
           ],
           "lat": 45.85250776,
           "lon": 6.90164566
-        },
-        {
-          "nome": "Petit Capucin",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0232",
-              "nome": "Via Normale o Boccalatte",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/petit-capucin-via-normale-o-boccalatte/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85253765,
-          "lon": 6.900959014
         },
         {
           "nome": "Petit Dru",
@@ -7246,16 +6940,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.85030326,
-          "lon": 6.898834705
-        },
-        {
-          "nome": "Chandelle du Tacul",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0276",
               "nome": "Le ligne blanche",
@@ -7277,8 +6962,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.85022479286012,
-          "lon": 6.898968815465638
+          "lat": 45.85030326,
+          "lon": 6.898834705
         },
         {
           "nome": "Clocher du Tacul",
@@ -7518,16 +7203,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.8505666839265,
-          "lon": 6.900185196619599
-        },
-        {
-          "nome": "Trident du Tacul",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0286",
               "nome": "Via Lepiney",
@@ -7547,16 +7223,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.8505175726346,
-          "lon": 6.899322887807164
-        },
-        {
-          "nome": "Trident du Tacul",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0287",
               "nome": "Week-End in Transilvania",
@@ -7578,8 +7245,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.85032567997504,
-          "lon": 6.899939774491819
+          "lat": 45.8505666839265,
+          "lon": 6.900185196619599
         },
         {
           "nome": "Trident du Tacul",
@@ -8505,16 +8172,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.06898487,
-          "lon": 5.415175561
-        },
-        {
-          "nome": "Presles",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0322",
               "nome": "Nid d’Aigle",
@@ -8770,8 +8428,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.07436918,
-          "lon": 5.382442474
+          "lat": 45.06898487,
+          "lon": 5.415175561
         },
         {
           "nome": "Presles, Paroi Rouge",
@@ -9504,16 +9162,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.91872859949833,
-          "lon": 6.296944954487338
-        },
-        {
-          "nome": "La Rosière",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0364",
               "nome": "Lithos Fair",
@@ -9533,16 +9182,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.91919079,
-          "lon": 6.297460668
-        },
-        {
-          "nome": "La Rosière",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0365",
               "nome": "Kombination",
@@ -9585,8 +9225,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.91734798,
-          "lon": 6.296588745
+          "lat": 45.91872859949833,
+          "lon": 6.296944954487338
         }
       ],
       "lat": null,
@@ -9802,6 +9442,92 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0376",
+              "nome": "Le Partage du Monde",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-le-partage-du-monde/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/57591",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0377",
+              "nome": "L’Inconnu de Toscane",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-linconnu-de-toscane/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0378",
+              "nome": "Sorry Angel",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-sorry-angel/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0379",
+              "nome": "Zauberberg",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-zauberberg/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 45.95764721,
@@ -9877,128 +9603,6 @@
           ],
           "lat": 45.955665818603585,
           "lon": 6.555427980869122
-        },
-        {
-          "nome": "Gramusset (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0376",
-              "nome": "Le Partage du Monde",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-le-partage-du-monde/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/57591",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.95710316,
-          "lon": 6.548703881688467
-        },
-        {
-          "nome": "Gramusset (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0377",
-              "nome": "L’Inconnu de Toscane",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-linconnu-de-toscane/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.95805022,
-          "lon": 6.548750239
-        },
-        {
-          "nome": "Gramusset (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0378",
-              "nome": "Sorry Angel",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-sorry-angel/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.95781901,
-          "lon": 6.548782425
-        },
-        {
-          "nome": "Gramusset (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0379",
-              "nome": "Zauberberg",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusset-paroi-de-zauberberg/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.9577882,
-          "lon": 6.548758149
         },
         {
           "nome": "Pic de Jallouvre",
@@ -10560,6 +10164,66 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0401",
+              "nome": "Faut Que ça Saigne…..",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-faut-que-ca-saigne/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0402",
+              "nome": "Passant, va dire à Sparte",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-passant-va-dire-a-sparte/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0403",
+              "nome": "Ici, l’Eau de là",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-ici-leau-de-la/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 45.9769832,
@@ -10593,93 +10257,6 @@
           ],
           "lat": 45.98153063,
           "lon": 6.587984878
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0401",
-              "nome": "Faut Que ça Saigne…..",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-faut-que-ca-saigne/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.98349881081739,
-          "lon": 6.589873153376962
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0402",
-              "nome": "Passant, va dire à Sparte",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-passant-va-dire-a-sparte/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.97859419,
-          "lon": 6.585506317
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0403",
-              "nome": "Ici, l’Eau de là",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-ici-leau-de-la/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.98181447,
-          "lon": 6.589028835
         },
         {
           "nome": "Les Vuardes",
@@ -10922,6 +10499,32 @@
               ],
               "tipoRoccia": "gneiss",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0413",
+              "nome": "Pisse and Love",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/la-pisse-cascadepisse-and-love/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/54451",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss",
+              "profiloParete": "verticale"
             }
           ],
           "lat": 45.04102251,
@@ -10955,41 +10558,6 @@
           ],
           "lat": 45.04132574,
           "lon": 6.187276839
-        },
-        {
-          "nome": "Cascade de la Pisse",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0413",
-              "nome": "Pisse and Love",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/la-pisse-cascadepisse-and-love/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/54451",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.03751033785356,
-          "lon": 6.19353109921545
         }
       ],
       "lat": null,
@@ -11066,51 +10634,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.01730773953791,
-          "lon": 6.589277014258372
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0416",
-              "nome": "Quand on tue le Cochon tout le Monde Rit, Sauf le Cochon",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 280.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/les-vuardes-quand-on-tue-le-cochon-tout-le-monde-rit-sauf-le-cochon/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/280804",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.02109181,
-          "lon": 6.594346517
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0417",
               "nome": "Exaltation",
@@ -11136,16 +10660,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.01782688,
-          "lon": 6.588363647
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0418",
               "nome": "Carlos King",
@@ -11171,16 +10686,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.0199594,
-          "lon": 6.590054984
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0419",
               "nome": "Monsieur 342",
@@ -11205,16 +10711,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.01921437,
-          "lon": 6.589346881
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0420",
               "nome": "Voyageur sans Bagage",
@@ -11240,16 +10737,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.0200786,
-          "lon": 6.591305128
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0421",
               "nome": "Entrée des Artistes",
@@ -11275,16 +10763,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.01817132,
-          "lon": 6.590312475
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0422",
               "nome": "Le Début de la Fin",
@@ -11310,51 +10789,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.02043621,
-          "lon": 6.592973226
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0423",
-              "nome": "Papy Fait de la Resistance",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/les-vuardes-papy-fait-de-la-resistance/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/305064",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.01939896,
-          "lon": 6.589851714
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0424",
               "nome": "Papy Récidive",
@@ -11379,16 +10814,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.01961927,
-          "lon": 6.589719005
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0425",
               "nome": "Vertiges de l’Oubli",
@@ -11408,16 +10834,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.01999497,
-          "lon": 6.590710021
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0426",
               "nome": "Fantasia",
@@ -11506,16 +10923,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.02307176,
-          "lon": 6.595573425
-        },
-        {
-          "nome": "Les Vuardes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0430",
               "nome": "En Dilettante",
@@ -11543,8 +10951,78 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 46.01954218,
-          "lon": 6.589518542
+          "lat": 46.01730773953791,
+          "lon": 6.589277014258372
+        },
+        {
+          "nome": "Les Vuardes",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0416",
+              "nome": "Quand on tue le Cochon tout le Monde Rit, Sauf le Cochon",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 280.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/les-vuardes-quand-on-tue-le-cochon-tout-le-monde-rit-sauf-le-cochon/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/280804",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            }
+          ],
+          "lat": 46.02109181,
+          "lon": 6.594346517
+        },
+        {
+          "nome": "Les Vuardes",
+          "disciplina": "climbing",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0423",
+              "nome": "Papy Fait de la Resistance",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/les-vuardes-papy-fait-de-la-resistance/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/305064",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            }
+          ],
+          "lat": 46.01939896,
+          "lon": 6.589851714
         }
       ],
       "lat": null,
@@ -11578,16 +11056,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.9533571,
-          "lon": 6.680767852
-        },
-        {
-          "nome": "La Croix de Fer",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0432",
               "nome": "Pilier SO",
@@ -11609,8 +11078,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.95574991,
-          "lon": 6.678363647
+          "lat": 45.9533571,
+          "lon": 6.680767852
         }
       ],
       "lat": null,
@@ -11978,16 +11447,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.39611454,
-          "lon": 6.779894828
-        },
-        {
-          "nome": "Aiguille de la Vanoise",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0448",
               "nome": "Via Desmaison-Bertrand",
@@ -12009,8 +11469,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.3960392,
-          "lon": 6.779766082
+          "lat": 45.39611454,
+          "lon": 6.779894828
         }
       ],
       "lat": null,
@@ -12635,16 +12095,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.96322364,
-          "lon": 6.243380693
-        },
-        {
-          "nome": "Aiguille Dibona",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0471",
               "nome": "Via Madier",
@@ -12704,16 +12155,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 44.937104,
-          "lon": 6.256338
-        },
-        {
-          "nome": "Aiguille Dibona",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0474",
               "nome": "Visite Obligatoire",
@@ -12781,16 +12223,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.961127235161314,
-          "lon": 6.243941902554844
-        },
-        {
-          "nome": "Aiguille Dibona",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0477",
               "nome": "Sept d’un Coup",
@@ -12810,16 +12243,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 44.96264648273429,
-          "lon": 6.241792380512243
-        },
-        {
-          "nome": "Aiguille Dibona",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0478",
               "nome": "Voie du Nain",
@@ -12839,16 +12263,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 44.96285457,
-          "lon": 6.24220848
-        },
-        {
-          "nome": "Aiguille Dibona",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0479",
               "nome": "Coup de Bamboù",
@@ -13044,8 +12459,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 44.96163994,
-          "lon": 6.243152618
+          "lat": 44.96322364,
+          "lon": 6.243380693
         },
         {
           "nome": "Encoula Barfly",
@@ -13655,16 +13070,7 @@
                 }
               ],
               "tipoRoccia": "arenaria"
-            }
-          ],
-          "lat": 45.26277460000001,
-          "lon": 6.4633449
-        },
-        {
-          "nome": "La Croix des Tetes",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0509",
               "nome": "Happy Birthday",
@@ -13692,8 +13098,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.259328,
-          "lon": 6.460346000000006
+          "lat": 45.26277460000001,
+          "lon": 6.4633449
         },
         {
           "nome": "La Croix des Tetes",
@@ -13974,45 +13380,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.97795194000001,
-          "lon": 6.581805068000013
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0518",
-              "nome": "Tango",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-tango/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.97647172,
-          "lon": 6.584088888
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0519",
               "nome": "Blue Marine Blues",
@@ -14140,10 +13508,59 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "FR-ARA:routes:routes-climbing:0526",
+              "nome": "Pilier Robinson",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-pilier-robinson/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.97871296,
-          "lon": 6.586046218
+          "lat": 45.97795194000001,
+          "lon": 6.581805068000013
+        },
+        {
+          "nome": "Tour d’Areu",
+          "disciplina": "climbing",
+          "esposizione": "w",
+          "itinerari": [
+            {
+              "id": "FR-ARA:routes:routes-climbing:0518",
+              "nome": "Tango",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-tango/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 45.97647172,
+          "lon": 6.584088888
         },
         {
           "nome": "Tour d’Areu",
@@ -14173,35 +13590,6 @@
           ],
           "lat": 45.97853403,
           "lon": 6.585102081
-        },
-        {
-          "nome": "Tour d’Areu",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-ARA:routes:routes-climbing:0526",
-              "nome": "Pilier Robinson",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/areu-tour-d-pilier-robinson/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.97844008,
-          "lon": 6.58683547
         },
         {
           "nome": "Tour d’Areu",
@@ -14452,16 +13840,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.92460603848302,
-          "lon": 6.318027383308404
-        },
-        {
-          "nome": "Arête du Sapey",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0536",
               "nome": "Les Bucherons et le Batisseur des Cairns",
@@ -14483,8 +13862,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.92510589249255,
-          "lon": 6.318205827165295
+          "lat": 45.92460603848302,
+          "lon": 6.318027383308404
         },
         {
           "nome": "Pointe Centrale du Sapey",
@@ -14907,16 +14286,7 @@
               ],
               "tipoRoccia": "dolomia",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.24692294851428,
-          "lon": 6.768953095542063
-        },
-        {
-          "nome": "Monolite di Sardières",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0552",
               "nome": "Dieu des Elfes",
@@ -14944,8 +14314,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 45.24667281268266,
-          "lon": 6.7687797539003824
+          "lat": 45.24692294851428,
+          "lon": 6.768953095542063
         }
       ],
       "lat": null,
@@ -15051,16 +14421,7 @@
               ],
               "tipoRoccia": "dolomia",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.08960999,
-          "lon": 6.466977206
-        },
-        {
-          "nome": "Pic de l’Aigle",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0556",
               "nome": "La Première",
@@ -15107,8 +14468,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 45.090096,
-          "lon": 6.466993689
+          "lat": 45.08960999,
+          "lon": 6.466977206
         },
         {
           "nome": "Pointe Emma",
@@ -15200,16 +14561,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.050736,
-          "lon": 6.941536999999999
-        },
-        {
-          "nome": "Barberine (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0561",
               "nome": "Medusa",
@@ -15229,16 +14581,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.05221211,
-          "lon": 6.943833296
-        },
-        {
-          "nome": "Barberine (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0562",
               "nome": "Vipere au Pied",
@@ -15258,16 +14601,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.0542328,
-          "lon": 6.943788528
-        },
-        {
-          "nome": "Barberine (Paroi de)",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-ARA:routes:routes-climbing:0563",
               "nome": "Sylvie Phobie",
@@ -15289,8 +14623,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.05220757,
-          "lon": 6.942930221
+          "lat": 46.050736,
+          "lon": 6.941536999999999
         },
         {
           "nome": "Barberine (Paroi de) Mirrors on the ceiling",
@@ -15926,7 +15260,7 @@
           "itinerari": [
             {
               "id": "FR-ARA:routes:routes-climbing:4356",
-              "nome": "Dru Nordwand, Allain- Leininger",
+              "nome": "Dru Nordwand, Allain - Leininger",
               "gradoObbligatorio": "5+/6- / A0",
               "gradoMassimo": "5+/6-",
               "spittatura": "P3",
@@ -23436,7 +22770,7 @@
           ]
         },
         {
-          "nome": "Saint Christophe en Oisans- Le Collet",
+          "nome": "Saint Christophe en Oisans - Le Collet",
           "disciplina": "climbing",
           "esposizione": "E",
           "lat": 44.962799,
@@ -29689,7 +29023,7 @@
           "itinerari": [
             {
               "id": "FR-ARA:routes:routes-climbing:0710",
-              "nome": "Combinaison Le Matou-Ombre et solitude- Fantomas ",
+              "nome": "Combinaison Le Matou-Ombre et solitude - Fantomas ",
               "gradoObbligatorio": null,
               "gradoMassimo": "D+",
               "spittatura": "P2",
@@ -32134,7 +31468,7 @@
           "itinerari": [
             {
               "id": "FR-ARA:routes:routes-climbing:1695",
-              "nome": "secteur beau comme un rêve- droite- heureusement que j'ai insisté",
+              "nome": "secteur beau comme un rêve - droite - heureusement que j'ai insisté",
               "gradoObbligatorio": null,
               "gradoMassimo": "6a",
               "spittatura": null,
@@ -54176,7 +53510,7 @@
             },
             {
               "id": "FR-ARA:routes:routes-climbing:3028",
-              "nome": "Château Gaspard- Plug and play !",
+              "nome": "Château Gaspard - Plug and play !",
               "gradoObbligatorio": null,
               "gradoMassimo": "ED",
               "spittatura": "P1",
@@ -62380,7 +61714,7 @@
           "itinerari": [
             {
               "id": "FR-ARA:routes:routes-climbing:1444",
-              "nome": "Face NW- Titanic",
+              "nome": "Face NW - Titanic",
               "gradoObbligatorio": null,
               "gradoMassimo": "D+",
               "spittatura": "P4+",

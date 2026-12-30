@@ -8,13 +8,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Grossglockner da Glocknerhaus",
+          "nome": "Grossglockner - Da Glocknerhaus",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "AT-2:routes:routes-mountaineering:0001",
-              "nome": "Grossglockner da Glocknerhaus",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -34,6 +34,34 @@
           ],
           "lat": 47.0699453,
           "lon": 12.7681548
+        },
+        {
+          "nome": "Kellerskopf Fallbachrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "ne",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0012",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3239.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/kellerskopf-fallbachrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.069545,
+          "lon": 12.768682
         }
       ],
       "lat": null,
@@ -44,13 +72,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Fuscherkarkopf",
+          "nome": "Fuscherkarkopf NW (Nordwest) Grat",
           "disciplina": "mountaineering",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-2:routes:routes-mountaineering:0011",
-              "nome": "Fuscherkarkopf NW (Nordwest) Grat",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": null,
@@ -80,7 +108,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Kepa – SV greben",
+          "nome": "Kepa - SV greben",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.513046,
@@ -116,7 +144,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Gartnerkofel",
+          "nome": "Gartnerkofel - Traversée NW >> SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.563297,
@@ -124,7 +152,7 @@
           "itinerari": [
             {
               "id": "AT-2:routes:routes-mountaineering:0003",
-              "nome": "Traversée NW >> SE",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -152,7 +180,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hochalmspitze – Traumfänger",
+          "nome": "Hochalmspitze - Traumfänger",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.013845,
@@ -180,7 +208,7 @@
           ]
         },
         {
-          "nome": "Hochalmspitze – Detmolder Grat (arête SW)",
+          "nome": "Hochalmspitze - Detmolder Grat (arête SW)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.007577,
@@ -208,7 +236,7 @@
           ]
         },
         {
-          "nome": "Hochalmspitze – Versante E, dalla Maltatal, Rudolstädter Weg",
+          "nome": "Hochalmspitze - Versante E, dalla Maltatal, Rudolstädter Weg",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.015112,
@@ -236,7 +264,7 @@
           ]
         },
         {
-          "nome": "Hochalmspitze – Pilier S",
+          "nome": "Hochalmspitze - Pilier S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.013903,
@@ -272,7 +300,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hocharn – Arête S via Goldzechkopf",
+          "nome": "Hocharn - Arête S via Goldzechkopf",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.070458,
@@ -308,7 +336,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Ankogel – arête SW par le Kleiner Ankogel",
+          "nome": "Ankogel - Arête SW par le Kleiner Ankogel",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.046992,
@@ -344,7 +372,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Elendschartenkopf",
+          "nome": "Elendschartenkopf - Arête NW",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.042546,
@@ -352,7 +380,7 @@
           "itinerari": [
             {
               "id": "AT-2:routes:routes-mountaineering:0008",
-              "nome": "arête NW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": null,
@@ -365,6 +393,478 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/817050",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Mallnitz",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "P 2569 - Wallnerrinne - Punkt 2569m - von Mallnitz",
+          "disciplina": "mountaineering",
+          "esposizione": "nw",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0013",
+              "nome": "Nord-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2569.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/wallnerrinne-punkt-2569m/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.001118,
+          "lon": 13.133042
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Feistritz im Rosental",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hochstuhl - Johannsenrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0014",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2237.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/hochstuhl-johannsenrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.470901,
+          "lon": 14.156348
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Ferlach",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Selenitza Ostrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0015",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1050.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2026.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/selenitza-ostrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.443578,
+          "lon": 14.250204
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Rennweg am Katschberg",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Wandspitze - Mittlere Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0016",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2623.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/wandspitze-mittlere-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.03884,
+          "lon": 13.54904
+        },
+        {
+          "nome": "Wandspitze - Rechte Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0017",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2623.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/wandspitze-rechte-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.03884,
+          "lon": 13.54904
+        },
+        {
+          "nome": "Wandspitze - Linke Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0018",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2623.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/wandspitze-linke-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.03856,
+          "lon": 13.54986
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Weißenbach",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Spitzegel Nordrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0019",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2119.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/spitzegel-nordrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.684266,
+          "lon": 13.439362
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Windisch-Bleiberg",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Pautz-Y-Rinne - Wertatscha",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0020",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2180.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/pautz-y-rinne-wertatscha/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.4677,
+          "lon": 14.215451
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Zell Pfarre",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hochobir Gipfelrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "w",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0021",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2139.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/hochobir-gipfelrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.508936,
+          "lon": 14.44618
+        },
+        {
+          "nome": "Loibler Baba Nordrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0022",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1969.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/loibler-baba-nordrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.472842,
+          "lon": 14.336537
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Hochstuhl / Stol",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hochstuhl / Stol - Johannsenrinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.438964,
+          "lon": 14.173388,
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0023",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "PD",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1280,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2237,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/717449",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Hochstuhl - Gipfelrinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.437277,
+          "lon": 14.173065,
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0024",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "PD",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1280,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2237,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/161376",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Grossglockner",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Grossglockner - Couloir Pallavicini",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.077164,
+          "lon": 12.698933,
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0025",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1700,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3798,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/919318",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Provincia di Udine",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Passo dei Cacciatori - Da S per il Canalone della Cjanevate",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.608065,
+          "lon": 12.892361,
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-mountaineering:0026",
+              "nome": "Sud-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2524,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/47213",
                   "siteName": null
                 }
               ]

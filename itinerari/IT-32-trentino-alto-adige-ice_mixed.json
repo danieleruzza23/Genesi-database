@@ -58,16 +58,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.35845496144184,
-          "lon": 11.43083813931697
-        },
-        {
-          "nome": "Aldino",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0003",
               "nome": "Cascata Eisgeist",
@@ -88,8 +79,8 @@
               ]
             }
           ],
-          "lat": 46.35911467700384,
-          "lon": 11.428950584647403
+          "lat": 46.35845496144184,
+          "lon": 11.43083813931697
         },
         {
           "nome": "Aldino",
@@ -206,16 +197,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.46931950696812,
-          "lon": 11.743626932875605
-        },
-        {
-          "nome": "Campitello di Fassa",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0008",
               "nome": "Cascata del Rio Pelous",
@@ -255,8 +237,8 @@
               ]
             }
           ],
-          "lat": 46.47737,
-          "lon": 11.743148
+          "lat": 46.46931950696812,
+          "lon": 11.743626932875605
         }
       ],
       "lat": null,
@@ -411,16 +393,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.9540981,
-          "lon": 12.0661209
-        },
-        {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0016",
               "nome": "Secondo Tornante (Cascata del) o Magersucht",
@@ -439,10 +412,105 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0018",
+              "nome": "Cascata San Francesco - Sinistra",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/valle-di-riva-di-tures-san-francesco-sinistra-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0019",
+              "nome": "Gran Cascata di Tures",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/valle-di-riva-di-tures-tures-gran-cascata-di/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0020",
+              "nome": "Cascata Crazy Diamond",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/rein-en-tures-crazy-diamond/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0021",
+              "nome": "Cascata Ursprung",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ursprung/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0022",
+              "nome": "Cascata Wagnis und Glück",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "3",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/wagnis-und-gluck-cascata-riva-di-tures/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.92522336,
-          "lon": 12.02595886
+          "lat": 46.9540981,
+          "lon": 12.0661209
         },
         {
           "nome": "Riva di Tures",
@@ -473,146 +541,6 @@
           "lon": 12.02539407
         },
         {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0018",
-              "nome": "Cascata San Francesco - Sinistra",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/valle-di-riva-di-tures-san-francesco-sinistra-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.91314664,
-          "lon": 11.99463066
-        },
-        {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0019",
-              "nome": "Gran Cascata di Tures",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/valle-di-riva-di-tures-tures-gran-cascata-di/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.91229647,
-          "lon": 11.98950227
-        },
-        {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0020",
-              "nome": "Cascata Crazy Diamond",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/rein-en-tures-crazy-diamond/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.93719488,
-          "lon": 12.04929828
-        },
-        {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0021",
-              "nome": "Cascata Ursprung",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ursprung/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.93455758,
-          "lon": 12.1114397
-        },
-        {
-          "nome": "Riva di Tures",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0022",
-              "nome": "Cascata Wagnis und Glück",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "3",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/wagnis-und-gluck-cascata-riva-di-tures/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.93379567,
-          "lon": 12.10184812
-        },
-        {
           "nome": "Reintal / Taufers",
           "disciplina": "ice_mixed",
           "esposizione": null,
@@ -632,6 +560,25 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/utopia/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0025",
+              "nome": "Knecht Ruprecht",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M7-",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 195.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/knecht-ruprecht-rein-in-taufers/",
                   "siteName": null
                 }
               ]
@@ -667,34 +614,6 @@
           ],
           "lat": 46.92055,
           "lon": 12.00406
-        },
-        {
-          "nome": "Reintal / Taufers",
-          "disciplina": "ice_mixed",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0025",
-              "nome": "Knecht Ruprecht",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M7-",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 195.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/knecht-ruprecht-rein-in-taufers/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.927915,
-          "lon": 12.044741
         }
       ],
       "lat": null,
@@ -830,16 +749,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.501825840202194,
-          "lon": 11.807136169311518
-        },
-        {
-          "nome": "Sass Pordoi",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0031",
               "nome": "Cascata Avatar",
@@ -858,10 +768,48 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0035",
+              "nome": "Avatar - Pordoi Nordwestwand",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M6",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2950.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/avatar-pordoi-nordwestwand/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0036",
+              "nome": "Via Snowboard - Sass Pordoi",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M4",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 245.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2950.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/via-snowboard-sass-pordoi/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.48881280000001,
-          "lon": 11.8117568
+          "lat": 46.501825840202194,
+          "lon": 11.807136169311518
         },
         {
           "nome": "Sass Pordoi (Goulottina del)",
@@ -946,62 +894,6 @@
           ],
           "lat": 46.504045,
           "lon": 11.801744
-        },
-        {
-          "nome": "Sass Pordoi",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0035",
-              "nome": "Avatar- Pordoi Nordwestwand",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M6",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/avatar-pordoi-nordwestwand/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.505141,
-          "lon": 11.805432
-        },
-        {
-          "nome": "Sass Pordoi",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0036",
-              "nome": "Via Snowboard- Sass Pordoi",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M4",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 245.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/via-snowboard-sass-pordoi/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.505259,
-          "lon": 11.805636
         },
         {
           "nome": "Pordoi Westwand",
@@ -1281,16 +1173,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.55590932,
-          "lon": 11.85364723
-        },
-        {
-          "nome": "Colfosco",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0046",
               "nome": "Cascata Onda su Onda",
@@ -1309,16 +1192,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.55372549,
-          "lon": 11.85141563
-        },
-        {
-          "nome": "Colfosco",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0047",
               "nome": "Cascata Spada di Damocle",
@@ -1337,16 +1211,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.55378452,
-          "lon": 11.85141563
-        },
-        {
-          "nome": "Colfosco",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0048",
               "nome": "Cascata Solo per Pochi",
@@ -1365,16 +1230,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.55343037,
-          "lon": 11.85047149
-        },
-        {
-          "nome": "Colfosco",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0049",
               "nome": "Cascata Exner",
@@ -1395,8 +1251,8 @@
               ]
             }
           ],
-          "lat": 46.54026638,
-          "lon": 11.82616647
+          "lat": 46.55590932,
+          "lon": 11.85364723
         },
         {
           "nome": "Colfosco",
@@ -1557,16 +1413,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.44089289342804,
-          "lon": 11.616274349768062
-        },
-        {
-          "nome": "Rifugio Fronza",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0055",
               "nome": "Cascata dei Pollici",
@@ -1587,8 +1434,8 @@
               ]
             }
           ],
-          "lat": 46.438992790442335,
-          "lon": 11.617776386816402
+          "lat": 46.44089289342804,
+          "lon": 11.616274349768062
         }
       ],
       "lat": null,
@@ -1713,16 +1560,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.574584,
-          "lon": 11.668317
-        },
-        {
-          "nome": "Ortisei",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0060",
               "nome": "Cascata Il Figlio",
@@ -1743,8 +1581,8 @@
               ]
             }
           ],
-          "lat": 46.56286414560374,
-          "lon": 11.683530328400552
+          "lat": 46.574584,
+          "lon": 11.668317
         }
       ],
       "lat": null,
@@ -1813,6 +1651,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0065",
+              "nome": "Cascata Palin Paletta",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/palin-paletta-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.27031638439527,
@@ -1846,16 +1703,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.304786,
-          "lon": 10.73853492
-        },
-        {
-          "nome": "Ossana",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0064",
               "nome": "Cascata Grande",
@@ -1876,36 +1724,8 @@
               ]
             }
           ],
-          "lat": 46.3333333,
-          "lon": 10.75
-        },
-        {
-          "nome": "Ossana",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0065",
-              "nome": "Cascata Palin Paletta",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/palin-paletta-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.276851530000016,
-          "lon": 10.745658871376946
+          "lat": 46.304786,
+          "lon": 10.73853492
         }
       ],
       "lat": null,
@@ -1966,6 +1786,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0070",
+              "nome": "Cascata Forcella Magna",
+              "gradoObbligatorio": "I",
+              "gradoMassimo": "3",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/forcella-magna-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.06924,
@@ -2017,34 +1856,6 @@
           ],
           "lat": 46.110188,
           "lon": 11.614685
-        },
-        {
-          "nome": "Valsugana",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0070",
-              "nome": "Cascata Forcella Magna",
-              "gradoObbligatorio": "I",
-              "gradoMassimo": "3",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/forcella-magna-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.14927545,
-          "lon": 11.585083
         }
       ],
       "lat": null,
@@ -2337,6 +2148,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0084",
+              "nome": "Cascata Salto degli Angeli",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/val-di-rabbi-salto-degli-angeli-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.38690542,
@@ -2370,16 +2200,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.38889362,
-          "lon": 10.83212902
-        },
-        {
-          "nome": "Val di Rabbi",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0083",
               "nome": "Cascata Madre",
@@ -2398,21 +2219,12 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.38511963,
-          "lon": 10.82966321
-        },
-        {
-          "nome": "Val di Rabbi",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
-              "id": "IT-32:routes:routes-ice_mixed:0084",
-              "nome": "Cascata Salto degli Angeli",
+              "id": "IT-32:routes:routes-ice_mixed:0086",
+              "nome": "Cascata Salto Mortale",
               "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
+              "gradoMassimo": "3+",
               "spittatura": null,
               "tiri": null,
               "sviluppo": 150.0,
@@ -2422,14 +2234,14 @@
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/val-di-rabbi-salto-degli-angeli-cascata/",
+                  "url": "https://www.gulliver.it/itinerari/val-di-rabbi-salto-mortale-cascata/",
                   "siteName": null
                 }
               ]
             }
           ],
-          "lat": 46.4012089,
-          "lon": 10.8470758
+          "lat": 46.38889362,
+          "lon": 10.83212902
         },
         {
           "nome": "Val di Rabbi",
@@ -2454,44 +2266,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.3856029,
-          "lon": 10.83101749
-        },
-        {
-          "nome": "Val di Rabbi",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0086",
-              "nome": "Cascata Salto Mortale",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/val-di-rabbi-salto-mortale-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.399845,
-          "lon": 10.843802
-        },
-        {
-          "nome": "Val di Rabbi",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0087",
               "nome": "Cascata Pisoni di Tassè",
@@ -2512,8 +2287,8 @@
               ]
             }
           ],
-          "lat": 46.39276638,
-          "lon": 10.86084365
+          "lat": 46.3856029,
+          "lon": 10.83101749
         }
       ],
       "lat": null,
@@ -3065,6 +2840,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0125",
+              "nome": "cascata dello Spallone",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "4+,5/IV",
+              "spittatura": null,
+              "tiri": 8,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3081.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/SpalloneSassolungo-cascataSpallone/6/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.51605541,
@@ -3177,16 +2971,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.58055972999999,
-          "lon": 11.814987021376968
-        },
-        {
-          "nome": "Vallunga",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0112",
               "nome": "Cascata Teufelsegeige",
@@ -3243,10 +3028,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0117",
+              "nome": "Cascata Piovra di destra",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vallungapiovra-di-destra-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.56469779999999,
-          "lon": 11.7775044
+          "lat": 46.58055972999999,
+          "lon": 11.814987021376968
         },
         {
           "nome": "Vallunga",
@@ -3271,16 +3075,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.58057456,
-          "lon": 11.79948806
-        },
-        {
-          "nome": "Vallunga",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0116",
               "nome": "Cascata Once in a Lifetime",
@@ -3301,36 +3096,8 @@
               ]
             }
           ],
-          "lat": 46.57467472,
-          "lon": 11.81660708
-        },
-        {
-          "nome": "Vallunga",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0117",
-              "nome": "Cascata Piovra di destra",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/vallungapiovra-di-destra-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57194587,
-          "lon": 11.80382904
+          "lat": 46.58057456,
+          "lon": 11.79948806
         },
         {
           "nome": "Vallunga",
@@ -3352,6 +3119,44 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/missione-impossibile-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0120",
+              "nome": "Cascata Droc",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/i-droc-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0121",
+              "nome": "Cascata Super Droc",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/super-droc-cascata/",
                   "siteName": null
                 }
               ]
@@ -3387,62 +3192,6 @@
           ],
           "lat": 46.5875144,
           "lon": 11.79590835
-        },
-        {
-          "nome": "Vallunga",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0120",
-              "nome": "Cascata Droc",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/i-droc-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57042658,
-          "lon": 11.78318023
-        },
-        {
-          "nome": "Vallunga",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0121",
-              "nome": "Cascata Super Droc",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/super-droc-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57078062,
-          "lon": 11.77940368
         },
         {
           "nome": "Vallunga",
@@ -3527,34 +3276,6 @@
           ],
           "lat": 46.550013,
           "lon": 11.806984
-        },
-        {
-          "nome": "Spallone del Sassolungo",
-          "disciplina": "ice_mixed",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0125",
-              "nome": "cascata dello Spallone",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "4+,5/IV",
-              "spittatura": null,
-              "tiri": 8,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3081.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/SpalloneSassolungo-cascataSpallone/6/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.51605541,
-          "lon": 11.73734664
         }
       ],
       "lat": null,
@@ -3587,16 +3308,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.84841256,
-          "lon": 10.59820175
-        },
-        {
-          "nome": "Storo",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0127",
               "nome": "Cascata E’ Nata una Stella",
@@ -3617,8 +3329,8 @@
               ]
             }
           ],
-          "lat": 45.85116265,
-          "lon": 10.60077667
+          "lat": 45.84841256,
+          "lon": 10.59820175
         }
       ],
       "lat": null,
@@ -3651,16 +3363,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.0383118,
-          "lon": 10.49233612
-        },
-        {
-          "nome": "Lago di Campo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0129",
               "nome": "Cascata Campesina",
@@ -3681,8 +3384,8 @@
               ]
             }
           ],
-          "lat": 46.03586898,
-          "lon": 10.49334883
+          "lat": 46.0383118,
+          "lon": 10.49233612
         },
         {
           "nome": "Diga di Malga Boazzo",
@@ -3704,6 +3407,68 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/sogno-del-gran-scozzese-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0133",
+              "nome": "Cascata Regina del Lago - Ramo sx",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/regina-del-lago-cascata-ramo-sx/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0139",
+              "nome": "Cascata Giazzo Pazzo",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "2+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/giazzo-pazzo-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0143",
+              "nome": "Cascata Regina del Lago - Ramo dx",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/regina-del-lago-cascata-ramo-dx/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=204",
                   "siteName": null
                 }
               ]
@@ -3732,6 +3497,44 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/la-figlia-illegittima-della-regina/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0135",
+              "nome": "Cascata Cammel Trohpy",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cammel-trohpy-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0142",
+              "nome": "Cascata Placca Multistrato",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/placca-multistrato-cascata/",
                   "siteName": null
                 }
               ]
@@ -3768,44 +3571,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.00912404,
-          "lon": 10.51580429
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0133",
-              "nome": "Cascata Regina del Lago - Ramo sx",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/regina-del-lago-cascata-ramo-sx/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.00161227,
-          "lon": 10.51391601
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0134",
               "nome": "Cascata Proxima Centauri",
@@ -3829,44 +3595,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.99922737,
-          "lon": 10.50086975
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0135",
-              "nome": "Cascata Cammel Trohpy",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cammel-trohpy-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.00948172,
-          "lon": 10.51465988
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0136",
               "nome": "Cascata Calypso",
@@ -3887,8 +3616,8 @@
               ]
             }
           ],
-          "lat": 45.99731937,
-          "lon": 10.52404403
+          "lat": 46.00912404,
+          "lon": 10.51580429
         },
         {
           "nome": "Diga di Malga Boazzo",
@@ -3941,44 +3670,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.00268544,
-          "lon": 10.51872253
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0139",
-              "nome": "Cascata Giazzo Pazzo",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "2+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/giazzo-pazzo-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.00927307,
-          "lon": 10.51481723
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0140",
               "nome": "Cascata Tarzan",
@@ -3997,16 +3689,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.01103163,
-          "lon": 10.51631927
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0141",
               "nome": "Cascata Re Azul",
@@ -4027,69 +3710,8 @@
               ]
             }
           ],
-          "lat": 46.02795859,
-          "lon": 10.51580429
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0142",
-              "nome": "Cascata Placca Multistrato",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/placca-multistrato-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.99481503,
-          "lon": 10.51992416
-        },
-        {
-          "nome": "Diga di Malga Boazzo",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0143",
-              "nome": "Cascata Regina del Lago - Ramo dx",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/regina-del-lago-cascata-ramo-dx/",
-                  "siteName": null
-                },
-                {
-                  "provider": "onice",
-                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=4&id=204",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.0025662,
-          "lon": 10.51322937
+          "lat": 46.00268544,
+          "lon": 10.51872253
         },
         {
           "nome": "Diga di Malga Boazzo, Circolo del Gelo",
@@ -4142,16 +3764,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.99720012,
-          "lon": 10.4903984
-        },
-        {
-          "nome": "Diga di Malga Boazzo, Malga Leno",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0146",
               "nome": "Cascata Valzer della Candela",
@@ -4172,8 +3785,8 @@
               ]
             }
           ],
-          "lat": 45.99588833,
-          "lon": 10.49451828
+          "lat": 45.99720012,
+          "lon": 10.4903984
         },
         {
           "nome": "Limes",
@@ -4254,16 +3867,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.97358317,
-          "lon": 10.55631637
-        },
-        {
-          "nome": "Limes, Vallone di Remir",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0150",
               "nome": "Cascata Profumo di Ghiaccio",
@@ -4284,8 +3888,8 @@
               ]
             }
           ],
-          "lat": 45.97608848,
-          "lon": 10.55056571
+          "lat": 45.97358317,
+          "lon": 10.55631637
         },
         {
           "nome": "Cascata di Ribor",
@@ -4394,6 +3998,44 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0156",
+              "nome": "Cascata Ira di Beppe",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ira-di-beppe/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0158",
+              "nome": "Candela di Tita",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/tita-candela-di/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 45.9664842,
@@ -4430,34 +4072,6 @@
         {
           "nome": "Valdaone",
           "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0156",
-              "nome": "Cascata Ira di Beppe",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ira-di-beppe/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.96946707,
-          "lon": 10.56867599
-        },
-        {
-          "nome": "Valdaone",
-          "disciplina": "ice_mixed",
           "esposizione": "n",
           "itinerari": [
             {
@@ -4482,34 +4096,6 @@
           ],
           "lat": 46.03683722,
           "lon": 10.49674987
-        },
-        {
-          "nome": "Valdaone",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0158",
-              "nome": "Candela di Tita",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/tita-candela-di/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.9661859,
-          "lon": 10.57717323
         },
         {
           "nome": "Valdaone",
@@ -4670,6 +4256,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0222",
+              "nome": "Fossil",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 60.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1750.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/fossil-bletterbachschlucht-gorz/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.3575,
@@ -4717,16 +4322,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.3625,
-          "lon": 11.4166
-        },
-        {
-          "nome": "Butterloch",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0221",
               "nome": "Namenlos - Bletterbachschlucht",
@@ -4747,36 +4343,8 @@
               ]
             }
           ],
-          "lat": 46.359213,
-          "lon": 11.433034
-        },
-        {
-          "nome": "Bletterbachschlucht Gorz",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0222",
-              "nome": "Fossil",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 60.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1750.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/fossil-bletterbachschlucht-gorz/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.3583627,
-          "lon": 11.4363215
+          "lat": 46.3625,
+          "lon": 11.4166
         }
       ],
       "lat": null,
@@ -4809,16 +4377,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.9032,
-          "lon": 12.1384
-        },
-        {
-          "nome": "Wildgall Nordostwand",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0224",
               "nome": "Seltene Erden",
@@ -4858,8 +4417,8 @@
               ]
             }
           ],
-          "lat": 46.9045,
-          "lon": 12.1369
+          "lat": 46.9032,
+          "lon": 12.1384
         },
         {
           "nome": "Hochflachkofel Westwand",
@@ -4884,16 +4443,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.8977819,
-          "lon": 12.1170858
-        },
-        {
-          "nome": "Hochflachkofel Westwand",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0227",
               "nome": "Hexentango",
@@ -4914,8 +4464,8 @@
               ]
             }
           ],
-          "lat": 46.89632145,
-          "lon": 12.11582399
+          "lat": 46.8977819,
+          "lon": 12.1170858
         },
         {
           "nome": "Wildgall Nordostpfeiler",
@@ -5076,6 +4626,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0234",
+              "nome": "Pisciadu Eisfall",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI4",
+              "spittatura": "P3",
+              "tiri": 3,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3152.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/pisciadu-eisfall-sella/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.54315,
@@ -5108,34 +4677,6 @@
           ],
           "lat": 46.54339,
           "lon": 11.85239
-        },
-        {
-          "nome": "Sella",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0234",
-              "nome": "Pisciadu Eisfall",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI4",
-              "spittatura": "P3",
-              "tiri": 3,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3152.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/pisciadu-eisfall-sella/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.54303,
-          "lon": 11.831949999999999
         },
         {
           "nome": "Sella",
@@ -5222,7 +4763,7 @@
           "lon": 11.84259
         },
         {
-          "nome": "Sellastock- Boe",
+          "nome": "Sellastock - Boe",
           "disciplina": "ice_mixed",
           "esposizione": "n",
           "itinerari": [
@@ -5327,6 +4868,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0243",
+              "nome": "via Hruschka invernale",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M4+ e WI4+",
+              "spittatura": null,
+              "tiri": 10,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MurDePisciadu-viaHruschkaInvernale/726/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.5423,
@@ -5359,34 +4919,6 @@
           ],
           "lat": 46.546944,
           "lon": 11.820653
-        },
-        {
-          "nome": "Mur de Pisciadù",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0243",
-              "nome": "via Hruschka invernale",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M4+ e WI4+",
-              "spittatura": null,
-              "tiri": 10,
-              "sviluppo": 500.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MurDePisciadu-viaHruschkaInvernale/726/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5423,
-          "lon": 11.8238
         }
       ],
       "lat": null,
@@ -5419,16 +4951,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.48147,
-          "lon": 11.214142
-        },
-        {
-          "nome": "Gantkofel",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0245",
               "nome": "Grosser und Kleiner Prissianer Eisfall",
@@ -5449,8 +4972,8 @@
               ]
             }
           ],
-          "lat": 46.506559,
-          "lon": 11.191404
+          "lat": 46.48147,
+          "lon": 11.214142
         }
       ],
       "lat": null,
@@ -5793,16 +5316,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.51566,
-          "lon": 11.80817
-        },
-        {
-          "nome": "Gruppo del Sella, Val Lasties, Torre di Roces",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0257",
               "nome": "cascata Goulottina",
@@ -5895,16 +5409,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.6703,
-          "lon": 12.1503
-        },
-        {
-          "nome": "Rauhe Gaisl",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0261",
               "nome": "Guasborscht",
@@ -5923,16 +5428,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.6704,
-          "lon": 12.1505
-        },
-        {
-          "nome": "Rauhe Gaisl",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0262",
               "nome": "Eiserne Jungfrau",
@@ -5953,8 +5449,8 @@
               ]
             }
           ],
-          "lat": 46.6704,
-          "lon": 12.1502
+          "lat": 46.6703,
+          "lon": 12.1503
         }
       ],
       "lat": null,
@@ -6043,16 +5539,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.9354,
-          "lon": 12.0512
-        },
-        {
-          "nome": "Reintal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0266",
               "nome": "Zirmol",
@@ -6071,10 +5558,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0274",
+              "nome": "Argos",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M9",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1700.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/argos-reintal/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.93967969,
-          "lon": 12.06095409
+          "lat": 46.9354,
+          "lon": 12.0512
         },
         {
           "nome": "Reintal / Taufers",
@@ -6099,16 +5605,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.9310826,
-          "lon": 12.1159974
-        },
-        {
-          "nome": "Reintal / Taufers",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0268",
               "nome": "Ursprung Couloir",
@@ -6127,16 +5624,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.929717600000004,
-          "lon": 12.1140834
-        },
-        {
-          "nome": "Reintal / Taufers",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0269",
               "nome": "Tristenbach Eisfall",
@@ -6157,8 +5645,8 @@
               ]
             }
           ],
-          "lat": 46.9359022,
-          "lon": 12.0944238
+          "lat": 46.9310826,
+          "lon": 12.1159974
         },
         {
           "nome": "Reintal / Taufers",
@@ -6271,34 +5759,6 @@
           ],
           "lat": 46.9327816,
           "lon": 12.120279
-        },
-        {
-          "nome": "Reintal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0274",
-              "nome": "Argos",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M9",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1700.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/argos-reintal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.921396,
-          "lon": 12.016372
         }
       ],
       "lat": null,
@@ -6386,16 +5846,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.8962,
-          "lon": 12.0535
-        },
-        {
-          "nome": "Wasserkopf",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0278",
               "nome": "Hakuna Matata, Wasserkopf Nordwand",
@@ -6414,16 +5865,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.8959,
-          "lon": 12.0544
-        },
-        {
-          "nome": "Wasserkopf",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0279",
               "nome": "Kammerlander-Beikircher, Wasserkopf Nordwand",
@@ -6444,8 +5886,8 @@
               ]
             }
           ],
-          "lat": 46.8963,
-          "lon": 12.0552
+          "lat": 46.8962,
+          "lon": 12.0535
         },
         {
           "nome": "Reintal",
@@ -6467,6 +5909,25 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/kaffee-coretto-reintal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0283",
+              "nome": "Affogato",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI7",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/affogato-reintal/",
                   "siteName": null
                 }
               ]
@@ -6530,34 +5991,6 @@
           ],
           "lat": 46.895685,
           "lon": 12.040558
-        },
-        {
-          "nome": "Reintal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0283",
-              "nome": "Affogato",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI7",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/affogato-reintal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.912223,
-          "lon": 11.990054
         },
         {
           "nome": "Weißzint Nordwand",
@@ -6690,16 +6123,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.57563,
-          "lon": 11.78717
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0288",
               "nome": "Happy New Year",
@@ -6720,8 +6144,8 @@
               ]
             }
           ],
-          "lat": 46.571879,
-          "lon": 11.800952
+          "lat": 46.57563,
+          "lon": 11.78717
         },
         {
           "nome": "Murfreit Turm",
@@ -6846,16 +6270,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.9798,
-          "lon": 11.3391
-        },
-        {
-          "nome": "Pflerscher Tribulaun Südwand",
-          "disciplina": "ice_mixed",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0293",
               "nome": "Der gespaltene König",
@@ -6876,8 +6291,8 @@
               ]
             }
           ],
-          "lat": 46.98350595,
-          "lon": 11.33628379
+          "lat": 46.9798,
+          "lon": 11.3391
         }
       ],
       "lat": null,
@@ -7537,16 +6952,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.5173,
-          "lon": 10.5282
-        },
-        {
-          "nome": "Pleishorn",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0317",
               "nome": "Gnadenlos",
@@ -7567,8 +6973,8 @@
               ]
             }
           ],
-          "lat": 46.5176,
-          "lon": 10.5309
+          "lat": 46.5173,
+          "lon": 10.5282
         }
       ],
       "lat": null,
@@ -7859,16 +7265,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.57109,
-          "lon": 11.81658
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0328",
               "nome": "Teufelsgeige",
@@ -8020,10 +7417,67 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0338",
+              "nome": "Tigermaul",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M8",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 60.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2419.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/tigermaul-langental/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0344",
+              "nome": "Saxophon",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 40.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2426.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/saxophon-langental/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-32:routes:routes-ice_mixed:0351",
+              "nome": "Tunnel - Perla Azurra",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI4+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2426.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/tunnel-perla-azurra-langental/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.57032,
-          "lon": 11.80343
+          "lat": 46.57109,
+          "lon": 11.81658
         },
         {
           "nome": "Lagental",
@@ -8080,34 +7534,6 @@
           ],
           "lat": 46.51788,
           "lon": 11.73699
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0338",
-              "nome": "Tigermaul",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M8",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 60.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2419.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/tigermaul-langental/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57136,
-          "lon": 11.81302
         },
         {
           "nome": "Langental",
@@ -8170,16 +7596,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.577,
-          "lon": 11.7894
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0342",
               "nome": "Zauberflöte und Papageno",
@@ -8217,38 +7634,29 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.5796,
-          "lon": 11.7996
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
-              "id": "IT-32:routes:routes-ice_mixed:0344",
-              "nome": "Saxophon",
+              "id": "IT-32:routes:routes-ice_mixed:0353",
+              "nome": "Birthday Crack",
               "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P2",
+              "gradoMassimo": "M5+",
+              "spittatura": "P3",
               "tiri": null,
-              "sviluppo": 40.0,
+              "sviluppo": 200.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": 2426.0,
+              "quotaMassima": 2000.0,
               "links": [
                 {
                   "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/saxophon-langental/",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/kopie-zauberfloete-und-papageno-langental/",
                   "siteName": null
                 }
               ]
             }
           ],
-          "lat": 46.570069,
-          "lon": 11.802967
+          "lat": 46.577,
+          "lon": 11.7894
         },
         {
           "nome": "Murfreit Turm",
@@ -8298,7 +7706,7 @@
           "lon": 11.802365
         },
         {
-          "nome": "Langkofel NO- Wand",
+          "nome": "Langkofel NO - Wand",
           "disciplina": "ice_mixed",
           "esposizione": "ne",
           "itinerari": [
@@ -8404,44 +7812,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.582477,
-          "lon": 11.796314
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0351",
-              "nome": "Tunnel - Perla Azurra",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI4+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2426.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/tunnel-perla-azurra-langental/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5795234,
-          "lon": 11.831324500000001
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-32:routes:routes-ice_mixed:0352",
               "nome": "Ein Tag zum Träumen",
@@ -8462,36 +7833,8 @@
               ]
             }
           ],
-          "lat": 46.583044,
-          "lon": 11.822226
-        },
-        {
-          "nome": "Langental",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-32:routes:routes-ice_mixed:0353",
-              "nome": "Birthday Crack",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M5+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/kopie-zauberfloete-und-papageno-langental/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5778687,
-          "lon": 11.7998067
+          "lat": 46.582477,
+          "lon": 11.796314
         },
         {
           "nome": "Torre Vitty",

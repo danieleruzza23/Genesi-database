@@ -50,7 +50,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0002",
-              "nome": "Monte Carmo di Loano - Da Case Principe per Giogo di Giustenice",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -180,7 +180,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Leco (Colle del) da Cravasco",
+          "nome": "Leco (Colle del) - Da Cravasco",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -278,7 +278,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0009",
-              "nome": "Monte Pavaglione - Monte Faiotto, Roccianera da Campo Ligure, giro",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -300,7 +300,7 @@
           "lon": 8.933988
         },
         {
-          "nome": "Monte Reixa - Da Sambuco, per il versante Rio Malanotte – Gava",
+          "nome": "Monte Reixa - Da Sambuco, per il versante Rio Malanotte - Gava",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -632,7 +632,7 @@
           "lon": 7.746624117660539
         },
         {
-          "nome": "Sanremo – Gauzzi Tino (Rifugio) da Monesi",
+          "nome": "Sanremo - Gauzzi Tino (Rifugio) da Monesi",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -810,7 +810,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0026",
-              "nome": "Monte Beigua - Dal Colle del Giovo",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -874,7 +874,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0028",
-              "nome": "Monte Antola - Da Caprile",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -976,34 +976,6 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Aiona - Canalone NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-skialp:0031",
-              "nome": "Nord-est",
-              "gradoObbligatorio": "BSA",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 309.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1701.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/aiona-monte-canalone-ne/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.547386,
-          "lon": 9.450447
-        },
-        {
           "nome": "Monte Aiona - Da Amborzasco",
           "disciplina": "skialp",
           "esposizione": null,
@@ -1038,7 +1010,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0033",
-              "nome": "Monte Aiona - Dalla Val d’Aveto",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1088,13 +1060,13 @@
           "lon": 9.471330642
         },
         {
-          "nome": "Monte Groppo Rosso - Da Rocca d’Aveto, Ciapa Liscia",
+          "nome": "Monte Groppo Rosso - Da Rocca d’Aveto, Ciapa Liscia - Valle Tribolata",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0035",
-              "nome": "Valle Tribolata",
+              "nome": "-",
               "gradoObbligatorio": "OS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1144,34 +1116,6 @@
           "lon": 9.450447
         },
         {
-          "nome": "Monte Maggiorasca - Da Rocca d’Aveto per il Canale Martincano",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-skialp:0037",
-              "nome": "Sud-ovest",
-              "gradoObbligatorio": "MSA",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 549.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1799.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/maggiorasca-monte-da-rocca-daveto-per-il-canale-martincano/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.5526185,
-          "lon": 9.4707405
-        },
-        {
           "nome": "Monte Maggiorasca - E Monte Bue da Rocca d’Aveto",
           "disciplina": "skialp",
           "esposizione": null,
@@ -1194,16 +1138,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.55633678875356,
-          "lon": 9.486744909028015
-        },
-        {
-          "nome": "Monte Maggiorasca - E Monte Bue da Rocca d’Aveto",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-skialp:0039",
               "nome": "Ovest",
@@ -1224,8 +1159,8 @@
               ]
             }
           ],
-          "lat": 44.547386,
-          "lon": 9.450447
+          "lat": 44.55633678875356,
+          "lon": 9.486744909028015
         },
         {
           "nome": "Monte Maggiorasca - E Monte Bue da Roncolongo",
@@ -1262,7 +1197,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0041",
-              "nome": "Monte Penna - Dalla Casa Forestale",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1334,7 +1269,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0043",
-              "nome": "Monte Gottero - Da Chiusola",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1464,13 +1399,13 @@
           "lon": 9.158906936
         },
         {
-          "nome": "Antola, Carmo, Chiappo, Ebro (Monti) da Donetta a Caldirola, traversata delle 11c ime",
+          "nome": "Antola, Carmo, Chiappo, Ebro (Monti) - Da Donetta a Caldirola, traversata delle 11c ime",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0047",
-              "nome": "Antola, Carmo, Chiappo, Ebro (Monti) da Donetta a Caldirola, traversata delle 11c ime",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1506,7 +1441,7 @@
           "itinerari": [
             {
               "id": "IT-42:routes:routes-skialp:0048",
-              "nome": "Monte Saccarello - Monte Frontè, Cima Garlenda da Monesi, anello",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1528,7 +1463,7 @@
           "lon": 7.746631070639052
         },
         {
-          "nome": "Sanremo – Guazzi Tino (Rifugio) da Monesi di Triora",
+          "nome": "Sanremo - Guazzi Tino (Rifugio) da Monesi di Triora",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -1648,34 +1583,6 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Rocca Crocetta - Dal Passo del Faiallo per il Canale Sud",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-skialp:0053",
-              "nome": "Sud",
-              "gradoObbligatorio": "BS",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1100.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/crocetta-rocca-dal-passo-del-faiallo-per-il-canale-sud/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.4615617,
-          "lon": 8.667445799
-        },
-        {
           "nome": "Cima Pian di Lerca - Da Vara Inferiore",
           "disciplina": "skialp",
           "esposizione": null,
@@ -1748,7 +1655,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Garlenda – Par Monesi di Triora",
+          "nome": "Garlenda - Par Monesi di Triora",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 44.069349,
@@ -1784,7 +1691,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Reixa (Reisa) – dal colle del Faiallo",
+          "nome": "Monte Reixa (Reisa) - Dal colle del Faiallo",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 44.450861,

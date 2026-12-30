@@ -31,16 +31,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.205201,
-          "lon": 8.743675
-        },
-        {
-          "nome": "Avegno, Scaladri",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0002",
               "nome": "Taroc + Stadera",
@@ -60,16 +51,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.21081385,
-          "lon": 8.748679161
-        },
-        {
-          "nome": "Avegno, Scaladri",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0003",
               "nome": "Stadera",
@@ -109,16 +91,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.2021338,
-          "lon": 8.7439305
-        },
-        {
-          "nome": "Avegno, Scaladri",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0005",
               "nome": "Fantasia",
@@ -140,8 +113,8 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.2114653,
-          "lon": 8.7515788
+          "lat": 46.205201,
+          "lon": 8.743675
         },
         {
           "nome": "Scaladri Tasso + Pesanteur a la tete + Acquaplaning + Micio Spillo",
@@ -254,16 +227,7 @@
               ],
               "tipoRoccia": "gneiss",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.48682,
-          "lon": 8.47519
-        },
-        {
-          "nome": "2a torre",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0010",
               "nome": "Inrika",
@@ -285,8 +249,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.51002262,
-          "lon": 8.450500498
+          "lat": 46.48682,
+          "lon": 8.47519
         },
         {
           "nome": "Torre Centrale",
@@ -442,16 +406,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.50571814,
-          "lon": 8.510541915
-        },
-        {
-          "nome": "Poncione di Cassina Baggio",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0015",
               "nome": "Herbstwind",
@@ -471,16 +426,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.517532,
-          "lon": 8.504791259
-        },
-        {
-          "nome": "Poncione di Cassina Baggio",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0016",
               "nome": "A Paris J’ai Connu Mieux Bertrand",
@@ -500,10 +446,30 @@
                 }
               ],
               "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0021",
+              "nome": "via Dr. Gruen Nils",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 12,
+              "sviluppo": 420.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2621.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/PoncioneCassinaBaggio-viaGruenNils/298/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.49424139,
-          "lon": 8.454200592
+          "lat": 46.50571814,
+          "lon": 8.510541915
         },
         {
           "nome": "Poncione di Cassina Baggio Dr. Gruen Nils",
@@ -628,45 +594,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.50825825,
-          "lon": 8.475679721
-        },
-        {
-          "nome": "Poncione di Cassina Baggio",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0021",
-              "nome": "via Dr. Gruen Nils",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 12,
-              "sviluppo": 420.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2621.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/PoncioneCassinaBaggio-viaGruenNils/298/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.50571814,
-          "lon": 8.510541915
-        },
-        {
-          "nome": "Poncione di Ruino",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0022",
               "nome": "via Danielli-Pohl",
@@ -796,16 +724,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.330171924441885,
-          "lon": 8.49161047028939
-        },
-        {
-          "nome": "Heij Barg",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0026",
               "nome": "Sereno Variabile",
@@ -827,8 +746,8 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.3298615,
-          "lon": 8.490886688
+          "lat": 46.330171924441885,
+          "lon": 8.49161047028939
         }
       ],
       "lat": null,
@@ -1019,6 +938,26 @@
                 }
               ],
               "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0034",
+              "nome": "Sergeant Pepper’s",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/calnegia-sergeant-peppers/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
           "lat": 46.35863517,
@@ -1052,35 +991,6 @@
           ],
           "lat": 46.35693961,
           "lon": 8.504190444
-        },
-        {
-          "nome": "Parete di Calnegia",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0034",
-              "nome": "Sergeant Pepper’s",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/calnegia-sergeant-peppers/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.3569235,
-          "lon": 8.512290699
         },
         {
           "nome": "Parete di Calnegia - Tis-Sa-Ack",
@@ -1503,16 +1413,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.196943000000005,
-          "lon": 8.756789661376935
-        },
-        {
-          "nome": "Monte Garzo",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0048",
               "nome": "Harlem",
@@ -1538,10 +1439,50 @@
               ],
               "tipoRoccia": "gneiss",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0052",
+              "nome": "Havanna",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/garzo-monte-havanna/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0053",
+              "nome": "Via Schmittchen-Schleicher",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/garzo-monte-schmittchen-schleicher/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.1853,
-          "lon": 8.752780000000001
+          "lat": 46.196943000000005,
+          "lon": 8.756789661376935
         },
         {
           "nome": "Monte Garzo",
@@ -1611,64 +1552,6 @@
           ],
           "lat": 46.185963,
           "lon": 8.753256
-        },
-        {
-          "nome": "Monte Garzo",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0052",
-              "nome": "Havanna",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/garzo-monte-havanna/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.19379442878596,
-          "lon": 8.759236335557631
-        },
-        {
-          "nome": "Monte Garzo",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0053",
-              "nome": "Via Schmittchen-Schleicher",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/garzo-monte-schmittchen-schleicher/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.19349736,
-          "lon": 8.761167526
         }
       ],
       "lat": null,
@@ -1739,16 +1622,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.05363715,
-          "lon": 9.020633697
-        },
-        {
-          "nome": "Denti della Vecchia",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0056",
               "nome": "Cresta del Vajolet",
@@ -1770,8 +1644,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.054805888972446,
-          "lon": 9.031593255926275
+          "lat": 46.05363715,
+          "lon": 9.020633697
         },
         {
           "nome": "Denti della Vecchia",
@@ -1875,16 +1749,7 @@
               ],
               "tipoRoccia": "gneiss",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.28918952,
-          "lon": 8.634996414
-        },
-        {
-          "nome": "Sasso Trolcia",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-TI:routes:routes-climbing:0060",
               "nome": "Via Casarotto",
@@ -1906,8 +1771,8 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.2970666,
-          "lon": 8.628435599
+          "lat": 46.28918952,
+          "lon": 8.634996414
         }
       ],
       "lat": null,
@@ -2016,6 +1881,46 @@
                 }
               ],
               "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0066",
+              "nome": "Cose Preziose",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/paleria-placche-di-cose-preziose/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-TI:routes:routes-climbing:0067",
+              "nome": "Ove Tornar Desio + Figlio del Vento",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/paleria-placche-di-ove-tornar-desio-figlio-del-vento/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
           "lat": 46.20439877,
@@ -2049,64 +1954,6 @@
           ],
           "lat": 46.204691,
           "lon": 8.662487
-        },
-        {
-          "nome": "Placche di Paleria",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0066",
-              "nome": "Cose Preziose",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/paleria-placche-di-cose-preziose/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.20468,
-          "lon": 8.662410000000001
-        },
-        {
-          "nome": "Placche di Paleria",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "CH-TI:routes:routes-climbing:0067",
-              "nome": "Ove Tornar Desio + Figlio del Vento",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/paleria-placche-di-ove-tornar-desio-figlio-del-vento/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.205171,
-          "lon": 8.661604
         }
       ],
       "lat": null,

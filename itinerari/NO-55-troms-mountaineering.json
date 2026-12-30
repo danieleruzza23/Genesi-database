@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "NO-55:routes:routes-mountaineering:0001",
-              "nome": "Fjort Hjort",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "NO-55:routes:routes-mountaineering:0002",
-              "nome": "Himmel og hav",
+              "nome": "Sud",
               "gradoObbligatorio": "AD",
               "gradoMassimo": null,
               "spittatura": null,
@@ -62,6 +62,286 @@
           ],
           "lat": 69.772857,
           "lon": 18.337069
+        },
+        {
+          "nome": "Couloir NE",
+          "disciplina": "mountaineering",
+          "esposizione": "NE",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0003",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1385.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1887851",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.112502,
+          "lon": 19.820953
+        },
+        {
+          "nome": "Couloir Tomas",
+          "disciplina": "mountaineering",
+          "esposizione": "NW",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0004",
+              "nome": "Nord-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1320.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1330.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1739081",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.405256,
+          "lon": 19.733493
+        },
+        {
+          "nome": "Couloir WSW",
+          "disciplina": "mountaineering",
+          "esposizione": "SW",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0005",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1096.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1640564",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.5059,
+          "lon": 20.9289
+        },
+        {
+          "nome": "Couloir SW en boucle",
+          "disciplina": "mountaineering",
+          "esposizione": "SW",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0006",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1149.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1640562",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.5059,
+          "lon": 20.9289
+        },
+        {
+          "nome": "couloirs SE",
+          "disciplina": "mountaineering",
+          "esposizione": "SE",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0007",
+              "nome": "Sud-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1169.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1639468",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.5232,
+          "lon": 20.9015
+        },
+        {
+          "nome": "Couloir SW",
+          "disciplina": "mountaineering",
+          "esposizione": "SW",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0008",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1355.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/993689",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.623652,
+          "lon": 20.544215
+        },
+        {
+          "nome": "couloir N et face E",
+          "disciplina": "mountaineering",
+          "esposizione": "S",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0009",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 483.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1172.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/820847",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.643031,
+          "lon": 20.765902
+        },
+        {
+          "nome": "From road via NW ridge and down from the SW couloir",
+          "disciplina": "mountaineering",
+          "esposizione": "NW",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0010",
+              "nome": "Nord-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 850.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 838.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/743708",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.806153,
+          "lon": 20.056079
+        },
+        {
+          "nome": "Normal route W face and downhill from W couloir",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0011",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 913.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 913.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/742994",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.823928,
+          "lon": 20.077296
+        },
+        {
+          "nome": "Couloir N",
+          "disciplina": "mountaineering",
+          "esposizione": "N",
+          "itinerari": [
+            {
+              "id": "NO-55:routes:routes-mountaineering:0012",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 949.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 950.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/51780",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 69.674702,
+          "lon": 20.229545
         }
       ],
       "lat": null,

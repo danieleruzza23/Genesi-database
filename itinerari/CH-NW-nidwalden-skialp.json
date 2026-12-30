@@ -8,7 +8,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schluchberg",
+          "nome": "Schluchberg - Da Oberalp per la Chalenhutte ed il versante N.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.851352,
@@ -16,7 +16,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0001",
-              "nome": "Da Oberalp per la Chalenhutte ed il versante N.",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -44,7 +44,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Grafimattstand",
+          "nome": "Grafimattstand - Per la Treichi Alpen, Durrenboden e la Grafimattgrat.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.877854,
@@ -52,7 +52,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0002",
-              "nome": "Per la Treichi Alpen, Durrenboden e la Grafimattgrat.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -80,34 +80,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chaiserstuel",
+          "nome": "Chaiserstuel - Bannalp round tour (aka Bannalp Rundtour)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.877149,
           "lon": 8.467907,
           "itinerari": [
             {
-              "id": "CH-NW:routes:routes-skialp:0003",
-              "nome": "El Canal del Emperador",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2400,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1752161",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-NW:routes:routes-skialp:0016",
-              "nome": "Bannalp round tour (aka Bannalp Rundtour)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -123,10 +104,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaiserstuel - Depuis Bannalp",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.877149,
+          "lon": 8.467907,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0025",
-              "nome": "Depuis Bannalp",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -150,47 +140,11 @@
       "lon": null
     },
     {
-      "nome": "Tomlishorn",
-      "paese": "CH",
-      "pareti": [
-        {
-          "nome": "Tomlishorn",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.979229,
-          "lon": 8.252487,
-          "itinerari": [
-            {
-              "id": "CH-NW:routes:routes-skialp:0004",
-              "nome": "Hidden Couloir",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2050,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1608512",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Hasenstock",
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Hasenstock",
+          "nome": "Hasenstock - Per il versante W(Schwarzgraben) e la cresta S con discesa sino ad Oberrickenbach.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.859463,
@@ -198,7 +152,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0005",
-              "nome": "Per il versante W(Schwarzgraben) e la cresta S con discesa sino ad Oberrickenbach.",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -226,7 +180,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schuenegg",
+          "nome": "Schuenegg - Glatt Grat",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.916309,
@@ -234,7 +188,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0006",
-              "nome": "Glatt Grat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -262,7 +216,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Brisen",
+          "nome": "Anello Oberrickenbach>Maisander 2145>Pfaffen 1730>Brisen 2404>Alpboden 1233>Haldigrat 1935>Brandlen 1188>Wolfenschiessen 511",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.895963,
@@ -270,7 +224,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0007",
-              "nome": "Anello Oberrickenbach>Maisander 2145>Pfaffen 1730>Brisen 2404>Alpboden 1233>Haldigrat 1935>Brandlen 1188>Wolfenschiessen 511",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -286,10 +240,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Brisen - Da Brandlen per la Haldigrat. Traversata Brandlen-Niederrickenbach",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.895963,
+          "lon": 8.433061,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0011",
-              "nome": "Da Brandlen per la Haldigrat. Traversata Brandlen-Niederrickenbach",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -305,10 +268,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Brisen - Traversata Bannalp >> Niederrickenbach",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.895963,
+          "lon": 8.433061,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0022",
-              "nome": "Traversata Bannalp >> Niederrickenbach",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -324,10 +296,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Brisen - Von Niederrickenbach über das Steinalper Jochli",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.895963,
+          "lon": 8.433061,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0023",
-              "nome": "Von Niederrickenbach über das Steinalper Jochli",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -343,10 +324,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Brisen - Par le Hinter Jochli",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.895963,
+          "lon": 8.433061,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0024",
-              "nome": "Par le Hinter Jochli",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -374,7 +364,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Risetenstock",
+          "nome": "Risetenstock - Da Klewenalp per l’Hinterjochli e la cresta NE. Discesa a Beckenried per la Brisenhaus e Barenfallen",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.929816,
@@ -382,7 +372,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0008",
-              "nome": "Da Klewenalp per l’Hinterjochli e la cresta NE. Discesa a Beckenried per la Brisenhaus e Barenfallen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -398,10 +388,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Risetenstock - Über Glattigrat",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.929816,
+          "lon": 8.474051,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0012",
-              "nome": "über Glattigrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -429,7 +428,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sinsgäuer Schonegg",
+          "nome": "Sinsgäuer Schonegg - Traversata Gitschenen > Oberrickenbach",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.890711,
@@ -437,7 +436,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0009",
-              "nome": "traversata Gitschenen > Oberrickenbach",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -465,7 +464,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schwalmis",
+          "nome": "Schwalmis - Da Niederrickenbach",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.919993,
@@ -473,7 +472,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0010",
-              "nome": "da Niederrickenbach",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -501,7 +500,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Ruchstock",
+          "nome": "Ruchstock - Ab Bannalp über Bannalper Schonegg und NE-Seite (Normalroute)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.868786,
@@ -509,7 +508,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0013",
-              "nome": "Ab Bannalp über Bannalper Schonegg und NE-Seite (Normalroute)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -525,10 +524,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Ruchstock - Ab Bannalp über die NW-Seite",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.868786,
+          "lon": 8.467198,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0015",
-              "nome": "Ab Bannalp über die NW-Seite",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -556,7 +564,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Widderfeldstock",
+          "nome": "Widderfeldstock - Vom Engelbergertal über die E-Seite",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.835634,
@@ -564,7 +572,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0014",
-              "nome": "Vom Engelbergertal über die E-Seite",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -592,7 +600,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Laucherenstock",
+          "nome": "Laucherenstock - Von Bannalp, Abfahrt nach Fell, Routen 304 +300",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.865185,
@@ -600,7 +608,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0017",
-              "nome": "Von Bannalp, Abfahrt nach Fell, Routen 304 +300",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -628,7 +636,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Buochserhorn",
+          "nome": "Buochserhorn - Von Niederrickenbach über den Bleikigrat",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.933418,
@@ -636,7 +644,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0018",
-              "nome": "Von Niederrickenbach über den Bleikigrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -652,10 +660,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Buochserhorn - Von Beckenried Oberdort via Alpelen",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.933418,
+          "lon": 8.417717,
+          "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0020",
-              "nome": "Von Beckenried Oberdort via Alpelen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -683,7 +700,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Glattegrat",
+          "nome": "Glattegrat - En combinaison avec la descente du Haldigrat",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.91226,
@@ -691,7 +708,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0019",
-              "nome": "En combinaison avec la descente du Haldigrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -719,7 +736,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Haldigrat-Giri",
+          "nome": "Haldigrat-Giri - Per il Versante NW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.915114,
@@ -727,7 +744,7 @@
           "itinerari": [
             {
               "id": "CH-NW:routes:routes-skialp:0021",
-              "nome": "Per il Versante NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

@@ -280,7 +280,7 @@
           "lon": 13.316111
         },
         {
-          "nome": "Via di Dogna- Montasch / Jof di Montasio",
+          "nome": "Via di Dogna - Montasch / Jof di Montasio",
           "disciplina": "climbing",
           "esposizione": "w",
           "itinerari": [
@@ -773,16 +773,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.44579,
-          "lon": 13.651722
-        },
-        {
-          "nome": "Piccolo Mangart",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-36:routes:routes-climbing:0036",
               "nome": "Ce Vitis",
@@ -804,8 +795,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.445839,
-          "lon": 13.652033
+          "lat": 46.44579,
+          "lon": 13.651722
         }
       ],
       "lat": null,
@@ -1382,7 +1373,7 @@
           "itinerari": [
             {
               "id": "IT-36:routes:routes-climbing:0058",
-              "nome": "Krobath-Metzger- Korspite Nordkante",
+              "nome": "Krobath-Metzger - Korspite Nordkante",
               "gradoObbligatorio": null,
               "gradoMassimo": "5",
               "spittatura": "P3",
@@ -1775,16 +1766,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 46.588898,
-          "lon": 12.998637
-        },
-        {
-          "nome": "Gamspitz Basamento Sud",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-36:routes:routes-climbing:0073",
               "nome": "Mille Grazie Attilio",
@@ -1806,8 +1788,8 @@
               "tipoRoccia": "conglomerato"
             }
           ],
-          "lat": 46.588975,
-          "lon": 12.998118999999999
+          "lat": 46.588898,
+          "lon": 12.998637
         }
       ],
       "lat": null,
@@ -1947,6 +1929,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-36:routes:routes-climbing:0080",
+              "nome": "Via della minima Resistenza",
+              "gradoObbligatorio": "7+/8-",
+              "gradoMassimo": "8-/8",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 195.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25668&cHash=99894bd8de152b18f5d82ff45f69cb09",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 46.44063418,
@@ -1980,35 +1982,6 @@
           ],
           "lat": 46.438515,
           "lon": 13.449788999999999
-        },
-        {
-          "nome": "Torre Innominata",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-36:routes:routes-climbing:0080",
-              "nome": "Via della minima Resistenza",
-              "gradoObbligatorio": "7+/8-",
-              "gradoMassimo": "8-/8",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 195.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25668&cHash=99894bd8de152b18f5d82ff45f69cb09",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.456203,
-          "lon": 13.469396
         },
         {
           "nome": "Cresta Berdo Quota 1996",

@@ -112,66 +112,11 @@
       "lon": null
     },
     {
-      "nome": "Coumatta",
-      "paese": "CH",
-      "pareti": [
-        {
-          "nome": "Coumatta",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.436111,
-          "lon": 7.153889,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0004",
-              "nome": "Couloir W - Le Boa",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 800,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2049,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1890048",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "CH-VD:routes:routes-skialp:0211",
-              "nome": "Couloir N",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 951,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2049,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/146850",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Pointe de la Chenau",
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de la Chenau – Versant S par les paravalanches",
+          "nome": "Pointe de la Chenau - Versant S par les paravalanches",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.377908,
@@ -199,35 +144,7 @@
           ]
         },
         {
-          "nome": "Pointe de la Chenau – Couloir N du versant NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.386805,
-          "lon": 7.119533,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0092",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 850,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2308,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/722425",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pointe de la Chenau – Versant NE",
+          "nome": "Pointe de la Chenau - Versant NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.383356,
@@ -263,7 +180,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Les Rodomonts",
+          "nome": "Les Rodomonts - Arête SW et versant S en boucle depuis Rougemont",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.491256,
@@ -271,7 +188,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0006",
-              "nome": "Arête SW et versant S en boucle depuis Rougemont",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -287,10 +204,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Les Rodomonts - Via Rodomont Derrière",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.491256,
+          "lon": 7.202526,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0291",
-              "nome": "Via Rodomont Derrière",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -318,7 +244,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Croix des Chaux / Chaux Ronde – Descente versant NE sur Taveyanne",
+          "nome": "Croix des Chaux / Chaux Ronde - Descente versant NE sur Taveyanne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.292746,
@@ -346,7 +272,7 @@
           ]
         },
         {
-          "nome": "Croix des Chaux / Chaux Ronde – Par les pistes",
+          "nome": "Croix des Chaux / Chaux Ronde - Par les pistes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.287898,
@@ -382,7 +308,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Cape au Moine (des Verraux) – En traversée, Les Cases > Les Avants",
+          "nome": "Cape au Moine (des Verraux) - En traversée, Les Cases > Les Avants",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.470341,
@@ -410,7 +336,7 @@
           ]
         },
         {
-          "nome": "Cape au Moine (des Verraux)",
+          "nome": "Cape au Moine (des Verraux) - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.461987,
@@ -418,7 +344,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0156",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -446,7 +372,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Leysin – Raid à ski dans les Alpes Vaudoises, de Leysin à Reusch",
+          "nome": "Leysin - Raid à ski dans les Alpes Vaudoises, de Leysin à Reusch",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.382949,
@@ -482,35 +408,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Voré – Couloir S (vers Marche de Retaud)",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.365799,
-          "lon": 7.206502,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0010",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 500,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2058,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1744898",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pointe de Voré – Aller-retour depuis Col du Pillon et Col de Voré (face S ensuite face N)",
+          "nome": "Pointe de Voré - Aller-retour depuis Col du Pillon et Col de Voré (face S ensuite face N)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.365799,
@@ -546,7 +444,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chaux de Tompey",
+          "nome": "Chaux de Tompey - Face W et versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.370963,
@@ -554,7 +452,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0011",
-              "nome": "Face W et versant N",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -570,10 +468,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaux de Tompey - Face W",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.370963,
+          "lon": 6.987498,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0244",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -593,7 +500,7 @@
           ]
         },
         {
-          "nome": "Chaux de Tompey – Face N - intégrale",
+          "nome": "Chaux de Tompey - Face N - intégrale",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.370963,
@@ -621,7 +528,7 @@
           ]
         },
         {
-          "nome": "Chaux de Tompey – Face S",
+          "nome": "Chaux de Tompey - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.370963,
@@ -657,35 +564,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Tarent – Couloir N",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.383544,
-          "lon": 7.145978,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0014",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2400,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1723146",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Le Tarent – Épaule SW 2460 - versant SE \"Les paravalanches\"",
+          "nome": "Le Tarent - Épaule SW 2460 - versant SE \"Les paravalanches\"",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.382121,
@@ -713,7 +592,7 @@
           ]
         },
         {
-          "nome": "Le Tarent – Da L'Etivaz per il versante N(Combe de L'Audalle)",
+          "nome": "Le Tarent - Da L'Etivaz per il versante N(Combe de L'Audalle)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.382121,
@@ -741,7 +620,7 @@
           ]
         },
         {
-          "nome": "Le Tarent – Versant S",
+          "nome": "Le Tarent - Versant S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36656,
@@ -769,7 +648,7 @@
           ]
         },
         {
-          "nome": "Le Tarent – Enchaînement Tarent - Châtillon depuis l'Etivaz",
+          "nome": "Le Tarent - Enchaînement Tarent - Châtillon depuis l'Etivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.395229,
@@ -805,34 +684,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent de Corjon",
+          "nome": "Dent de Corjon - Depuis Allières",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.449985,
           "lon": 7.035879,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0015",
-              "nome": "Couloir NW et arête N \"Pour Pascal et Winch\"",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 980,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1966,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1719835",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0260",
-              "nome": "Depuis Allières",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -860,35 +720,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Plan de la Douve",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.434359,
-          "lon": 7.161761,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0016",
-              "nome": "Couloir de La Guerde",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 870,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2007,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1718310",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Plan de la Douve – Per il Vallone della Gerine concatenando la Tete de la Minaude m 1742",
+          "nome": "Plan de la Douve - Per il Vallone della Gerine concatenando la Tete de la Minaude m 1742",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.449082,
@@ -916,7 +748,7 @@
           ]
         },
         {
-          "nome": "Plan de la Douve – Per il Vallone della Gerine",
+          "nome": "Plan de la Douve - Per il Vallone della Gerine",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.447389,
@@ -952,7 +784,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Planachaux",
+          "nome": "Planachaux - Face W de l'antécime W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.439522,
@@ -960,7 +792,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0017",
-              "nome": "Face W de l'antécime W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -976,10 +808,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Planachaux - Versant N",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.439522,
+          "lon": 7.04715,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0237",
-              "nome": "Versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -999,7 +840,7 @@
           ]
         },
         {
-          "nome": "Planachaux – Traversée SE >> N",
+          "nome": "Planachaux - Traversée SE >> N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.452018,
@@ -1031,47 +872,11 @@
       "lon": null
     },
     {
-      "nome": "Vanil Carré",
-      "paese": "CH",
-      "pareti": [
-        {
-          "nome": "Vanil Carré – Crête W, couloir N",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.497016,
-          "lon": 7.118219,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0018",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1400,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2160,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1632785",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Oldenhorn / Becca d'Audon",
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Oldenhorn / Becca d'Audon – Face S",
+          "nome": "Oldenhorn / Becca d'Audon - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.329257,
@@ -1107,7 +912,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chaux Ronde",
+          "nome": "Chaux Ronde - Face NW du point 1993",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.330926,
@@ -1115,7 +920,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0020",
-              "nome": "Face NW du point 1993",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1135,7 +940,7 @@
           ]
         },
         {
-          "nome": "Chaux Ronde – NE jusqu’à Perche",
+          "nome": "Chaux Ronde - NE jusqu’à Perche",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.326066,
@@ -1161,34 +966,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Chaux Ronde – Couloir N",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.326238,
-          "lon": 7.091838,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0022",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2028,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1624876",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -1199,7 +976,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gros Van – L'Œil du Renard",
+          "nome": "Gros Van - L'Œil du Renard",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.396422,
@@ -1227,7 +1004,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Petit Van par son versant E",
+          "nome": "Gros Van - Petit Van par son versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.396422,
@@ -1255,7 +1032,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Face ENE",
+          "nome": "Gros Van - Face ENE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.397724,
@@ -1283,7 +1060,7 @@
           ]
         },
         {
-          "nome": "Gros Van – \"La grosse bise\"",
+          "nome": "Gros Van - \"La grosse bise\"",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.394428,
@@ -1311,7 +1088,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Facette N du Petit Van en boucle",
+          "nome": "Gros Van - Facette N du Petit Van en boucle",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.395721,
@@ -1339,7 +1116,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Depuis le Col des Mosses",
+          "nome": "Gros Van - Depuis le Col des Mosses",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.395721,
@@ -1367,7 +1144,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Depuis La Comballaz",
+          "nome": "Gros Van - Depuis La Comballaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.387681,
@@ -1395,7 +1172,7 @@
           ]
         },
         {
-          "nome": "Gros Van – Par la dalle de Sonna - Petit Van - Gros Van",
+          "nome": "Gros Van - Par la dalle de Sonna - Petit Van - Gros Van",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.389526,
@@ -1421,34 +1198,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Gros Van – Petit Van par son couloir NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.396422,
-          "lon": 7.069537,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0342",
-              "nome": "Est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 750,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2189,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/861879",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -1459,7 +1208,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Encrennes",
+          "nome": "Pointe des Encrennes - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.241053,
@@ -1467,7 +1216,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0025",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1487,7 +1236,7 @@
           ]
         },
         {
-          "nome": "Pointe des Encrennes – Antécime N - Face N",
+          "nome": "Pointe des Encrennes - Antécime N - Face N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.241053,
@@ -1515,7 +1264,7 @@
           ]
         },
         {
-          "nome": "Pointe des Encrennes – Face NE",
+          "nome": "Pointe des Encrennes - Face NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.24192,
@@ -1551,7 +1300,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gummfluh – Versant S de l'Etivaz",
+          "nome": "Gummfluh - Versant S de l'Etivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.440706,
@@ -1579,7 +1328,7 @@
           ]
         },
         {
-          "nome": "Gummfluh – Par le vallon de Comborsin",
+          "nome": "Gummfluh - Par le vallon de Comborsin",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.448063,
@@ -1607,7 +1356,7 @@
           ]
         },
         {
-          "nome": "Gummfluh – Par le Chenau Rouge",
+          "nome": "Gummfluh - Par le Chenau Rouge",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.460463,
@@ -1643,34 +1392,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour de Famelon",
+          "nome": "Tour de Famelon - Le tour de la Tour (depuis Le Sépey)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.383219,
           "lon": 7.02365,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0028",
-              "nome": "Couloir NW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 440,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1618127",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0298",
-              "nome": "Le tour de la Tour (depuis Le Sépey)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1690,7 +1420,7 @@
           ]
         },
         {
-          "nome": "Tour de Famelon – Sommet S",
+          "nome": "Tour de Famelon - Sommet S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.383219,
@@ -1718,7 +1448,7 @@
           ]
         },
         {
-          "nome": "Tour de Famelon – depuis le pont 34",
+          "nome": "Tour de Famelon - Depuis le pont 34",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.404899,
@@ -1746,7 +1476,7 @@
           ]
         },
         {
-          "nome": "Tour de Famelon – Versant E, par la Pierre du Moëllé",
+          "nome": "Tour de Famelon - Versant E, par la Pierre du Moëllé",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.379202,
@@ -1782,7 +1512,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Les Essettes",
+          "nome": "Les Essettes - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.427603,
@@ -1790,7 +1520,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0030",
-              "nome": "Versant SE",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1818,7 +1548,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rochers de Naye",
+          "nome": "Rochers de Naye - Par La Jorette - Les Pouètes Lanches",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.431827,
@@ -1826,7 +1556,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0031",
-              "nome": "Par La Jorette - Les Pouètes Lanches",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1842,10 +1572,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Rochers de Naye - Par L'Hongrin - Col de Bonaudon - Caux",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.431827,
+          "lon": 6.97601,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0032",
-              "nome": "Par L'Hongrin - Col de Bonaudon - Caux",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1861,10 +1600,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Rochers de Naye - Traversée Les Moulins - Allières",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.431827,
+          "lon": 6.97601,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0214",
-              "nome": "Traversée Les Moulins - Allières",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1884,35 +1632,7 @@
           ]
         },
         {
-          "nome": "Rochers de Naye – Couloir SE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.431827,
-          "lon": 6.97601,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0033",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 960,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2042,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1601807",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Rochers de Naye – Traversée vers les Monts Chevreuils",
+          "nome": "Rochers de Naye - Traversée vers les Monts Chevreuils",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.444377,
@@ -1948,7 +1668,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Berneuse",
+          "nome": "Berneuse - Par le col du Luissel",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.357989,
@@ -1956,7 +1676,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0034",
-              "nome": "par le col du Luissel",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1984,7 +1704,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Roc Champion",
+          "nome": "Roc Champion - NW directe \"La Capricieuse\"",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.203015,
@@ -1992,7 +1712,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0035",
-              "nome": "NW directe \"La Capricieuse\"",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2008,10 +1728,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Roc Champion - Face NW",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.203015,
+          "lon": 7.069126,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0078",
-              "nome": "Face NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2029,34 +1758,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Roc Champion – Couloirs S",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.203015,
-          "lon": 7.069126,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0036",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1350,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2747,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/954205",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -2067,7 +1768,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Arnenhorn – Col du Pillon > Arnenhorn > Tête de Clé > Feutersoey",
+          "nome": "Arnenhorn - Col du Pillon > Arnenhorn > Tête de Clé > Feutersoey",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.380833,
@@ -2103,7 +1804,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Palette (Isenau) – Crête SW et facette S",
+          "nome": "La Palette (Isenau) - Crête SW et facette S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.366671,
@@ -2131,7 +1832,7 @@
           ]
         },
         {
-          "nome": "La Palette (Isenau)",
+          "nome": "La Palette (Isenau) - Par Isenau",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.358834,
@@ -2139,7 +1840,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0127",
-              "nome": "Par Isenau",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2159,7 +1860,7 @@
           ]
         },
         {
-          "nome": "La Palette (Isenau) – Par le Lac Retaud",
+          "nome": "La Palette (Isenau) - Par le Lac Retaud",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.366961,
@@ -2195,7 +1896,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête à Pierre Grept",
+          "nome": "Tête à Pierre Grept - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.252719,
@@ -2203,7 +1904,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0039",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2231,7 +1932,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Biolet – Face S",
+          "nome": "Le Biolet - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.437222,
@@ -2257,62 +1958,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Le Biolet – Couloir NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.453764,
-          "lon": 7.170722,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0136",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1250,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2293,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/407147",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Le Biolet – Couloir NW",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.459058,
-          "lon": 7.16718,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0205",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1065,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2020,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/150745",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -2323,7 +1968,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Col des Prés Cornu",
+          "nome": "Col des Prés Cornu - Traversée nordique du Plateau des Rasses, Couvet-Perrenoud-Les Rasses",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.91497,
@@ -2331,7 +1976,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0042",
-              "nome": "Traversée nordique du Plateau des Rasses, Couvet-Perrenoud-Les Rasses",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2359,7 +2004,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Chaux",
+          "nome": "La Chaux - Face SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.37571,
@@ -2367,7 +2012,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0043",
-              "nome": "Face SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2387,7 +2032,7 @@
           ]
         },
         {
-          "nome": "La Chaux – Tour de l'Arnenhore depuis Isenau",
+          "nome": "La Chaux - Tour de l'Arnenhore depuis Isenau",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.388715,
@@ -2415,7 +2060,7 @@
           ]
         },
         {
-          "nome": "La Chaux – Versant NE depuis l'Etivaz",
+          "nome": "La Chaux - Versant NE depuis l'Etivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.397189,
@@ -2451,7 +2096,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Préserman",
+          "nome": "Pointe de Préserman - Traversée W -> E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.347283,
@@ -2459,7 +2104,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0044",
-              "nome": "traversée W -> E",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2479,7 +2124,7 @@
           ]
         },
         {
-          "nome": "Pointe de Préserman – Par le versant N",
+          "nome": "Pointe de Préserman - Par le versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.323726,
@@ -2515,7 +2160,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour de Dorena – Par la Grande Raye",
+          "nome": "Tour de Dorena - Par la Grande Raye",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.526864,
@@ -2543,7 +2188,7 @@
           ]
         },
         {
-          "nome": "Tour de Dorena – Par Le Crinson",
+          "nome": "Tour de Dorena - Par Le Crinson",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.516224,
@@ -2579,7 +2224,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "pt 1436 au SSE de Sapelet Dessous – Au gré des conditions et selon l'ouverture des téléskis...",
+          "nome": "pt 1436 au SSE de Sapelet Dessous - Au gré des conditions et selon l'ouverture des téléskis...",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.62953,
@@ -2615,7 +2260,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Les Pléiades – Rando sur le domaine skiable en avant saison",
+          "nome": "Les Pléiades - Rando sur le domaine skiable en avant saison",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.482378,
@@ -2651,34 +2296,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Martinets",
+          "nome": "Pointe des Martinets - Depuis Les Martinaux en passant par Col des Pauvres",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.210643,
           "lon": 7.069864,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0048",
-              "nome": "Couloir des Tours",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1500,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2653,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1311519",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0195",
-              "nome": "Depuis Les Martinaux en passant par Col des Pauvres",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2698,7 +2324,7 @@
           ]
         },
         {
-          "nome": "Col des Martinets",
+          "nome": "Col des Martinets - Depuis les Martinaux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.209705,
@@ -2706,7 +2332,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0132",
-              "nome": "Depuis les Martinaux",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2726,7 +2352,7 @@
           ]
         },
         {
-          "nome": "Pointe des Martinets – Versant N",
+          "nome": "Pointe des Martinets - Versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.233596,
@@ -2762,7 +2388,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Triau – Montée par Vers les Lacs, descente par le versant NW",
+          "nome": "Le Triau - Montée par Vers les Lacs, descente par le versant NW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.38168,
@@ -2798,7 +2424,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Noirmont",
+          "nome": "Noirmont - En boucle depuis la Givrine, par la cabane du Carroz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.484144,
@@ -2806,7 +2432,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0050",
-              "nome": "en boucle depuis la Givrine, par la cabane du Carroz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2822,10 +2448,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Noirmont - Par la Bourbe, en boucle",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.484144,
+          "lon": 6.115871,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0187",
-              "nome": "Par la Bourbe, en boucle",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2841,10 +2476,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Noirmont - Par les pistes",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.484144,
+          "lon": 6.115871,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0322",
-              "nome": "Par les pistes",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2872,7 +2516,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Riondaz – Face E",
+          "nome": "La Riondaz - Face E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.351756,
@@ -2900,35 +2544,7 @@
           ]
         },
         {
-          "nome": "La Riondaz",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.353818,
-          "lon": 6.978946,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0251",
-              "nome": "Couloirs NW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1060,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1980,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/51446",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "La Riondaz – Versant S",
+          "nome": "La Riondaz - Versant S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.334512,
@@ -2964,7 +2580,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Refuge des Fougères",
+          "nome": "Refuge des Fougères - Depuis Combe Noire",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.650384,
@@ -2972,7 +2588,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0052",
-              "nome": "Depuis Combe Noire",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2992,7 +2608,7 @@
           ]
         },
         {
-          "nome": "La Racine",
+          "nome": "Mollendruz → Croisettes → Duchatte → la Racine → le Mazel → Mollendruz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.616072,
@@ -3000,7 +2616,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0070",
-              "nome": "Mollendruz → Croisettes → Duchatte → la Racine → le Mazel → Mollendruz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3016,10 +2632,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Racine - St Cergue >> Le Pont, traversée nordique du Jura Vaudois",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.616072,
+          "lon": 6.303467,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0099",
-              "nome": "St Cergue >> Le Pont, traversée nordique du Jura Vaudois",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3067,7 +2692,7 @@
           ]
         },
         {
-          "nome": "Selle du Châtillon: Face NW (Les balcons du Lioson)",
+          "nome": "Selle du Châtillon - Face NW (Les balcons du Lioson)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.393879,
@@ -3075,7 +2700,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0075",
-              "nome": "Selle du Châtillon: Face NW (Les balcons du Lioson)",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3095,7 +2720,7 @@
           ]
         },
         {
-          "nome": "Wittenberghorn : Face W",
+          "nome": "Wittenberghorn - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.416241,
@@ -3103,7 +2728,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0084",
-              "nome": "Wittenberghorn : Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3123,7 +2748,7 @@
           ]
         },
         {
-          "nome": "Col des Martinets",
+          "nome": "Col des Martinets - Versant W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.209705,
@@ -3131,7 +2756,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0131",
-              "nome": "Versant W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3151,7 +2776,7 @@
           ]
         },
         {
-          "nome": "Pas de Cheville",
+          "nome": "Pas de Cheville - Solalex - Derborence en A/R",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.28522,
@@ -3159,7 +2784,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0145",
-              "nome": "Solalex - Derborence en A/R",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3179,34 +2804,15 @@
           ]
         },
         {
-          "nome": "Col du Pacheu",
+          "nome": "Col du Pacheu - Boucle par le Col du Brotset",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.250784,
           "lon": 7.128573,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0146",
-              "nome": "Couloir SW",
-              "gradoObbligatorio": "PD",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1700,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2750,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/338209",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0299",
-              "nome": "Boucle par le Col du Brotset",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3226,7 +2832,7 @@
           ]
         },
         {
-          "nome": "Col de Seron",
+          "nome": "Col de Seron - En circuit, depuis les Diablerets, par Arpillette, Sazième, Seron",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36568,
@@ -3234,7 +2840,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0147",
-              "nome": "En circuit, depuis les Diablerets, par Arpillette, Sazième, Seron",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3254,35 +2860,7 @@
           ]
         },
         {
-          "nome": "Col Champion",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.205596,
-          "lon": 7.05307,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0158",
-              "nome": "Couloir W",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1300,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2700,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/319346",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Col de Seron – Par l'alpage de Seron",
+          "nome": "Col de Seron - Par l'alpage de Seron",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.390586,
@@ -3310,7 +2888,7 @@
           ]
         },
         {
-          "nome": "Cabane de Plan Névé",
+          "nome": "Cabane de Plan Névé - Par le Richard",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.253094,
@@ -3318,7 +2896,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0169",
-              "nome": "Par le Richard",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3338,7 +2916,7 @@
           ]
         },
         {
-          "nome": "Col de Pierra-Perchia",
+          "nome": "Col de Pierra-Perchia - Des Avants",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.462866,
@@ -3346,7 +2924,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0223",
-              "nome": "Des Avants",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3362,10 +2940,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Col de Pierra-Perchia - Traversée Les Cases-Les Avants",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.462866,
+          "lon": 6.96068,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0269",
-              "nome": "Traversée Les Cases-Les Avants",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3385,7 +2972,7 @@
           ]
         },
         {
-          "nome": "Col des Chamois S",
+          "nome": "Col des Chamois S - Versant W, par Plan Névé",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.254288,
@@ -3393,7 +2980,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0227",
-              "nome": "Versant W, par Plan Névé",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3413,7 +3000,7 @@
           ]
         },
         {
-          "nome": "Col de la Chenau – Par Lioson",
+          "nome": "Col de la Chenau - Par Lioson",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.386321,
@@ -3441,7 +3028,7 @@
           ]
         },
         {
-          "nome": "Col de la Beudanne",
+          "nome": "Col de la Beudanne - En traversée EW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.250713,
@@ -3449,7 +3036,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0264",
-              "nome": "En traversée EW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3469,7 +3056,7 @@
           ]
         },
         {
-          "nome": "Col des Essets",
+          "nome": "Col des Essets - Versant SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.266042,
@@ -3477,7 +3064,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0273",
-              "nome": "Versant SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3497,7 +3084,7 @@
           ]
         },
         {
-          "nome": "Cabane de la Tourche",
+          "nome": "Cabane de la Tourche - Versant SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.21268,
@@ -3505,7 +3092,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0296",
-              "nome": "Versant SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3525,7 +3112,7 @@
           ]
         },
         {
-          "nome": "Col du Tarent – Par Pra-Cornet",
+          "nome": "Col du Tarent - Par Pra-Cornet",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.393684,
@@ -3553,7 +3140,7 @@
           ]
         },
         {
-          "nome": "Col de la Poreyrette",
+          "nome": "Col de la Poreyrette - Par Anzeindaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.284342,
@@ -3561,7 +3148,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0309",
-              "nome": "Par Anzeindaz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3581,7 +3168,7 @@
           ]
         },
         {
-          "nome": "Col des Martinets – Versant E",
+          "nome": "Col des Martinets - Versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.230239,
@@ -3609,7 +3196,7 @@
           ]
         },
         {
-          "nome": "Col du Tarent – Depuis l'Étivaz, par Fodéra",
+          "nome": "Col du Tarent - Depuis l'Étivaz, par Fodéra",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.401586,
@@ -3637,7 +3224,7 @@
           ]
         },
         {
-          "nome": "L'Écuelle – Par Solalex",
+          "nome": "L'Écuelle - Par Solalex",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.280592,
@@ -3665,7 +3252,7 @@
           ]
         },
         {
-          "nome": "Col de Jable – Depuis l'Etivaz",
+          "nome": "Col de Jable - Depuis l'Etivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.425034,
@@ -3693,7 +3280,7 @@
           ]
         },
         {
-          "nome": "Col Champion – Voie Normale",
+          "nome": "Col Champion - Voie Normale",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.228722,
@@ -3721,7 +3308,7 @@
           ]
         },
         {
-          "nome": "Col des Chamois S – Voie Normale, par Anzeindaz",
+          "nome": "Col des Chamois S - Voie Normale, par Anzeindaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.255986,
@@ -3757,7 +3344,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Cray – De Rossinière, par Cray Dessous",
+          "nome": "Pointe de Cray - De Rossinière, par Cray Dessous",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.486988,
@@ -3793,7 +3380,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête de la Minaude – Montée par La Plâne, descente par La Pierreuse",
+          "nome": "Tête de la Minaude - Montée par La Plâne, descente par La Pierreuse",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.442646,
@@ -3829,7 +3416,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Truche – Par la Combe de Savoles",
+          "nome": "La Truche - Par la Combe de Savoles",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.338515,
@@ -3865,7 +3452,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Corne du Soere – Versant E",
+          "nome": "Corne du Soere - Versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.410548,
@@ -3901,7 +3488,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Arpille",
+          "nome": "Pointe d'Arpille - Par Pierredar, glacier de Prapio, col du Dôme",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.347661,
@@ -3909,7 +3496,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0057",
-              "nome": "Par Pierredar, glacier de Prapio, col du Dôme",
+              "nome": "-",
               "gradoObbligatorio": "PD-",
               "gradoMassimo": null,
               "spittatura": null,
@@ -3929,7 +3516,7 @@
           ]
         },
         {
-          "nome": "Sommet des Diablerets",
+          "nome": "Sommet des Diablerets - Depuis le Col du Pillon",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.332145,
@@ -3937,7 +3524,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0118",
-              "nome": "Depuis le Col du Pillon",
+              "nome": "-",
               "gradoObbligatorio": "F",
               "gradoMassimo": null,
               "spittatura": null,
@@ -3957,7 +3544,7 @@
           ]
         },
         {
-          "nome": "Sommet des Diablerets – Depuis le Sex Rouge",
+          "nome": "Sommet des Diablerets - Depuis le Sex Rouge",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.332145,
@@ -3983,34 +3570,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Sommet des Diablerets – Face S (couloir S)",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.2901,
-          "lon": 7.152327,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0178",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1940,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3210,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/212574",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -4021,7 +3580,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Arpille – Versant N par Orgevaux",
+          "nome": "Pointe d'Arpille - Versant N par Orgevaux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.347661,
@@ -4057,34 +3616,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pic Chaussy",
+          "nome": "Pic Chaussy - Combe des Prés",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.394221,
           "lon": 7.100458,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0060",
-              "nome": "Couloir \"Raie de Schurter\"",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1177147",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0181",
-              "nome": "Combe des Prés",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4100,10 +3640,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Pic Chaussy - Versant NW",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.394221,
+          "lon": 7.100458,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0307",
-              "nome": "Versant NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4123,35 +3672,7 @@
           ]
         },
         {
-          "nome": "Pic Chaussy – Couloir S",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.377087,
-          "lon": 7.112742,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0071",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1070,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2351,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/975753",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pic Chaussy – Combe N, par vers Les Lacs",
+          "nome": "Pic Chaussy - Combe N, par vers Les Lacs",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.377546,
@@ -4179,7 +3700,7 @@
           ]
         },
         {
-          "nome": "Pic Chaussy – Versant SE",
+          "nome": "Pic Chaussy - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.365392,
@@ -4207,35 +3728,7 @@
           ]
         },
         {
-          "nome": "Pic Chaussy – Couloir SSW",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.365392,
-          "lon": 7.123382,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0235",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1110,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2351,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/48834",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pic Chaussy – Versant N Direct",
+          "nome": "Pic Chaussy - Versant N Direct",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.386054,
@@ -4263,7 +3756,7 @@
           ]
         },
         {
-          "nome": "Pic Chaussy – Dal Col des Mosses per il lac Lioson",
+          "nome": "Pic Chaussy - Dal Col des Mosses per il lac Lioson",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.389458,
@@ -4299,7 +3792,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe à l'Aiguille – Par le versant SE",
+          "nome": "Pointe à l'Aiguille - Par le versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.40713,
@@ -4335,7 +3828,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sous Truex",
+          "nome": "Sous Truex - De la route de l'Hongrin par la crête NNW et descente par le versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.382704,
@@ -4343,7 +3836,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0063",
-              "nome": "De la route de l'Hongrin par la crête NNW et descente par le versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4371,7 +3864,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Corne des Brenlaires – Descente directe par le versant N",
+          "nome": "Corne des Brenlaires - Descente directe par le versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.412726,
@@ -4399,7 +3892,7 @@
           ]
         },
         {
-          "nome": "Corne des Brenlaires",
+          "nome": "Corne des Brenlaires - Depuis les Mosses",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.403874,
@@ -4407,7 +3900,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0129",
-              "nome": "Depuis les Mosses",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4427,7 +3920,7 @@
           ]
         },
         {
-          "nome": "Corne des Brenlaires – Versant N, de l'Étivaz",
+          "nome": "Corne des Brenlaires - Versant N, de l'Étivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.411635,
@@ -4463,7 +3956,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Petit Muveran – Face SE",
+          "nome": "Petit Muveran - Face SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.223459,
@@ -4489,34 +3982,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Petit Muveran – Couloir du Goutch",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.224609,
-          "lon": 7.118154,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0072",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1200,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2550,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/974432",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -4527,7 +3992,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Combettes – Par le côté SE",
+          "nome": "Pointe des Combettes - Par le côté SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.502588,
@@ -4563,7 +4028,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Tourche",
+          "nome": "La Tourche - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.217587,
@@ -4571,7 +4036,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0069",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4627,7 +4092,7 @@
           ]
         },
         {
-          "nome": "Châtillon",
+          "nome": "Châtillon - Goulotte à Pollux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.383806,
@@ -4635,7 +4100,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0139",
-              "nome": "Goulotte à Pollux",
+              "nome": "-",
               "gradoObbligatorio": "AD+",
               "gradoMassimo": null,
               "spittatura": null,
@@ -4655,7 +4120,7 @@
           ]
         },
         {
-          "nome": "Châtillon – Par Pra Cornet",
+          "nome": "Châtillon - Par Pra Cornet",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.396477,
@@ -4683,7 +4148,7 @@
           ]
         },
         {
-          "nome": "Châtillon – Par Pra-Cornet, traversée sur l'Étivaz",
+          "nome": "Châtillon - Par Pra-Cornet, traversée sur l'Étivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.403581,
@@ -4719,7 +4184,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Mont Tendre – Montricher, Pré de l'Haut Dessus, le Risel, Mont Tendre",
+          "nome": "Mont Tendre - Montricher, Pré de l'Haut Dessus, le Risel, Mont Tendre",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.624748,
@@ -4747,7 +4212,7 @@
           ]
         },
         {
-          "nome": "Mont Tendre",
+          "nome": "Mont Tendre - Traversée Mollendruz >> Marchairuz par les crêtes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.619055,
@@ -4755,7 +4220,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0122",
-              "nome": "Traversée Mollendruz >> Marchairuz par les crêtes",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4771,10 +4236,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Mont Tendre - Versant N, depuis Vers Chez Grosjean",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.619055,
+          "lon": 6.314456,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0194",
-              "nome": "Versant N, depuis Vers Chez Grosjean",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4794,7 +4268,7 @@
           ]
         },
         {
-          "nome": "Mont Tendre – Depuis Montricher",
+          "nome": "Mont Tendre - Depuis Montricher",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.597681,
@@ -4830,7 +4304,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Aveneyre – De Leysin à Allières",
+          "nome": "Pointe d'Aveneyre - De Leysin à Allières",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.417349,
@@ -4858,35 +4332,7 @@
           ]
         },
         {
-          "nome": "Pointe d'Aveneyre – Couloir \"Detrey\" du sommet 2011 NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.443486,
-          "lon": 7.006464,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0088",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1000,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2011,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/735059",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pointe d'Aveneyre – Face N",
+          "nome": "Pointe d'Aveneyre - Face N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.424481,
@@ -4914,7 +4360,7 @@
           ]
         },
         {
-          "nome": "Pointe d'Aveneyre",
+          "nome": "Pointe d'Aveneyre - Par le vallon de la Tinière",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.411451,
@@ -4922,7 +4368,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0209",
-              "nome": "par le vallon de la Tinière",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -4950,7 +4396,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour de Mayen – Versant E",
+          "nome": "Tour de Mayen - Versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36111,
@@ -4986,7 +4432,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Dôle",
+          "nome": "La Dôle - La Directe",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.425526,
@@ -4994,7 +4440,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0080",
-              "nome": "La Directe",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5010,10 +4456,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Dôle - Versant NW par Couvaloup de Crans",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.425526,
+          "lon": 6.099594,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0081",
-              "nome": "Versant NW par Couvaloup de Crans",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5029,10 +4484,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Dôle - Par la Greffière, Face SW",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.425526,
+          "lon": 6.099594,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0096",
-              "nome": "Par la Greffière, Face SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5048,10 +4512,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Dôle - Par les pistes",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.425526,
+          "lon": 6.099594,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0097",
-              "nome": "Par les pistes",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5067,10 +4540,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Dôle - En zig et zag",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.425526,
+          "lon": 6.099594,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0098",
-              "nome": "En zig et zag",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5086,10 +4568,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Dôle - Via le col de Porte",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.425526,
+          "lon": 6.099594,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0140",
-              "nome": "Via le col de Porte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5109,7 +4600,7 @@
           ]
         },
         {
-          "nome": "La Dôle – Par la Vasserode",
+          "nome": "La Dôle - Par la Vasserode",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.425526,
@@ -5137,7 +4628,7 @@
           ]
         },
         {
-          "nome": "La Dôle – Depuis St-Cergue par les 4 points cardinaux",
+          "nome": "La Dôle - Depuis St-Cergue par les 4 points cardinaux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.437058,
@@ -5165,7 +4656,7 @@
           ]
         },
         {
-          "nome": "La Dôle – Par la Rippe",
+          "nome": "La Dôle - Par la Rippe",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.403395,
@@ -5193,7 +4684,7 @@
           ]
         },
         {
-          "nome": "La Dôle – Par La Barillette",
+          "nome": "La Dôle - Par La Barillette",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.434725,
@@ -5221,7 +4712,7 @@
           ]
         },
         {
-          "nome": "La Dôle – En huit depuis St-Cergue",
+          "nome": "La Dôle - En huit depuis St-Cergue",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.437058,
@@ -5257,7 +4748,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête de Bellalué",
+          "nome": "Tête de Bellalué - Face WNW par Anzeinde et l'Ecuelle",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.267566,
@@ -5265,7 +4756,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0085",
-              "nome": "Face WNW par Anzeinde et l'Ecuelle",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5293,7 +4784,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sex des Branlettes – Versant SE",
+          "nome": "Sex des Branlettes - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.275391,
@@ -5329,34 +4820,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chasseron",
+          "nome": "Tour du Propriétaire... (Cochet - Auges - Petites Roches - Dénériaz - Chasseron - Roches Eboulées - Petites Roches)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.843139,
           "lon": 6.530076,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0087",
-              "nome": "Couloir NW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 800,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1606,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/739743",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0212",
-              "nome": "Tour du Propriétaire... (Cochet - Auges - Petites Roches - Dénériaz - Chasseron - Roches Eboulées - Petites Roches)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5372,10 +4844,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chasseron en boucle par la Maye et les Roches éboulées",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.843139,
+          "lon": 6.530076,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0218",
-              "nome": "Chasseron en boucle par la Maye et les Roches éboulées",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5391,10 +4872,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chasseron - Traversée de Bullet à Buttes",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.843139,
+          "lon": 6.530076,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0253",
-              "nome": "Traversée de Bullet à Buttes",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5410,10 +4900,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tour (Les Rasses - Chasseron - Roches Eboulées - Dénériaz - Chasseron)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.843139,
+          "lon": 6.530076,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0261",
-              "nome": "Tour (Les Rasses - Chasseron - Roches Eboulées - Dénériaz - Chasseron)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5433,7 +4932,7 @@
           ]
         },
         {
-          "nome": "Chasseron – Depuis les Rasses",
+          "nome": "Chasseron - Depuis les Rasses",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.846933,
@@ -5461,7 +4960,7 @@
           ]
         },
         {
-          "nome": "Chasseron – Les Rasses >> Chasseron >> La Merlaz et retour",
+          "nome": "Chasseron - Les Rasses >> Chasseron >> La Merlaz et retour",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.840856,
@@ -5489,7 +4988,7 @@
           ]
         },
         {
-          "nome": "Chasseron – Depuis Les Cluds",
+          "nome": "Chasseron - Depuis Les Cluds",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.847871,
@@ -5517,7 +5016,7 @@
           ]
         },
         {
-          "nome": "Chasseron – Par le Col des Etroits",
+          "nome": "Chasseron - Par le Col des Etroits",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.838517,
@@ -5545,7 +5044,7 @@
           ]
         },
         {
-          "nome": "Chasseron – Par les Dénériaz",
+          "nome": "Chasseron - Par les Dénériaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.851818,
@@ -5581,90 +5080,15 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Mont d'Or – Couloir NE \"La Cabriole\"",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.387436,
-          "lon": 7.081484,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0090",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 800,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2175,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/726023",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Mont d'Or – Couloir NNE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.383643,
-          "lon": 7.071176,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0091",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 830,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2175,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/722577",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Mont d'Or",
+          "nome": "Mont d'Or - Traversée Face SE >> SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.37663,
           "lon": 7.064284,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0249",
-              "nome": "Couloir NW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 935,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2175,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/51491",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0297",
-              "nome": "Traversée Face SE >> SW",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5684,7 +5108,7 @@
           ]
         },
         {
-          "nome": "Mont d'Or – Face SE",
+          "nome": "Mont d'Or - Face SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.37663,
@@ -5710,62 +5134,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Mont d'Or – Couloir NE de gauche (dit de la Banane)",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.387436,
-          "lon": 7.081484,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0343",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 850,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2175,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/594380",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Mont d'Or – Couloir NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.387436,
-          "lon": 7.081484,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0344",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 800,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2175,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/195101",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -5776,7 +5144,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Molard – Face NE",
+          "nome": "Le Molard - Face NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.486956,
@@ -5804,7 +5172,7 @@
           ]
         },
         {
-          "nome": "Le Molard",
+          "nome": "Le Molard - Face NNW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.478573,
@@ -5812,7 +5180,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0094",
-              "nome": "Face NNW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5828,10 +5196,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Molard - Depuis Cergnaule par le col de Soladier",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.478573,
+          "lon": 6.945127,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0217",
-              "nome": "Depuis Cergnaule par le col de Soladier",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5847,10 +5224,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Molard - Depuis le Vallon de Villard",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.478573,
+          "lon": 6.945127,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0241",
-              "nome": "Depuis le Vallon de Villard",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5866,10 +5252,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Molard - Depuis la Cergneule",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.478573,
+          "lon": 6.945127,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0335",
-              "nome": "Depuis la Cergneule",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -5889,7 +5284,7 @@
           ]
         },
         {
-          "nome": "Le Molard – Depuis les Joncs, Les Paccots",
+          "nome": "Le Molard - Depuis les Joncs, Les Paccots",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.498238,
@@ -5917,7 +5312,7 @@
           ]
         },
         {
-          "nome": "Le Molard – Par Les Pontets",
+          "nome": "Le Molard - Par Les Pontets",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.463964,
@@ -5945,7 +5340,7 @@
           ]
         },
         {
-          "nome": "Le Molard – Depuis la Mauguette",
+          "nome": "Le Molard - Depuis la Mauguette",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.48183,
@@ -5981,7 +5376,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Molard",
+          "nome": "Le Molard - Traversée Les Pléiades >> Le Folly >> Les Avants",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.478573,
@@ -5989,7 +5384,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0095",
-              "nome": "Traversée Les Pléiades >> Le Folly >> Les Avants",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6009,7 +5404,7 @@
           ]
         },
         {
-          "nome": "Le Folly – Crête SW, de Orgevaux",
+          "nome": "Le Folly - Crête SW, de Orgevaux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.473721,
@@ -6037,7 +5432,7 @@
           ]
         },
         {
-          "nome": "Le Folly – Par Villard - Lauteret - Plan de Châtel",
+          "nome": "Le Folly - Par Villard - Lauteret - Plan de Châtel",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.473917,
@@ -6065,35 +5460,7 @@
           ]
         },
         {
-          "nome": "Le Folly – Couloir N",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.483151,
-          "lon": 6.92988,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0176",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 575,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1730,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/244210",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Le Folly",
+          "nome": "Le Folly - Par Montbrion",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.4807,
@@ -6101,7 +5468,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0256",
-              "nome": "Par Montbrion",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6117,10 +5484,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Folly - Par Plan de Châtel",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.4807,
+          "lon": 6.929792,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0257",
-              "nome": "Par Plan de Châtel",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6136,10 +5512,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Folly - Par les Prés de Billens",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.4807,
+          "lon": 6.929792,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0283",
-              "nome": "Par les Prés de Billens",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6167,7 +5552,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Arête Dorchaux – Versant SE",
+          "nome": "Arête Dorchaux - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.399568,
@@ -6195,7 +5580,7 @@
           ]
         },
         {
-          "nome": "Arête Dorchaux – Versant N en traversée",
+          "nome": "Arête Dorchaux - Versant N en traversée",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.406593,
@@ -6231,7 +5616,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chaux de Mont",
+          "nome": "Chaux de Mont - Descente par l'arête N à Nervaux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.359826,
@@ -6239,7 +5624,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0101",
-              "nome": "Descente par l'arête N à Nervaux",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6255,29 +5640,19 @@
                   "siteName": null
                 }
               ]
-            },
-            {
-              "id": "CH-VD:routes:routes-skialp:0130",
-              "nome": "En circuit de Luan par la Berneuse et le couloir W du col du Luissel",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1180,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2205,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/482277",
-                  "siteName": null
-                }
-              ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaux de Mont - Versant W par la Chaux de Tompey",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.359826,
+          "lon": 7.007821,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0160",
-              "nome": "Versant W  par la Chaux de Tompey",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6293,10 +5668,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaux de Mont - Face SW",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.359826,
+          "lon": 7.007821,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0161",
-              "nome": "Face SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6312,10 +5696,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaux de Mont - En boucle depuis Luan",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.359826,
+          "lon": 7.007821,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0162",
-              "nome": "En boucle depuis Luan",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6331,10 +5724,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chaux de Mont - Boucle depuis Corbeyrier (Luan) et les Agites",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.359826,
+          "lon": 7.007821,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0196",
-              "nome": "Boucle depuis Corbeyrier (Luan) et les Agites",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6354,7 +5756,7 @@
           ]
         },
         {
-          "nome": "Chaux de Mont – Tour de la Tour d'Aï",
+          "nome": "Chaux de Mont - Tour de la Tour d'Aï",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.366185,
@@ -6382,7 +5784,7 @@
           ]
         },
         {
-          "nome": "Chaux de Mont – Versant N",
+          "nome": "Chaux de Mont - Versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.389923,
@@ -6410,7 +5812,7 @@
           ]
         },
         {
-          "nome": "Chaux de Mont – En boucle, depuis Luan",
+          "nome": "Chaux de Mont - En boucle, depuis Luan",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36752,
@@ -6446,7 +5848,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Malatraix – Versant SE",
+          "nome": "Malatraix - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.391541,
@@ -6482,7 +5884,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Chamossaire – Versant SE",
+          "nome": "Le Chamossaire - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.312321,
@@ -6510,7 +5912,7 @@
           ]
         },
         {
-          "nome": "Le Chamossaire",
+          "nome": "Le Chamossaire - Tour depuis Les Granges",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.33183,
@@ -6518,7 +5920,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0177",
-              "nome": "Tour depuis Les Granges",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6534,25 +5936,6 @@
                   "siteName": null
                 }
               ]
-            },
-            {
-              "id": "CH-VD:routes:routes-skialp:0208",
-              "nome": "Grand Couloir W",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1100,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2112,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/147340",
-                  "siteName": null
-                }
-              ]
             }
           ]
         }
@@ -6565,7 +5948,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Floriette – Par Isenau",
+          "nome": "Floriette - Par Isenau",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.364937,
@@ -6601,7 +5984,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Suchet – Depuis Lignerolle",
+          "nome": "Le Suchet - Depuis Lignerolle",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.76041,
@@ -6629,7 +6012,7 @@
           ]
         },
         {
-          "nome": "Le Suchet – Depuis Six-Fontaines par La Mathoulaz",
+          "nome": "Le Suchet - Depuis Six-Fontaines par La Mathoulaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.769621,
@@ -6657,7 +6040,7 @@
           ]
         },
         {
-          "nome": "Le Suchet",
+          "nome": "Le Suchet - Depuis Ballaigues",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.75862,
@@ -6665,7 +6048,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0271",
-              "nome": "Depuis Ballaigues",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6685,7 +6068,7 @@
           ]
         },
         {
-          "nome": "Le Suchet – Traversée Ballaigues → Le Suchet → Aiguilles et retour",
+          "nome": "Le Suchet - Traversée Ballaigues → Le Suchet → Aiguilles et retour",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.76947,
@@ -6713,7 +6096,7 @@
           ]
         },
         {
-          "nome": "Le Suchet – Depuis Baulmes",
+          "nome": "Le Suchet - Depuis Baulmes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.781362,
@@ -6749,7 +6132,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Mont des Oudioux",
+          "nome": "Mont des Oudioux - De la Comballaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.376344,
@@ -6757,7 +6140,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0107",
-              "nome": "De la Comballaz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6785,7 +6168,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Aiguilles de Baulmes – Versant N",
+          "nome": "Aiguilles de Baulmes - Versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.806454,
@@ -6849,35 +6232,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Euzanne – Couloir NW",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.24148,
-          "lon": 7.084758,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0110",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1250,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2326,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/594824",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Col des Martinets",
+          "nome": "Col des Martinets - Par le Vallon d'Euzanne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.230239,
@@ -6885,7 +6240,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0310",
-              "nome": "Par le Vallon d'Euzanne",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6913,7 +6268,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Euzanne – Versant E",
+          "nome": "Pointe d'Euzanne - Versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.24148,
@@ -6941,34 +6296,15 @@
           ]
         },
         {
-          "nome": "Pointe des Savolaires",
+          "nome": "Pointe des Savolaires - Par le vallon d'Euzanne et le col des Pauvres",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.235183,
           "lon": 7.086391,
           "itinerari": [
             {
-              "id": "CH-VD:routes:routes-skialp:0315",
-              "nome": "Couloir N",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1224,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2294,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/45922",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "CH-VD:routes:routes-skialp:0337",
-              "nome": "Par le vallon d'Euzanne et le col des Pauvres",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -6996,7 +6332,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Semeleys",
+          "nome": "Pointe des Semeleys - Versant SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.386479,
@@ -7004,7 +6340,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0112",
-              "nome": "Versant SW",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7024,7 +6360,7 @@
           ]
         },
         {
-          "nome": "Pointe des Semeleys – Face N",
+          "nome": "Pointe des Semeleys - Face N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.386479,
@@ -7060,7 +6396,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sex Rouge – Depuis la cabane de Prarochet",
+          "nome": "Sex Rouge - Depuis la cabane de Prarochet",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.331777,
@@ -7096,7 +6432,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête de Barme (Diablerets) – Voie normale",
+          "nome": "Tête de Barme (Diablerets) - Voie normale",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.331639,
@@ -7132,7 +6468,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Pare (Para ou Tornette) – Face NE",
+          "nome": "La Pare (Para ou Tornette) - Face NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.402952,
@@ -7160,7 +6496,7 @@
           ]
         },
         {
-          "nome": "La Pare (Para ou Tornette) – Enchaînement Cape au Moine - La Para",
+          "nome": "La Pare (Para ou Tornette) - Enchaînement Cape au Moine - La Para",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.393843,
@@ -7188,7 +6524,7 @@
           ]
         },
         {
-          "nome": "La Pare (Para ou Tornette) – Par le vallon de l'Eau Froide",
+          "nome": "La Pare (Para ou Tornette) - Par le vallon de l'Eau Froide",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.395423,
@@ -7216,7 +6552,7 @@
           ]
         },
         {
-          "nome": "La Pare (Para ou Tornette) – Versant S",
+          "nome": "La Pare (Para ou Tornette) - Versant S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.379853,
@@ -7244,7 +6580,7 @@
           ]
         },
         {
-          "nome": "La Pare (Para ou Tornette) – Traversée Diablerets - L'Etivaz",
+          "nome": "La Pare (Para ou Tornette) - Traversée Diablerets - L'Etivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.384787,
@@ -7272,7 +6608,7 @@
           ]
         },
         {
-          "nome": "La Pare (Para ou Tornette) – Par le vallon de la Torneresse",
+          "nome": "La Pare (Para ou Tornette) - Par le vallon de la Torneresse",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.382796,
@@ -7308,7 +6644,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sur Truex – En boucle: Pierre du Moëllé >> le Fer",
+          "nome": "Sur Truex - En boucle - Pierre du Moëllé >> le Fer",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.372058,
@@ -7336,7 +6672,7 @@
           ]
         },
         {
-          "nome": "Sur Truex – De Mayen, par le Lac de Segray",
+          "nome": "Sur Truex - De Mayen, par le Lac de Segray",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.364475,
@@ -7364,7 +6700,7 @@
           ]
         },
         {
-          "nome": "Sur Truex",
+          "nome": "Sur Truex - En traversée - Chaux de Mont - Le Sépey",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36597,
@@ -7372,7 +6708,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0168",
-              "nome": "En traversée: Chaux de Mont - Le Sépey",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7400,7 +6736,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe du Chevrier – Depuis la Tine par le versant S",
+          "nome": "Pointe du Chevrier - Depuis la Tine par le versant S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.476923,
@@ -7436,7 +6772,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Cochet",
+          "nome": "Le Cochet - De Sainte-Croix",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.827664,
@@ -7444,7 +6780,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0125",
-              "nome": "De Sainte-Croix",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7472,7 +6808,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Ecrouvignes – De la Chaudanne, par la crête NE",
+          "nome": "Pointe des Ecrouvignes - De la Chaudanne, par la crête NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.457065,
@@ -7508,7 +6844,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sex des Paccots",
+          "nome": "Sex des Paccots - Versant NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.366096,
@@ -7516,7 +6852,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0128",
-              "nome": "Versant NE",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7544,7 +6880,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe des Perris Blancs",
+          "nome": "Pointe des Perris Blancs - Face W en circuit des Plans sur Bex",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.236063,
@@ -7552,7 +6888,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0135",
-              "nome": "Face W en circuit des Plans sur Bex",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7580,7 +6916,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Arête de l'Argentine - Haute Pointe – Par le versant SE",
+          "nome": "Arête de l'Argentine - Haute Pointe - Par le versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.264203,
@@ -7616,63 +6952,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Haute Corde – Face N par le Couloir de l'Encoche",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.279606,
-          "lon": 7.12492,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0138",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1045,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2325,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/395016",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Haute Corde – Versant N et Couloir de la Poreyrette",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.283229,
-          "lon": 7.148452,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0294",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 865,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2325,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/48085",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Haute Corde – Par Anzeindaz",
+          "nome": "Haute Corde - Par Anzeindaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.283229,
@@ -7708,7 +6988,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Haut du Mollendruz",
+          "nome": "Haut du Mollendruz - Pentes et vallonnements NW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.653579,
@@ -7716,7 +6996,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0142",
-              "nome": "Pentes et vallonnements NW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7744,7 +7024,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour d'Aï – Depuis Leysin (Feydey)",
+          "nome": "Tour d'Aï - Depuis Leysin (Feydey)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.359775,
@@ -7772,7 +7052,7 @@
           ]
         },
         {
-          "nome": "Tour d'Aï – En circuit depuis Essert d'Amont (Leysin) avec la Tour de Mayen",
+          "nome": "Tour d'Aï - En circuit depuis Essert d'Amont (Leysin) avec la Tour de Mayen",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.36478,
@@ -7800,7 +7080,7 @@
           ]
         },
         {
-          "nome": "Tour d'Aï",
+          "nome": "Tour d'Aï - Depuis Luan, par la Via Ferrata",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.366134,
@@ -7808,7 +7088,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0232",
-              "nome": "Depuis Luan, par la Via Ferrata",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7836,7 +7116,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rochers des Rayes",
+          "nome": "Rochers des Rayes - Par la croupe SW, descente NW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.515557,
@@ -7844,7 +7124,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0148",
-              "nome": "Par la croupe SW, descente NW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7860,10 +7140,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Rochers des Rayes - Par le Vallon de la Manche",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.515557,
+          "lon": 7.186317,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0280",
-              "nome": "Par le Vallon de la Manche",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -7881,34 +7170,6 @@
               ]
             }
           ]
-        },
-        {
-          "nome": "Rochers des Rayes – En circuit, par le couloir SE, descente NW",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.515557,
-          "lon": 7.186317,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0149",
-              "nome": "Sud-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1300,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2026,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/333690",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -7919,7 +7180,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Grande Dent de Morcles – Par le toboggan des Martinets",
+          "nome": "Grande Dent de Morcles - Par le toboggan des Martinets",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.227307,
@@ -7947,7 +7208,7 @@
           ]
         },
         {
-          "nome": "Grande Dent de Morcles",
+          "nome": "Grande Dent de Morcles - Traversée NW>>SE (de Plans-sur-Bex à Ovronnaz)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.220077,
@@ -7955,7 +7216,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0221",
-              "nome": "Traversée NW>>SE (de Plans-sur-Bex à Ovronnaz)",
+              "nome": "-",
               "gradoObbligatorio": "AD+",
               "gradoMassimo": null,
               "spittatura": null,
@@ -7983,7 +7244,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Les Arpilles ou Tête à Josué",
+          "nome": "Les Arpilles ou Tête à Josué - En traversée et descente par le versant W du pt 2111",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.405523,
@@ -7991,7 +7252,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0151",
-              "nome": "En traversée et descente par le versant W du pt 2111",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8011,7 +7272,7 @@
           ]
         },
         {
-          "nome": "Les Arpilles ou Tête à Josué – Depuis l'Étivaz",
+          "nome": "Les Arpilles ou Tête à Josué - Depuis l'Étivaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.417251,
@@ -8047,7 +7308,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chalet du Crosat – Depuis Fontanezier",
+          "nome": "Chalet du Crosat - Depuis Fontanezier",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.861299,
@@ -8083,7 +7344,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent de Jaman – Face SE",
+          "nome": "Dent de Jaman - Face SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.443459,
@@ -8119,7 +7380,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Petites Roches",
+          "nome": "Petites Roches - Tour des Auges depuis Les Rasses",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.836756,
@@ -8127,7 +7388,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0154",
-              "nome": "Tour des Auges depuis Les Rasses",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8143,10 +7404,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Petites Roches - Depuis le Col des Etroits",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.836756,
+          "lon": 6.535797,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0228",
-              "nome": "Depuis le Col des Etroits",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8162,10 +7432,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Petites Roches - Par le Cochet",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.836756,
+          "lon": 6.535797,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0302",
-              "nome": "Par le Cochet",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8193,7 +7472,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent de Vaulion – Versant S - Depuis Pétra Félix",
+          "nome": "Dent de Vaulion - Versant S - Depuis Pétra Félix",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.673495,
@@ -8221,7 +7500,7 @@
           ]
         },
         {
-          "nome": "Dent de Vaulion – Versant SE - Depuis le chalet du Morez",
+          "nome": "Dent de Vaulion - Versant SE - Depuis le chalet du Morez",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.683428,
@@ -8249,7 +7528,7 @@
           ]
         },
         {
-          "nome": "Dent de Vaulion",
+          "nome": "Dent de Vaulion - Depuis Le Pont, retour par Pétra Félix",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.675315,
@@ -8257,7 +7536,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0199",
-              "nome": "Depuis Le Pont, retour par Pétra Félix",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8277,7 +7556,7 @@
           ]
         },
         {
-          "nome": "Dent de Vaulion – Depuis Vallorbe",
+          "nome": "Dent de Vaulion - Depuis Vallorbe",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.69294,
@@ -8313,7 +7592,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Lapiaz de la Marchande",
+          "nome": "Lapiaz de la Marchande - Du col du Pillon",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.343819,
@@ -8321,7 +7600,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0164",
-              "nome": "Du col du Pillon",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8337,10 +7616,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Lapiaz de la Marchande - En boucle, par le Reposoir",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.343819,
+          "lon": 7.196513,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0287",
-              "nome": "En boucle, par le Reposoir",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8368,7 +7656,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête Ronde – Face S",
+          "nome": "Tête Ronde - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.290043,
@@ -8396,7 +7684,7 @@
           ]
         },
         {
-          "nome": "Tête Ronde – Versant N par Pierredar",
+          "nome": "Tête Ronde - Versant N par Pierredar",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.325356,
@@ -8432,7 +7720,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Merdasson",
+          "nome": "Le Merdasson - Depuis Les Avants",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.445543,
@@ -8440,7 +7728,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0171",
-              "nome": "Depuis Les Avants",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8456,10 +7744,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Merdasson - Versant W de Nermont via le Paccot",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.445543,
+          "lon": 6.958094,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0172",
-              "nome": "Versant W de Nermont via le Paccot",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8475,10 +7772,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Le Merdasson - Versant W - depuis Caux",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.445543,
+          "lon": 6.958094,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0173",
-              "nome": "Versant W - depuis Caux",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8506,7 +7812,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Signal d'Echichens",
+          "nome": "Signal d'Echichens - Par le Banc Vert, le chemin de Joulens et le sentier du Ministre",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.524858,
@@ -8514,7 +7820,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0174",
-              "nome": "par le Banc Vert, le chemin de Joulens et le sentier du Ministre",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8542,7 +7848,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête de Meilleret – Depuis les Diablerets",
+          "nome": "Tête de Meilleret - Depuis les Diablerets",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.344048,
@@ -8578,7 +7884,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe d'Aussel – Face N de la pointe E",
+          "nome": "Pointe d'Aussel - Face N de la pointe E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.291816,
@@ -8606,7 +7912,7 @@
           ]
         },
         {
-          "nome": "Pointe d'Aussel – Face N de la pointe W",
+          "nome": "Pointe d'Aussel - Face N de la pointe W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.31155,
@@ -8642,7 +7948,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Monts Chevreuils – Depuis la Lécherette",
+          "nome": "Monts Chevreuils - Depuis la Lécherette",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.427544,
@@ -8670,7 +7976,7 @@
           ]
         },
         {
-          "nome": "Monts Chevreuils – Lécherette-Tésailles-Les Moulins-Mt Chevreuils-La Lécherette",
+          "nome": "Monts Chevreuils - Lécherette-Tésailles-Les Moulins-Mt Chevreuils-La Lécherette",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.427544,
@@ -8698,7 +8004,7 @@
           ]
         },
         {
-          "nome": "Monts Chevreuils",
+          "nome": "Monts Chevreuils - Traversée La Lécherette-Les Moulins",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.438345,
@@ -8706,7 +8012,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0255",
-              "nome": "Traversée La Lécherette-Les Moulins",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8726,7 +8032,7 @@
           ]
         },
         {
-          "nome": "Monts Chevreuils – Versant N",
+          "nome": "Monts Chevreuils - Versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.446185,
@@ -8762,7 +8068,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointes de Châtillon",
+          "nome": "Pointes de Châtillon - Face NW de la pointe E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.311871,
@@ -8770,7 +8076,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0188",
-              "nome": "Face NW de la pointe E",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8790,7 +8096,7 @@
           ]
         },
         {
-          "nome": "Pointes de Châtillon – Face N de la pointe E",
+          "nome": "Pointes de Châtillon - Face N de la pointe E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.311871,
@@ -8818,7 +8124,7 @@
           ]
         },
         {
-          "nome": "Pointes de Châtillon – Col des deux Pointes",
+          "nome": "Pointes de Châtillon - Col des deux Pointes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.325683,
@@ -8854,7 +8160,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointes de Sur Combe – De l'Etivaz, par le versant S",
+          "nome": "Pointes de Sur Combe - De l'Etivaz, par le versant S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.430424,
@@ -8890,7 +8196,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Culan",
+          "nome": "Culan - Face NW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.327732,
@@ -8898,7 +8204,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0192",
-              "nome": "Face NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -8918,7 +8224,7 @@
           ]
         },
         {
-          "nome": "Culan – Face N supérieure",
+          "nome": "Culan - Face N supérieure",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.327732,
@@ -8954,7 +8260,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Brecaca – Face S",
+          "nome": "Brecaca - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.43113,
@@ -8990,7 +8296,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Haute Combe",
+          "nome": "Haute Combe - En circuit, par les Rodomonts",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.515626,
@@ -8998,7 +8304,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0200",
-              "nome": "En circuit, par les Rodomonts",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9014,10 +8320,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Enchaînement Haute Combe >> Rodomonts",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.515626,
+          "lon": 7.206092,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0274",
-              "nome": "Enchaînement Haute Combe >> Rodomonts",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9033,10 +8348,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Haute Combe - Par le Vallon de la Manche",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.515626,
+          "lon": 7.206092,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0290",
-              "nome": "Par le Vallon de la Manche",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9064,7 +8388,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Mossette",
+          "nome": "La Mossette - Depuis la borne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.406107,
@@ -9072,7 +8396,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0202",
-              "nome": "Depuis la borne",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9100,7 +8424,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schneitgrat",
+          "nome": "En circuit par le Schneitgrat",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.518617,
@@ -9108,7 +8432,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0203",
-              "nome": "En circuit par le Schneitgrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9136,7 +8460,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schneitgrat – Face S",
+          "nome": "Schneitgrat - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.518617,
@@ -9172,35 +8496,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Pré Fleuri",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 46.239298,
-          "lon": 7.083139,
-          "itinerari": [
-            {
-              "id": "CH-VD:routes:routes-skialp:0207",
-              "nome": "Couloir NW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1412,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2482,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/147513",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Pointe de Pré Fleuri – Face N",
+          "nome": "Pointe de Pré Fleuri - Face N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.2475,
@@ -9236,7 +8532,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Crête de Chaux Commun – Par Euzanne",
+          "nome": "Crête de Chaux Commun - Par Euzanne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.247593,
@@ -9272,7 +8568,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour de Gourze – Depuis Bahyse sur la route de Puidoux",
+          "nome": "Tour de Gourze - Depuis Bahyse sur la route de Puidoux",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.510448,
@@ -9308,7 +8604,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "L'Encrène – Versant SE - depuis les Mazots",
+          "nome": "L'Encrène - Versant SE - depuis les Mazots",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.328975,
@@ -9344,7 +8640,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Grand Muveran – Les Névés du Régent Bernard (face N)",
+          "nome": "Grand Muveran - Les Névés du Régent Bernard (face N)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.248157,
@@ -9380,7 +8676,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Paneirosse – Face N",
+          "nome": "Pointe de Paneirosse - Face N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.27568,
@@ -9416,7 +8712,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent d'Hautaudon – Versant NE",
+          "nome": "Dent d'Hautaudon - Versant NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.448081,
@@ -9452,7 +8748,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pra de Cray",
+          "nome": "Pra de Cray - Par Cray, l'Arche de la Tornette et les Mérils",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.484897,
@@ -9460,7 +8756,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0238",
-              "nome": "Par Cray, l'Arche de la Tornette et les Mérils",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9476,10 +8772,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Pra de Cray - Versant S (Les Mérils)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.484897,
+          "lon": 7.122314,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0239",
-              "nome": "Versant S (Les Mérils)",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9507,7 +8812,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pointe de Poêle Chaud",
+          "nome": "Pointe de Poêle Chaud - En boucle au départ des Pralies (St Cergue)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.441794,
@@ -9515,7 +8820,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0242",
-              "nome": "En boucle au départ des Pralies (St Cergue)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9543,7 +8848,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Bunker de Grange Neuve – Depuis Baulmes",
+          "nome": "Bunker de Grange Neuve - Depuis Baulmes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.784916,
@@ -9579,7 +8884,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Barillette – Depuis St-Cergue",
+          "nome": "La Barillette - Depuis St-Cergue",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.439324,
@@ -9615,7 +8920,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Motte",
+          "nome": "La Motte - Par Chedonne et Bovonne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.274155,
@@ -9623,7 +8928,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0247",
-              "nome": "Par Chedonne et Bovonne",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9643,7 +8948,7 @@
           ]
         },
         {
-          "nome": "La Motte – Par Matélon et le Fratchi",
+          "nome": "La Motte - Par Matélon et le Fratchi",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.274155,
@@ -9679,7 +8984,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent Rouge",
+          "nome": "Dent Rouge - Par Euzanne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.239462,
@@ -9687,7 +8992,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0258",
-              "nome": "Par Euzanne",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9715,7 +9020,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Videmanette",
+          "nome": "La Videmanette - Versant N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.468601,
@@ -9723,7 +9028,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0259",
-              "nome": "Versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9739,10 +9044,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "La Videmanette - Par le Col de Jable",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.468601,
+          "lon": 7.193015,
+          "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0327",
-              "nome": "Par le Col de Jable",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -9762,7 +9076,7 @@
           ]
         },
         {
-          "nome": "La Videmanette – Par les pistes",
+          "nome": "La Videmanette - Par les pistes",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.47234,
@@ -9798,7 +9112,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent des Bimis – Versant SE",
+          "nome": "Dent des Bimis - Versant SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.519511,
@@ -9834,7 +9148,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rocher du Midi – De Gérignoz, par le Col de Base",
+          "nome": "Rocher du Midi - De Gérignoz, par le Col de Base",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.46029,
@@ -9870,7 +9184,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sur Pra – Par Ciernes-Picat",
+          "nome": "Sur Pra - Par Ciernes-Picat",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.507058,
@@ -9906,7 +9220,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Laitemaire – Par La Grand Combe",
+          "nome": "La Laitemaire - Par La Grand Combe",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.482194,
@@ -9942,7 +9256,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dent de Combette – Par le vallon de Manche",
+          "nome": "Dent de Combette - Par le vallon de Manche",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.512903,
@@ -9978,7 +9292,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "La Douvette – Par le Plan de la Douve",
+          "nome": "La Douvette - Par le Plan de la Douve",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.456487,
@@ -10014,7 +9328,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Vanil Noir – Par le Vallon des Morteys",
+          "nome": "Vanil Noir - Par le Vallon des Morteys",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.531209,
@@ -10050,7 +9364,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tête Tsernou - sommet N – Traversée du col du Brotset",
+          "nome": "Tête Tsernou - Sommet N - Traversée du col du Brotset",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.278408,
@@ -10086,7 +9400,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Les Coursis – Par Les Cases",
+          "nome": "Les Coursis - Par Les Cases",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.45614,
@@ -10122,7 +9436,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Le Reposoir – Depuis le Col du Pillon",
+          "nome": "Le Reposoir - Depuis le Col du Pillon",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.349678,
@@ -10158,7 +9472,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Cape au Moine (Isenau) – Versant NE, par Sazième",
+          "nome": "Cape au Moine (Isenau) - Versant NE, par Sazième",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.384347,
@@ -10194,7 +9508,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gros Châtillon – En Traversée de Léoutre aux Plans sur Bex",
+          "nome": "Gros Châtillon - En Traversée de Léoutre aux Plans sur Bex",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.25062,
@@ -10222,7 +9536,7 @@
           ]
         },
         {
-          "nome": "Gros Châtillon – Voie Normale",
+          "nome": "Gros Châtillon - Voie Normale",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.239548,
@@ -10258,7 +9572,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Aussemont – en boucle (versant Hongrin)",
+          "nome": "Aussemont - En boucle (versant Hongrin)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.396133,
@@ -10294,7 +9608,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Croix de Javerne – Versant N depuis Léoutre",
+          "nome": "Croix de Javerne - Versant N depuis Léoutre",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.241242,
@@ -10322,7 +9636,7 @@
           ]
         },
         {
-          "nome": "Croix de Javerne",
+          "nome": "Croix de Javerne - Versant W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.217026,
@@ -10330,7 +9644,7 @@
           "itinerari": [
             {
               "id": "CH-VD:routes:routes-skialp:0334",
-              "nome": "Versant W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -10358,7 +9672,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chaux de Culand – Depuis Rossinière",
+          "nome": "Chaux de Culand - Depuis Rossinière",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.477017,
@@ -10394,7 +9708,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tour d'Anzeinde – Versant NE",
+          "nome": "Tour d'Anzeinde - Versant NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.286025,

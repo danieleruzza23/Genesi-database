@@ -31,16 +31,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.307445,
-          "lon": 15.481516
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "HR-13:routes:routes-climbing:0002",
               "nome": "Jenjavi - Anica Kuk",
@@ -80,10 +71,170 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0010",
+              "nome": "The show must go on - Anica Kuk",
+              "gradoObbligatorio": "7",
+              "gradoMassimo": "7+/8-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 315.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/the-show-must-go-on-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0011",
+              "nome": "Nema Dinka do Dinka - Anica Kuk",
+              "gradoObbligatorio": "7+/8-",
+              "gradoMassimo": "8+/9-",
+              "spittatura": "P1",
+              "tiri": 8,
+              "sviluppo": 255.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nema-dinka-do-dinka-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0016",
+              "nome": "Zenit - Anica kuk",
+              "gradoObbligatorio": "7/7+",
+              "gradoMassimo": "8+/9-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/zenit-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0017",
+              "nome": "Besmrtnici - Anica kuk",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7/7+",
+              "spittatura": "P1",
+              "tiri": 10,
+              "sviluppo": 360.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/besmrtnici-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0018",
+              "nome": "Mosoraski - Anica kuk",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "6/6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 310.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/mosoraski-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0021",
+              "nome": "Rajna - Anica Kuk",
+              "gradoObbligatorio": "8",
+              "gradoMassimo": "8",
+              "spittatura": "P3",
+              "tiri": 11,
+              "sviluppo": 380.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/rajna-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0022",
+              "nome": "Kaurismakis mistake - Anica Kuk",
+              "gradoObbligatorio": "8-/8",
+              "gradoMassimo": "8+",
+              "spittatura": "P1",
+              "tiri": 10,
+              "sviluppo": 405.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kaurismakis-mistake-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0025",
+              "nome": "Kaca - Anica Kuk",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "6+",
+              "spittatura": "P3",
+              "tiri": 10,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kaca-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.307665,
-          "lon": 15.480494
+          "lat": 44.307445,
+          "lon": 15.481516
         },
         {
           "nome": "Paklenica",
@@ -125,6 +276,86 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/subara-direkt-anica-kuk-paklenica-1/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0012",
+              "nome": "Big Wall Speed Climbing - Debili Kuk",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "8-",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/big-wall-speed-climbing/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0013",
+              "nome": "Rumeni Strah - Anika Kuk",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "9",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/rumeni-strah/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0014",
+              "nome": "Infinito - Anika Kuk",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "8/8+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 430.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/infinito/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0015",
+              "nome": "Johnny - Debeli Kuk",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "8",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 280.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/johnny/",
                   "siteName": null
                 }
               ],
@@ -226,240 +457,6 @@
         {
           "nome": "Paklenica",
           "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0010",
-              "nome": "The show must go on - Anica Kuk",
-              "gradoObbligatorio": "7",
-              "gradoMassimo": "7+/8-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 315.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/the-show-must-go-on-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "HR-13:routes:routes-climbing:0011",
-              "nome": "Nema Dinka do Dinka - Anica Kuk",
-              "gradoObbligatorio": "7+/8-",
-              "gradoMassimo": "8+/9-",
-              "spittatura": "P1",
-              "tiri": 8,
-              "sviluppo": 255.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nema-dinka-do-dinka-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3077855,
-          "lon": 15.4824298
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0012",
-              "nome": "Big Wall Speed Climbing - Debili Kuk",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "8-",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/big-wall-speed-climbing/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.30693,
-          "lon": 15.47411
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0013",
-              "nome": "Rumeni Strah - Anika Kuk",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "9",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/rumeni-strah/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3076,
-          "lon": 15.48237
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0014",
-              "nome": "Infinito - Anika Kuk",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "8/8+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 430.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/infinito/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3068,
-          "lon": 15.47879
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0015",
-              "nome": "Johnny - Debeli Kuk",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "8",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 280.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/johnny/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.307234,
-          "lon": 15.475179
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0016",
-              "nome": "Zenit - Anica kuk",
-              "gradoObbligatorio": "7/7+",
-              "gradoMassimo": "8+/9-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/zenit-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "HR-13:routes:routes-climbing:0017",
-              "nome": "Besmrtnici - Anica kuk",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7/7+",
-              "spittatura": "P1",
-              "tiri": 10,
-              "sviluppo": 360.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/besmrtnici-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "HR-13:routes:routes-climbing:0018",
-              "nome": "Mosoraski - Anica kuk",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "6/6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 310.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/mosoraski-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.307296,
-          "lon": 15.479709
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
           "esposizione": "n",
           "itinerari": [
             {
@@ -501,74 +498,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.30789636,
-          "lon": 15.48422098
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0021",
-              "nome": "Rajna - Anica Kuk",
-              "gradoObbligatorio": "8",
-              "gradoMassimo": "8",
-              "spittatura": "P3",
-              "tiri": 11,
-              "sviluppo": 380.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/rajna-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3072668,
-          "lon": 15.47988653
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0022",
-              "nome": "Kaurismakis mistake - Anica Kuk",
-              "gradoObbligatorio": "8-/8",
-              "gradoMassimo": "8+",
-              "spittatura": "P1",
-              "tiri": 10,
-              "sviluppo": 405.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kaurismakis-mistake-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.30728216,
-          "lon": 15.47999382
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "HR-13:routes:routes-climbing:0023",
               "nome": "Trik - Anica kuk Stup",
@@ -591,7 +521,7 @@
             },
             {
               "id": "HR-13:routes:routes-climbing:0024",
-              "nome": "Leva Trziska - Anica Kuk- Stup",
+              "nome": "Leva Trziska - Anica Kuk - Stup",
               "gradoObbligatorio": "6+",
               "gradoMassimo": "7-",
               "spittatura": "P1",
@@ -608,45 +538,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.306948,
-          "lon": 15.477977
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0025",
-              "nome": "Kaca - Anica Kuk",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "6+",
-              "spittatura": "P3",
-              "tiri": 10,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kaca-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3071746,
-          "lon": 15.4773116
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "HR-13:routes:routes-climbing:0026",
               "nome": "Figurae Veneris - Anica Kuk",
@@ -666,10 +558,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "HR-13:routes:routes-climbing:0029",
+              "nome": "Alive - Anica kuk",
+              "gradoObbligatorio": "7",
+              "gradoMassimo": "7+/8-",
+              "spittatura": "P1",
+              "tiri": 7,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 712.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/alive-anica-kuk-paklenica/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.307585,
-          "lon": 15.484811
+          "lat": 44.30789636,
+          "lon": 15.48422098
         },
         {
           "nome": "Paklenica",
@@ -728,35 +640,6 @@
           ],
           "lat": 44.308551,
           "lon": 15.475343
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "HR-13:routes:routes-climbing:0029",
-              "nome": "Alive - Anica kuk",
-              "gradoObbligatorio": "7",
-              "gradoMassimo": "7+/8-",
-              "spittatura": "P1",
-              "tiri": 7,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 712.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/alive-anica-kuk-paklenica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.30767732,
-          "lon": 15.48227917
         }
       ],
       "lat": null,
@@ -951,16 +834,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.3062446,
-          "lon": 15.4754238
-        },
-        {
-          "nome": "Paklenica",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "HR-13:routes:routes-climbing:0036",
               "nome": "Karamara sweet temptations - veliki Cuk",
@@ -982,8 +856,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.30606685,
-          "lon": 15.47353821
+          "lat": 44.3062446,
+          "lon": 15.4754238
         }
       ],
       "lat": null,

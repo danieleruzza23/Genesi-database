@@ -155,16 +155,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 43.95736004,
-          "lon": 10.30517578
-        },
-        {
-          "nome": "Monte Gabberi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0006",
               "nome": "Eco",
@@ -186,8 +177,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 43.95704824652935,
-          "lon": 10.305690113352947
+          "lat": 43.95736004,
+          "lon": 10.30517578
         },
         {
           "nome": "Pilastri di Setriana - Primo Pilastro",
@@ -555,6 +546,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0028",
+              "nome": "Balcone sulla Nord",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-costiera-di-capradossa-balcone-sulla-nord/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.14600055,
@@ -671,16 +682,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14606214,
-          "lon": 10.16889667
-        },
-        {
-          "nome": "Solco di Equi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0023",
               "nome": "Aquila Solitaria",
@@ -700,16 +702,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14618532,
-          "lon": 10.16906833
-        },
-        {
-          "nome": "Solco di Equi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0024",
               "nome": "Straballa Atomica",
@@ -729,16 +722,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14649327,
-          "lon": 10.16872501
-        },
-        {
-          "nome": "Solco di Equi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0025",
               "nome": "Aquile Noi, Vipere Loro",
@@ -760,8 +744,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.14600055,
-          "lon": 10.16855335
+          "lat": 44.14606214,
+          "lon": 10.16889667
         },
         {
           "nome": "Solco d’Equi",
@@ -811,35 +795,6 @@
           ],
           "lat": 44.1693124,
           "lon": 10.1528194
-        },
-        {
-          "nome": "Costiera di Capradossa",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0028",
-              "nome": "Balcone sulla Nord",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-costiera-di-capradossa-balcone-sulla-nord/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14587992,
-          "lon": 10.18749835
         }
       ],
       "lat": null,
@@ -869,6 +824,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/pania-secca-cresta-gialunga-integrale/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0031",
+              "nome": "Pilastro sud-est via Montagna-Dellacasa",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "VI+",
+              "spittatura": "R3",
+              "tiri": 15,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/pania-secca-pilastro-sud-est-via-montagna-dellacasa/959/",
                   "siteName": null
                 }
               ],
@@ -906,35 +881,6 @@
           ],
           "lat": 44.04137118,
           "lon": 10.36336954
-        },
-        {
-          "nome": "Pania Secca",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0031",
-              "nome": "Pilastro sud-est via Montagna-Dellacasa",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "VI+",
-              "spittatura": "R3",
-              "tiri": 15,
-              "sviluppo": 700.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/pania-secca-pilastro-sud-est-via-montagna-dellacasa/959/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0381825,
-          "lon": 10.34805473
         }
       ],
       "lat": null,
@@ -997,16 +943,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.12031306256217,
-          "lon": 11.287938807773843
-        },
-        {
-          "nome": "Pilastro Ucrania",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0034",
               "nome": "Pane e Sarciccia degli Allievi",
@@ -1028,8 +965,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.1205099548956,
-          "lon": 11.288510977285732
+          "lat": 44.12031306256217,
+          "lon": 11.287938807773843
         }
       ],
       "lat": null,
@@ -1063,16 +1000,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13719263,
-          "lon": 10.13952255
-        },
-        {
-          "nome": "Cattedrale",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0036",
               "nome": "Casa Vianello",
@@ -1094,8 +1022,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.13762381,
-          "lon": 10.13763427
+          "lat": 44.13719263,
+          "lon": 10.13952255
         },
         {
           "nome": "Il Balzone",
@@ -1121,16 +1049,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14032893,
-          "lon": 10.13818993
-        },
-        {
-          "nome": "Il Balzone",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0038",
               "nome": "Libertà Condizionata",
@@ -1152,8 +1071,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.13899368590908,
-          "lon": 10.145763089696187
+          "lat": 44.14032893,
+          "lon": 10.13818993
         },
         {
           "nome": "Il Balzone",
@@ -1179,16 +1098,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14030592050307,
-          "lon": 10.142991989730854
-        },
-        {
-          "nome": "Il Balzone",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0040",
               "nome": "Terra Rossa",
@@ -1210,8 +1120,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.13872744,
-          "lon": 10.13840452
+          "lat": 44.14030592050307,
+          "lon": 10.142991989730854
         },
         {
           "nome": "La Cattedrale",
@@ -1324,16 +1234,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13589904,
-          "lon": 10.13952255
-        },
-        {
-          "nome": "Pala dei Fiorentini",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0045",
               "nome": "Surmenage",
@@ -1353,16 +1254,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13737742,
-          "lon": 10.13978004
-        },
-        {
-          "nome": "Pala dei Fiorentini",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0046",
               "nome": "Il Canto del Picchio",
@@ -1384,8 +1276,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.139187248278795,
-          "lon": 10.145805315827179
+          "lat": 44.13589904,
+          "lon": 10.13952255
         },
         {
           "nome": "Pala del Mistero",
@@ -1680,16 +1572,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13910215,
-          "lon": 10.15514373
-        },
-        {
-          "nome": "Pizzo dell’Aquila",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0057",
               "nome": "Dura Lex, Sed Lex",
@@ -1709,16 +1592,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13898675590598,
-          "lon": 10.168477491625465
-        },
-        {
-          "nome": "Pizzo dell’Aquila",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0058",
               "nome": "Lo Sturato",
@@ -1740,8 +1614,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.14864207438882,
-          "lon": 10.147898667891031
+          "lat": 44.13910215,
+          "lon": 10.15514373
         },
         {
           "nome": "Pizzo dell’Aquila - Costone della Guardia",
@@ -1825,6 +1699,46 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0064",
+              "nome": "Robespierre",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/monzone-torri-di-robespierre/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0065",
+              "nome": "Sulle tracce di Claudio",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/monzone-torri-di-sulle-tracce-di-claudio/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.13546784,
@@ -1854,16 +1768,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1410732,
-          "lon": 10.13900756
-        },
-        {
-          "nome": "Torri di Monzone",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0063",
               "nome": "Verso il Mondo",
@@ -1885,66 +1790,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.13688463,
-          "lon": 10.1377201
-        },
-        {
-          "nome": "Torri di Monzone",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0064",
-              "nome": "Robespierre",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/monzone-torri-di-robespierre/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13971811,
-          "lon": 10.1379776
-        },
-        {
-          "nome": "Torri di Monzone",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0065",
-              "nome": "Sulle tracce di Claudio",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/monzone-torri-di-sulle-tracce-di-claudio/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13737742,
-          "lon": 10.13823509
+          "lat": 44.1410732,
+          "lon": 10.13900756
         },
         {
           "nome": "Rocca di Tenerano",
@@ -1999,16 +1846,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13694623,
-          "lon": 10.18082714
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0068",
               "nome": "Bau Bau Boby",
@@ -2028,16 +1866,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13807031,
-          "lon": 10.1781958
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0069",
               "nome": "Heidy",
@@ -2057,16 +1886,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13725423,
-          "lon": 10.17928218
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0070",
               "nome": "Profumo di Antico",
@@ -2086,10 +1906,110 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0072",
+              "nome": "Gonne con le Donne",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-gonne-con-le-donne/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0073",
+              "nome": "Uomini e Zucchero",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-uomini-e-zucchero/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0076",
+              "nome": "Dinko",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 550.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-dinko/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0077",
+              "nome": "Antidiedro",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-antidiedro/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0078",
+              "nome": "Heidy Superstar",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 17,
+              "sviluppo": 550.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/u/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.1381166,
-          "lon": 10.17524814
+          "lat": 44.13694623,
+          "lon": 10.18082714
         },
         {
           "nome": "Pizzo d’Uccello",
@@ -2115,103 +2035,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14205870363518,
-          "lon": 10.18168115317993
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0072",
-              "nome": "Gonne con le Donne",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-gonne-con-le-donne/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13682303,
-          "lon": 10.179883
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0073",
-              "nome": "Uomini e Zucchero",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-uomini-e-zucchero/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13642439,
-          "lon": 10.1814911
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0074",
-              "nome": "Gran Diedro Nord",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-gran-diedro-nord/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14205871,
-          "lon": 10.18337631
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0075",
               "nome": "Diretta dei Pisani",
@@ -2231,132 +2055,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14218189,
-          "lon": 10.18192291
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0076",
-              "nome": "Dinko",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 550.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-dinko/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13873257,
-          "lon": 10.17695474
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0077",
-              "nome": "Antidiedro",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-antidiedro/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13971811,
-          "lon": 10.15454292
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0078",
-              "nome": "Heidy Superstar",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 17,
-              "sviluppo": 550.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/u/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13904055753971,
-          "lon": 10.182373523712158
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0079",
-              "nome": "Mistral",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-mistral/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13663824,
-          "lon": 10.18076133
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0080",
               "nome": "Direttissima Gran Diedro Nord",
@@ -2421,16 +2120,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.139186849189876,
-          "lon": 10.182749032974243
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0083",
               "nome": "Via dei Genovesi",
@@ -2450,16 +2140,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14230508,
-          "lon": 10.18234634
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0084",
               "nome": "Fessura Obliqua",
@@ -2479,16 +2160,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.14156596,
-          "lon": 10.18230629
-        },
-        {
-          "nome": "Pizzo d’Uccello",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0085",
               "nome": "Pan Pepato",
@@ -2510,8 +2182,66 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.14168915,
-          "lon": 10.18400287
+          "lat": 44.14205870363518,
+          "lon": 10.18168115317993
+        },
+        {
+          "nome": "Pizzo d’Uccello",
+          "disciplina": "climbing",
+          "esposizione": "ne",
+          "itinerari": [
+            {
+              "id": "IT-52:routes:routes-climbing:0074",
+              "nome": "Gran Diedro Nord",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-gran-diedro-nord/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 44.14205871,
+          "lon": 10.18337631
+        },
+        {
+          "nome": "Pizzo d’Uccello",
+          "disciplina": "climbing",
+          "esposizione": "sw",
+          "itinerari": [
+            {
+              "id": "IT-52:routes:routes-climbing:0079",
+              "nome": "Mistral",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccello-pizzo-d-mistral/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 44.13663824,
+          "lon": 10.18076133
         },
         {
           "nome": "Pizzo Uccello",
@@ -2640,16 +2370,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0450625,
-          "lon": 10.3435625
-        },
-        {
-          "nome": "II° dente",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0090",
               "nome": "Via… dei Nasi",
@@ -2671,8 +2392,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.045104368842246,
-          "lon": 10.34359772377145
+          "lat": 44.0450625,
+          "lon": 10.3435625
         },
         {
           "nome": "Parete NE",
@@ -2727,16 +2448,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.040774,
-          "lon": 10.35084772
-        },
-        {
-          "nome": "Pilastro SE",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0093",
               "nome": "Cordata del Cottolengo",
@@ -2758,8 +2470,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03818259,
-          "lon": 10.34871196
+          "lat": 44.040774,
+          "lon": 10.35084772
         }
       ],
       "lat": null,
@@ -3278,6 +2990,26 @@
                 }
               ],
               "tipoRoccia": "quarzite"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0112",
+              "nome": "Ambrones",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/antona-monte-ambrones/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "quarzite"
             }
           ],
           "lat": 44.06052983,
@@ -3311,35 +3043,6 @@
           ],
           "lat": 44.06004995,
           "lon": 10.18978221
-        },
-        {
-          "nome": "Monte Antona",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0112",
-              "nome": "Ambrones",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/antona-monte-ambrones/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "quarzite"
-            }
-          ],
-          "lat": 44.06032935,
-          "lon": 10.19423961
         },
         {
           "nome": "Monte Antona",
@@ -3394,6 +3097,26 @@
                 }
               ],
               "tipoRoccia": "quarzite"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0119",
+              "nome": "Piccolo Bar",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/campaccio-monte-piccolo-bar/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "quarzite"
             }
           ],
           "lat": 44.0467585,
@@ -3423,16 +3146,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04712866,
-          "lon": 10.19634246
-        },
-        {
-          "nome": "Monte Campaccio",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0116",
               "nome": "Scorzausei",
@@ -3452,16 +3166,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0474849274795,
-          "lon": 10.199440725144129
-        },
-        {
-          "nome": "Monte Campaccio",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0117",
               "nome": "Matrix",
@@ -3481,16 +3186,7 @@
                 }
               ],
               "tipoRoccia": "quarzite"
-            }
-          ],
-          "lat": 44.04724733,
-          "lon": 10.19284167
-        },
-        {
-          "nome": "Monte Campaccio",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0118",
               "nome": "Ferro da Stiro",
@@ -3510,45 +3206,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04607988,
-          "lon": 10.19591331
-        },
-        {
-          "nome": "Monte Campaccio",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0119",
-              "nome": "Piccolo Bar",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/campaccio-monte-piccolo-bar/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "quarzite"
-            }
-          ],
-          "lat": 44.04638834,
-          "lon": 10.19436836
-        },
-        {
-          "nome": "Monte Campaccio",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0120",
               "nome": "D’Angelo Custode",
@@ -3570,8 +3228,8 @@
               "tipoRoccia": "quarzite"
             }
           ],
-          "lat": 44.04722351,
-          "lon": 10.19491884
+          "lat": 44.04712866,
+          "lon": 10.19634246
         },
         {
           "nome": "Monte Campaccio",
@@ -4048,16 +3706,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1184021,
-          "lon": 10.21807765
-        },
-        {
-          "nome": "Monte Cavallo",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0137",
               "nome": "Arte e Maniera",
@@ -4077,16 +3726,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.11815563,
-          "lon": 10.21801185
-        },
-        {
-          "nome": "Monte Cavallo",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0138",
               "nome": "Grande Uccello Giallo",
@@ -4106,16 +3746,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.11696576420441,
-          "lon": 10.218065547560213
-        },
-        {
-          "nome": "Monte Cavallo",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0139",
               "nome": "Via dei Cherubini",
@@ -4137,8 +3768,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.1177243,
-          "lon": 10.21785306
+          "lat": 44.1184021,
+          "lon": 10.21807765
         },
         {
           "nome": "Monte Contrario",
@@ -4193,16 +3824,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13466703,
-          "lon": 10.19827079
-        },
-        {
-          "nome": "Monte Grondilice",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0142",
               "nome": "Fessura Malerba variante sx",
@@ -4224,8 +3846,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.12194796897526,
-          "lon": 10.191396290330447
+          "lat": 44.13466703,
+          "lon": 10.19827079
         },
         {
           "nome": "Pizzo d’Uccello",
@@ -4354,16 +3976,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0514602,
-          "lon": 10.3417012
-        },
-        {
-          "nome": "Pania Secca",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0147",
               "nome": "Promenade",
@@ -4385,8 +3998,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.04879433,
-          "lon": 10.342103
+          "lat": 44.0514602,
+          "lon": 10.3417012
         },
         {
           "nome": "Pania Secca",
@@ -4541,16 +4154,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.39506550842369,
-          "lon": 11.102628701010762
-        },
-        {
-          "nome": "Capo d’Uomo",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0153",
               "nome": "Spigolo Bonatti",
@@ -4576,16 +4180,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 42.39544186310651,
-          "lon": 11.10315977600798
-        },
-        {
-          "nome": "Capo d’Uomo",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0154",
               "nome": "Stefy",
@@ -4605,16 +4200,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.39515365219183,
-          "lon": 11.102821398609318
-        },
-        {
-          "nome": "Capo d’Uomo",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0155",
               "nome": "Argento Argentario",
@@ -4634,16 +4220,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 42.39444238,
-          "lon": 11.10405105
-        },
-        {
-          "nome": "Capo d’Uomo",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0156",
               "nome": "Gechi di Maremma",
@@ -4665,8 +4242,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.39581213830305,
-          "lon": 11.103802922409875
+          "lat": 42.39506550842369,
+          "lon": 11.102628701010762
         },
         {
           "nome": "Costa della Scogliera",
@@ -4875,16 +4452,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03725706,
-          "lon": 10.28916835
-        },
-        {
-          "nome": "II torrione",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0163",
               "nome": "Indietro Tutta",
@@ -4906,8 +4474,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03436937,
-          "lon": 10.28271919
+          "lat": 44.03725706,
+          "lon": 10.28916835
         },
         {
           "nome": "III Torrione",
@@ -4991,16 +4559,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0231943,
-          "lon": 10.2880463
-        },
-        {
-          "nome": "I° torrione",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0167",
               "nome": "Ovo Fritto",
@@ -5022,8 +4581,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03115293,
-          "lon": 10.29334321
+          "lat": 44.0231943,
+          "lon": 10.2880463
         },
         {
           "nome": "Parete NO",
@@ -5136,16 +4695,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04361979999999,
-          "lon": 10.2841526
-        },
-        {
-          "nome": "Pilastro di Fociomboli",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0172",
               "nome": "Padre Corchia",
@@ -5167,8 +4717,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03572399,
-          "lon": 10.29401099
+          "lat": 44.04361979999999,
+          "lon": 10.2841526
         },
         {
           "nome": "Torre occidentale di Piatreto",
@@ -5297,16 +4847,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.033037551181785,
-          "lon": 10.308019579701364
-        },
-        {
-          "nome": "Torre Francesca",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0177",
               "nome": "Via Maestri",
@@ -5326,10 +4867,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0179",
+              "nome": "Think Pink",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/saette-pizzo-delle-torre-francesca-think-pink/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03367819,
-          "lon": 10.30895233
+          "lat": 44.033037551181785,
+          "lon": 10.308019579701364
         },
         {
           "nome": "Torre Francesca",
@@ -5359,35 +4920,6 @@
           ],
           "lat": 43.992881,
           "lon": 10.311196
-        },
-        {
-          "nome": "Torre Francesca",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0179",
-              "nome": "Think Pink",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/saette-pizzo-delle-torre-francesca-think-pink/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04388972339375,
-          "lon": 10.284404754638672
         },
         {
           "nome": "Torre Francesca",
@@ -5450,16 +4982,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 44.00652117,
-          "lon": 10.28869628
-        },
-        {
-          "nome": "Monte Alto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0182",
               "nome": "Centodieci",
@@ -5479,16 +5002,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.00479257,
-          "lon": 10.29436111
-        },
-        {
-          "nome": "Monte Alto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0183",
               "nome": "Via del Bardotto",
@@ -5508,16 +5022,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.9940159,
-          "lon": 10.3132639
-        },
-        {
-          "nome": "Monte Alto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0184",
               "nome": "Variante 110 e Lode",
@@ -5539,8 +5044,8 @@
               "tipoRoccia": "scisto"
             }
           ],
-          "lat": 44.0046342,
-          "lon": 10.2729825
+          "lat": 44.00652117,
+          "lon": 10.28869628
         },
         {
           "nome": "Monte Alto",
@@ -5702,16 +5207,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04039736028135,
-          "lon": 10.281623590673705
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0191",
               "nome": "Erik",
@@ -5731,16 +5227,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0388806,
-          "lon": 10.2822347
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0192",
               "nome": "Sederini Timorosi",
@@ -5760,16 +5247,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0345395,
-          "lon": 10.2725485
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0193",
               "nome": "Spigolo di Fociomboli",
@@ -5789,16 +5267,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04270978,
-          "lon": 10.28217852
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0194",
               "nome": "La Volpe e la Folaga",
@@ -5818,10 +5287,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0196",
+              "nome": "Il Buono il Rotto e il Cattivo",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corchia-monte-il-buono-il-rotto-e-il-cattivo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0202",
+              "nome": "Aldebaran",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corchia-monte-aldebaran/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03158014,
-          "lon": 10.29315948
+          "lat": 44.04039736028135,
+          "lon": 10.281623590673705
         },
         {
           "nome": "Monte Corchia",
@@ -5855,35 +5364,6 @@
         {
           "nome": "Monte Corchia",
           "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0196",
-              "nome": "Il Buono il Rotto e il Cattivo",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corchia-monte-il-buono-il-rotto-e-il-cattivo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03164896,
-          "lon": 10.29190868
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
           "esposizione": "nw",
           "itinerari": [
             {
@@ -5905,16 +5385,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.04080485,
-          "lon": 10.28363227
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0198",
               "nome": "Banda Bailar",
@@ -5934,10 +5405,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0201",
+              "nome": "GB 2014",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corchia-via-gb-2014/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0203",
+              "nome": "Apericorchia",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corchia-monte-apericorchia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03112659,
-          "lon": 10.28944814
+          "lat": 44.04080485,
+          "lon": 10.28363227
         },
         {
           "nome": "Monte Corchia",
@@ -5963,16 +5474,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03152554,
-          "lon": 10.30049174
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0200",
               "nome": "Argonauti",
@@ -5992,103 +5494,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.031217,
-          "lon": 10.29199451
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0201",
-              "nome": "GB 2014",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corchia-via-gb-2014/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03572399999999,
-          "lon": 10.294011
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0202",
-              "nome": "Aldebaran",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corchia-monte-aldebaran/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03074438,
-          "lon": 10.29214955
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0203",
-              "nome": "Apericorchia",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corchia-monte-apericorchia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.03429525,
-          "lon": 10.28366312
-        },
-        {
-          "nome": "Monte Corchia",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0204",
               "nome": "Corchiamare",
@@ -6110,8 +5516,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.03103187,
-          "lon": 10.29062122
+          "lat": 44.03152554,
+          "lon": 10.30049174
         },
         {
           "nome": "Croce (Passo), I Torrione",
@@ -6340,16 +5746,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.993875806245896,
-          "lon": 10.337611029654807
-        },
-        {
-          "nome": "Monte Nona",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0213",
               "nome": "Camera con Giardino con Vista",
@@ -6369,10 +5766,70 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0215",
+              "nome": "S.U.C.A.I. Genova",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/nona-monte-via-s-u-c-a-i-genova/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0216",
+              "nome": "Il Fantasma del Nona",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": 9,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/nona-monte-il-fantasma-del-nona/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0217",
+              "nome": "Via dei Fiorentini",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/nona-monte-via-dei-fiorentini/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 43.99541928124928,
-          "lon": 10.336559303720945
+          "lat": 43.993875806245896,
+          "lon": 10.337611029654807
         },
         {
           "nome": "Monte Nona",
@@ -6402,93 +5859,6 @@
           ],
           "lat": 43.998943174010265,
           "lon": 10.33793259473657
-        },
-        {
-          "nome": "Monte Nona",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0215",
-              "nome": "S.U.C.A.I. Genova",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/nona-monte-via-s-u-c-a-i-genova/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.9947650222539,
-          "lon": 10.337326386886051
-        },
-        {
-          "nome": "Monte Nona",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0216",
-              "nome": "Il Fantasma del Nona",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": 9,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/nona-monte-il-fantasma-del-nona/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.994740430994646,
-          "lon": 10.337288864572995
-        },
-        {
-          "nome": "Monte Nona",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0217",
-              "nome": "Via dei Fiorentini",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/nona-monte-via-dei-fiorentini/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99502198,
-          "lon": 10.33706188
         },
         {
           "nome": "Pania della Croce",
@@ -6601,6 +5971,166 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0224",
+              "nome": "Effetti Collaterali Vertigini",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-effetti-collaterali-vertigini/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0225",
+              "nome": "Via Dolfi-Melucci",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-dolfi-melucci/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0227",
+              "nome": "Innominata con variante Anti-Innominata",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-via-innominata-con-variante-antinnominata/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0232",
+              "nome": "Via Capanna-Ceragioli + Innominata",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": 1,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-capanna-ceragioli-innominata/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0234",
+              "nome": "Vita Bassa",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-vita-bassa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0237",
+              "nome": "XXV Aprile",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-xxv-aprile/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0240",
+              "nome": "Immensamente Giulia",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-immensamente-giulia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0247",
+              "nome": "Fondo Blanco + L’Arresto del Carlino",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-fondo-blanco-larresto-del-carlino/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 43.99763372073516,
@@ -6626,6 +6156,246 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/procinto-monte-crudelia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0228",
+              "nome": "Tropicana",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 85.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-tropicana/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0229",
+              "nome": "Confessioni di una Strega",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-confessioni-di-una-strega/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0231",
+              "nome": "Diedro delle Sorprese",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-diedro-delle-sorprese/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0233",
+              "nome": "Stefania",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-stefania/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0238",
+              "nome": "Bacci e Abbracci",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-bacci-e-abbracci/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0239",
+              "nome": "G.A.M.M.A",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-g-a-m-m-a/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0241",
+              "nome": "Via Dolfi-Rulli o Luisa",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-dolfi-rulli-o-luisa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0242",
+              "nome": "Immagine Riflessa",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-immagine-riflessa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0243",
+              "nome": "Gioie e Dolori",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/monte-procinto-gioie-e-dolori/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0244",
+              "nome": "Angeli e Demoni",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 135.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-angeli-e-demoni/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0246",
+              "nome": "Gabriella",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-gabriella/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0251",
+              "nome": "La Danza dei Tendini",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-la-danza-dei-tendini/",
                   "siteName": null
                 }
               ],
@@ -6659,23 +6429,34 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99684580269394,
-          "lon": 10.33374426075745
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
-              "id": "IT-52:routes:routes-climbing:0224",
-              "nome": "Effetti Collaterali Vertigini",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
+              "id": "IT-52:routes:routes-climbing:0230",
+              "nome": "Una via per Andrea",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "6a+",
               "spittatura": null,
               "tiri": 4,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-una-via-per-andrea/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0235",
+              "nome": "Via Bastrenta",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
               "sviluppo": 100.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
@@ -6683,44 +6464,15 @@
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-effetti-collaterali-vertigini/",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-bastrenta/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 43.99755393202878,
-          "lon": 10.334319049273354
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0225",
-              "nome": "Via Dolfi-Melucci",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-dolfi-melucci/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.997662980454095,
-          "lon": 10.334690283824134
+          "lat": 43.99684580269394,
+          "lon": 10.33374426075745
         },
         {
           "nome": "Monte Procinto",
@@ -6746,271 +6498,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0248",
+              "nome": "Via Cocci Bertellotti",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 11,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-cocci-bertellotti/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0250",
+              "nome": "Via Simonetti + Aminda-Gery + fessura Ceragioli",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/procinto-monte-simonetti-aminda-gery-fessura-ceragioli/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 43.996724120841876,
           "lon": 10.333741934394109
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0227",
-              "nome": "Innominata con variante Anti-Innominata",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-via-innominata-con-variante-antinnominata/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99756405471961,
-          "lon": 10.334419795199876
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0228",
-              "nome": "Tropicana",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 85.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-tropicana/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.996785852362336,
-          "lon": 10.335401176159733
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0229",
-              "nome": "Confessioni di una Strega",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-confessioni-di-una-strega/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99662066677019,
-          "lon": 10.335507877787107
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0230",
-              "nome": "Una via per Andrea",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-una-via-per-andrea/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99733203942674,
-          "lon": 10.33375398524151
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0231",
-              "nome": "Diedro delle Sorprese",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-diedro-delle-sorprese/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.996701370333426,
-          "lon": 10.335478051802983
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0232",
-              "nome": "Via Capanna-Ceragioli + Innominata",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": 1,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-capanna-ceragioli-innominata/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99767785006475,
-          "lon": 10.334909893516526
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0233",
-              "nome": "Stefania",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-stefania/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99680168149186,
-          "lon": 10.335407386288583
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0234",
-              "nome": "Vita Bassa",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-vita-bassa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99763105734095,
-          "lon": 10.334585749343104
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0235",
-              "nome": "Via Bastrenta",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-bastrenta/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.9972911213297,
-          "lon": 10.333757391559457
         },
         {
           "nome": "Monte Procinto",
@@ -7044,238 +6575,6 @@
         {
           "nome": "Monte Procinto",
           "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0237",
-              "nome": "XXV Aprile",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-xxv-aprile/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99765103176345,
-          "lon": 10.334450119240074
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0238",
-              "nome": "Bacci e Abbracci",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-bacci-e-abbracci/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99757814410554,
-          "lon": 10.33507853391785
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0239",
-              "nome": "G.A.M.M.A",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-g-a-m-m-a/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99663984146735,
-          "lon": 10.335443840046876
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0240",
-              "nome": "Immensamente Giulia",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-immensamente-giulia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99768635979546,
-          "lon": 10.334725253967276
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0241",
-              "nome": "Via Dolfi-Rulli o Luisa",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-dolfi-rulli-o-luisa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99670255112557,
-          "lon": 10.335508213063234
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0242",
-              "nome": "Immagine Riflessa",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-immagine-riflessa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.9971327236871,
-          "lon": 10.335577714028895
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0243",
-              "nome": "Gioie e Dolori",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/monte-procinto-gioie-e-dolori/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.996965907042416,
-          "lon": 10.335506102839517
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0244",
-              "nome": "Angeli e Demoni",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 135.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-angeli-e-demoni/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99685119800098,
-          "lon": 10.335441827774048
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
           "esposizione": "ne",
           "itinerari": [
             {
@@ -7305,93 +6604,6 @@
         {
           "nome": "Monte Procinto",
           "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0246",
-              "nome": "Gabriella",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-gabriella/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99637881448832,
-          "lon": 10.335528587309003
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0247",
-              "nome": "Fondo Blanco + L’Arresto del Carlino",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-fondo-blanco-larresto-del-carlino/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.997482026001066,
-          "lon": 10.33418146708887
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0248",
-              "nome": "Via Cocci Bertellotti",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 11,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-via-cocci-bertellotti/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.996933851999735,
-          "lon": 10.333711378959647
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
           "esposizione": "s",
           "itinerari": [
             {
@@ -7417,64 +6629,6 @@
           ],
           "lat": 43.99626299051276,
           "lon": 10.334193675238321
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0250",
-              "nome": "Via Simonetti + Aminda-Gery + fessura Ceragioli",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-simonetti-aminda-gery-fessura-ceragioli/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.99648210226493,
-          "lon": 10.333823450525754
-        },
-        {
-          "nome": "Monte Procinto",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0251",
-              "nome": "La Danza dei Tendini",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/procinto-monte-la-danza-dei-tendini/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.996852209868955,
-          "lon": 10.335464962442868
         },
         {
           "nome": "Monte Rovaio",
@@ -7653,16 +6807,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.11378056,
-          "lon": 10.24734592
-        },
-        {
-          "nome": "Piccola Roccandagia",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0258",
               "nome": "Estasi",
@@ -7684,8 +6829,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.11371894,
-          "lon": 10.24766921
+          "lat": 44.11378056,
+          "lon": 10.24734592
         },
         {
           "nome": "Placche di San Viano",
@@ -7711,16 +6856,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.11028950000001,
-          "lon": 10.2887693
-        },
-        {
-          "nome": "Placche di San Viano",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0260",
               "nome": "Sussi e Biribissi",
@@ -7740,16 +6876,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.12102985424865,
-          "lon": 10.257790038623051
-        },
-        {
-          "nome": "Placche di San Viano",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0261",
               "nome": "Presario",
@@ -7769,10 +6896,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0263",
+              "nome": "Via Roberto Nobili",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/san-viano-via-roberto-nobili/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0265",
+              "nome": "Grande Magooo",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/san-viano-placche-di-grande-magooo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.11362642,
-          "lon": 10.25374826
+          "lat": 44.11028950000001,
+          "lon": 10.2887693
         },
         {
           "nome": "Placche di San Viano",
@@ -7798,45 +6965,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.113399245465985,
-          "lon": 10.25315647908751
-        },
-        {
-          "nome": "Placche di San Viano",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0263",
-              "nome": "Via Roberto Nobili",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/san-viano-via-roberto-nobili/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.11578327,
-          "lon": 10.25021123
-        },
-        {
-          "nome": "Placche di San Viano",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0264",
               "nome": "Fuga da Santippe",
@@ -7858,37 +6987,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.11273296,
-          "lon": 10.24887084
-        },
-        {
-          "nome": "Placche di San Viano",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0265",
-              "nome": "Grande Magooo",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/san-viano-placche-di-grande-magooo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.12108243,
-          "lon": 10.25749683
+          "lat": 44.113399245465985,
+          "lon": 10.25315647908751
         },
         {
           "nome": "Monte Sumbra",
@@ -8017,16 +7117,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19100516,
-          "lon": 10.403934
-        },
-        {
-          "nome": "Sasso Rosso",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0270",
               "nome": "Via dei Fiorentini o del Gran Diedro",
@@ -8046,16 +7137,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19309756,
-          "lon": 10.40295696
-        },
-        {
-          "nome": "Sasso Rosso",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0271",
               "nome": "Ultimo Volo dell’Aquila",
@@ -8075,16 +7157,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19115902,
-          "lon": 10.40401983
-        },
-        {
-          "nome": "Sasso Rosso",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-52:routes:routes-climbing:0272",
               "nome": "C’è sempre un Perché",
@@ -8106,8 +7179,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.18495731,
-          "lon": 10.39864203
+          "lat": 44.19100516,
+          "lon": 10.403934
         },
         {
           "nome": "Sasso Rosso",
@@ -8199,6 +7272,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-52:routes:routes-climbing:0277",
+              "nome": "Gli Adepti del Prode Tosto",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/canigiano-ponte-di-gli-adepti-del-prode-tosto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.17886046943844,
@@ -8232,35 +7325,6 @@
           ],
           "lat": 44.178146902034825,
           "lon": 10.386046122720618
-        },
-        {
-          "nome": "Ponte di Canigiano",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-52:routes:routes-climbing:0277",
-              "nome": "Gli Adepti del Prode Tosto",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/canigiano-ponte-di-gli-adepti-del-prode-tosto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1781875,
-          "lon": 10.3859375
         }
       ],
       "lat": null,

@@ -8,13 +8,13 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Triglavska Haute Route",
+          "nome": "Triglavska Haute Route - Triglavska Magistrala",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0015",
-              "nome": "Triglavska Magistrala",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -36,13 +36,13 @@
           "lon": 13.826274
         },
         {
-          "nome": "Triglavski dom (Kredarica)",
+          "nome": "Triglavski dom (Kredarica) - Winter standard ascent (Krma valley)",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0017",
-              "nome": "Winter standard ascent (Krma valley)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -64,13 +64,13 @@
           "lon": 13.876179
         },
         {
-          "nome": "Triglavski dom na Kredarici",
+          "nome": "Triglavski dom na Kredarici - Po dolini Za Cmirom",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0028",
-              "nome": "po dolini Za Cmirom",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -92,13 +92,13 @@
           "lon": 13.869196
         },
         {
-          "nome": "Dovška vrata",
+          "nome": "Dovška vrata - Čez Sovatno",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0032",
-              "nome": "čez Sovatno",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -120,13 +120,13 @@
           "lon": 13.825229
         },
         {
-          "nome": "Kotovo sedlo",
+          "nome": "Kotovo sedlo - Iz Tamarja",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0034",
-              "nome": "iz Tamarja",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -148,13 +148,13 @@
           "lon": 13.696517
         },
         {
-          "nome": "Luknja",
+          "nome": "Luknja - From the Vrata valley",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0037",
-              "nome": "from the Vrata valley",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -184,13 +184,13 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Veliki Vrh - Begunschitza",
+          "nome": "Veliki Vrh - Begunschitza - Veliki Vrh - Großes Kar",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0038",
-              "nome": "Veliki Vrh - Großes Kar",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2-3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -206,10 +206,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 46.43243,
+          "lon": 14.260215
+        },
+        {
+          "nome": "Veliki Vrh - Begunschitza - Veliki Vrh - Gipfelkar",
+          "disciplina": "skialp",
+          "esposizione": "ne",
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0039",
-              "nome": "Veliki Vrh - Gipfelkar",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3-4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -225,10 +234,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 46.43243,
+          "lon": 14.260215
+        },
+        {
+          "nome": "Veliki Vrh - Begunschitza - Veliki Vrh - Westkar",
+          "disciplina": "skialp",
+          "esposizione": "ne",
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0040",
-              "nome": "Veliki Vrh - Westkar",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2-3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -250,13 +268,13 @@
           "lon": 14.260215
         },
         {
-          "nome": "Pautz",
+          "nome": "Pautz Südkar",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0041",
-              "nome": "Pautz Südkar",
+              "nome": "Est",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -286,13 +304,13 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Triglav",
+          "nome": "Triglav Skitour via Krmatal",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0042",
-              "nome": "Triglav Skitour via Krmatal",
+              "nome": "Sud-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -314,13 +332,13 @@
           "lon": 13.907321
         },
         {
-          "nome": "Vernar",
+          "nome": "Vernar Normalroute",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0043",
-              "nome": "Vernar Normalroute",
+              "nome": "Nord",
               "gradoObbligatorio": "2-3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -342,13 +360,13 @@
           "lon": 13.90732
         },
         {
-          "nome": "Mala Ponca",
+          "nome": "Poncascharte Südanstieg - Mala Ponca",
           "disciplina": "skialp",
           "esposizione": "sw",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0044",
-              "nome": "Poncascharte Südanstieg - Mala Ponca",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": "4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -370,13 +388,13 @@
           "lon": 13.77453
         },
         {
-          "nome": "Veliki Oltar",
+          "nome": "Velika Dnina - Veliki Oltar",
           "disciplina": "skialp",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0045",
-              "nome": "Velika Dnina - Veliki Oltar",
+              "nome": "Ovest",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -398,13 +416,13 @@
           "lon": 13.77279
         },
         {
-          "nome": "Kriz",
+          "nome": "Krizkar - Kriz",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0046",
-              "nome": "Krizkar - Kriz",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -426,13 +444,13 @@
           "lon": 13.77282
         },
         {
-          "nome": "Lipnica",
+          "nome": "Lipnica Normalroute",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0047",
-              "nome": "Lipnica Normalroute",
+              "nome": "Sud",
               "gradoObbligatorio": "3-4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -454,32 +472,13 @@
           "lon": 13.77274
         },
         {
-          "nome": "Mali Razor",
+          "nome": "Mali Razor - Prisankkar",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
-              "id": "SI-009:routes:routes-skialp:0048",
-              "nome": "Mali Razor Nordrinne",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 900.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2191.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/mali-razor-nordrinne/",
-                  "siteName": null
-                }
-              ]
-            },
-            {
               "id": "SI-009:routes:routes-skialp:0049",
-              "nome": "Prisankkar",
+              "nome": "Nord",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -509,13 +508,13 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Vzhodne Glave",
+          "nome": "Vzhodne Glave - Pragweg - Triglav",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0050",
-              "nome": "Pragweg- Triglav",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "4-5",
               "gradoMassimo": null,
               "spittatura": null,
@@ -537,13 +536,13 @@
           "lon": 13.848446
         },
         {
-          "nome": "Begunjski Vrh",
+          "nome": "Cmir - Stiege - Begunjski Vrh",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0051",
-              "nome": "Cmir- Stiege - Begunjski Vrh",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -573,13 +572,13 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Jalovec",
+          "nome": "Kotsattel - Jalovec",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0052",
-              "nome": "Kotsattel - Jalovec",
+              "nome": "Nord",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -592,25 +591,6 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/skitour/kotsattel-jalovec/",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "SI-009:routes:routes-skialp:0053",
-              "nome": "Kugy-Couloir - Jalovec",
-              "gradoObbligatorio": "4-5",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1650.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2645.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/kugy-couloir-jalovec/",
                   "siteName": null
                 }
               ]
@@ -628,7 +608,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Begunjščica",
+          "nome": "Begunjščica - Smokuški plaz",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.424225,
@@ -636,7 +616,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0001",
-              "nome": "Smokuški plaz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -652,10 +632,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Begunjščica - Šentanski plaz",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.424225,
+          "lon": 14.221666,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0007",
-              "nome": "Šentanski plaz",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -671,10 +660,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Begunjščica - Osrednja grapa",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.424225,
+          "lon": 14.221666,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0008",
-              "nome": "Osrednja grapa",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -702,7 +700,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Struška",
+          "nome": "Struška - Iz Javorniškega Rovta",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.482535,
@@ -710,7 +708,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0002",
-              "nome": "iz Javorniškega Rovta",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -738,7 +736,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Stol",
+          "nome": "Stol - Iz Završnice",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.437353,
@@ -746,7 +744,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0003",
-              "nome": "iz Završnice",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -762,10 +760,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Stol - Od Valvasorjevega doma",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.437353,
+          "lon": 14.193587,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0016",
-              "nome": "od Valvasorjevega doma",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -793,7 +800,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Storžič",
+          "nome": "Storžič - Peto žrelo",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.354947,
@@ -801,7 +808,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0004",
-              "nome": "Peto žrelo",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -817,10 +824,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Storžič - JZ grapa (Ror)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.354947,
+          "lon": 14.401824,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0026",
-              "nome": "JZ grapa (Ror)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -848,7 +864,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Ledinski vrh",
+          "nome": "Ledinski vrh - Iz Kranjske koče",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.371064,
@@ -856,7 +872,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0005",
-              "nome": "iz Kranjske koče",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -884,7 +900,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Viševnik",
+          "nome": "Viševnik - Arête SE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.359267,
@@ -892,7 +908,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0006",
-              "nome": "Arête SE",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F+",
               "spittatura": null,
@@ -908,10 +924,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Viševnik - From Rudno polje (standard ascent)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.359267,
+          "lon": 13.90456,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0009",
-              "nome": "from Rudno polje (standard ascent)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -939,7 +964,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Vajnež",
+          "nome": "Vajnež - Od Valvasorjevega doma",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.435061,
@@ -947,7 +972,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0010",
-              "nome": "od Valvasorjevega doma",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -975,7 +1000,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Dovška Baba",
+          "nome": "Dovška Baba - Z Dovjega",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.468244,
@@ -983,7 +1008,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0011",
-              "nome": "z Dovjega",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1011,7 +1036,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Trupejevo poldne",
+          "nome": "Trupejevo poldne - Iz Srednjega Vrha",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.492741,
@@ -1019,7 +1044,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0012",
-              "nome": "iz Srednjega Vrha",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1047,7 +1072,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Dovški križ",
+          "nome": "Dovški križ - Jugova grapa",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.441011,
@@ -1055,7 +1080,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0013",
-              "nome": "Jugova grapa",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -1083,7 +1108,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Goli vrh (Koroška)",
+          "nome": "Goli vrh (Koroška) - Z Jenkove planine",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.396144,
@@ -1091,7 +1116,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0014",
-              "nome": "z Jenkove planine",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1119,7 +1144,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Grintovec",
+          "nome": "Grintovec - S Kokrskega sedla (običajni pristop)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.352768,
@@ -1127,7 +1152,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0018",
-              "nome": "s Kokrskega sedla (običajni pristop)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1143,10 +1168,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Grintovec - Na Jame",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.352768,
+          "lon": 14.535358,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0023",
-              "nome": "Na Jame",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1174,7 +1208,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Kepa",
+          "nome": "Kepa - Zahodna vesina",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.509539,
@@ -1182,7 +1216,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0019",
-              "nome": "Zahodna vesina",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1210,7 +1244,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Vogel",
+          "nome": "s planine Zadnji Vogel",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.250244,
@@ -1218,7 +1252,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0020",
-              "nome": "s planine Zadnji Vogel",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1246,7 +1280,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Jalovec",
+          "nome": "Jalovec - Ozebnik",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.425801,
@@ -1254,7 +1288,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0021",
-              "nome": "Ozebnik",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -1282,7 +1316,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Kočna",
+          "nome": "Kočna - Z vrha v Dolce",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.358047,
@@ -1290,7 +1324,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0022",
-              "nome": "z vrha v Dolce",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1318,7 +1352,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Debela peč",
+          "nome": "Debela peč - By the SW edge",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.384651,
@@ -1326,7 +1360,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0024",
-              "nome": "by the SW edge",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1354,7 +1388,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Tolsta Košuta",
+          "nome": "Tolsta Košuta - Običajni pristop",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.44351,
@@ -1362,7 +1396,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0025",
-              "nome": "običajni pristop",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1390,7 +1424,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Vrtača",
+          "nome": "Vrtača - Prečenje S-J",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.434366,
@@ -1398,7 +1432,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0027",
-              "nome": "Prečenje S-J",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1426,7 +1460,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Stenar",
+          "nome": "Stenar - Čez Sovatno",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.397768,
@@ -1434,7 +1468,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0029",
-              "nome": "čez Sovatno",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1450,10 +1484,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Stenar - Čez Stenarska vratca s SV",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.397768,
+          "lon": 13.822419,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0030",
-              "nome": "čez Stenarska vratca s SV",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1481,7 +1524,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Špik",
+          "nome": "Špik - Skozi Kačji graben",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.450987,
@@ -1489,7 +1532,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0031",
-              "nome": "skozi Kačji graben",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1517,7 +1560,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Križ",
+          "nome": "Križ - Z bivaka IV (Vrata)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.410521,
@@ -1525,7 +1568,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0033",
-              "nome": "z bivaka IV (Vrata)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1553,7 +1596,7 @@
       "paese": "SI",
       "pareti": [
         {
-          "nome": "Kanjavec",
+          "nome": "Kanjavec - S Komne",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.346385,
@@ -1561,7 +1604,7 @@
           "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0035",
-              "nome": "s Komne",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1577,10 +1620,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Kanjavec - Iz Krme",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.346385,
+          "lon": 13.78887,
+          "itinerari": [
             {
               "id": "SI-009:routes:routes-skialp:0036",
-              "nome": "iz Krme",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

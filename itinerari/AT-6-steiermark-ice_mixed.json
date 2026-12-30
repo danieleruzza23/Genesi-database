@@ -102,16 +102,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.67136,
-          "lon": 13.78724
-        },
-        {
-          "nome": "Loser",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-6:routes:routes-ice_mixed:0010",
               "nome": "Solospiel",
@@ -132,8 +123,8 @@
               ]
             }
           ],
-          "lat": 47.6711111,
-          "lon": 13.78694444
+          "lat": 47.67136,
+          "lon": 13.78724
         }
       ],
       "lat": null,
@@ -166,16 +157,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.7049,
-          "lon": 15.6688
-        },
-        {
-          "nome": "Heukuppe",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-6:routes:routes-ice_mixed:0012",
               "nome": "Rechter Gamseckfall (Nr.1)",
@@ -196,8 +178,8 @@
               ]
             }
           ],
-          "lat": 47.7043,
-          "lon": 15.6682
+          "lat": 47.7049,
+          "lon": 15.6688
         },
         {
           "nome": "Altenberg",
@@ -260,6 +242,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-6:routes:routes-ice_mixed:0017",
+              "nome": "Übernachtig",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M7",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/uebernachtig-altenberg/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 47.703,
@@ -292,34 +293,6 @@
           ],
           "lat": 47.6964,
           "lon": 15.6699
-        },
-        {
-          "nome": "Altenberg",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "AT-6:routes:routes-ice_mixed:0017",
-              "nome": "Übernachtig",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M7",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/uebernachtig-altenberg/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.7031,
-          "lon": 15.66515
         }
       ],
       "lat": null,
@@ -572,7 +545,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-ice_mixed:0025",
-              "nome": "Sektor Abstellgleis- Hochstegtunnel Gesäuse",
+              "nome": "Sektor Abstellgleis - Hochstegtunnel Gesäuse",
               "gradoObbligatorio": null,
               "gradoMassimo": "WI5",
               "spittatura": "P3",
@@ -996,16 +969,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.5879204,
-          "lon": 15.2962323
-        },
-        {
-          "nome": "Seetal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-6:routes:routes-ice_mixed:0038",
               "nome": "Übungsfälle Grüner See",
@@ -1026,8 +990,8 @@
               ]
             }
           ],
-          "lat": 47.5853226,
-          "lon": 15.3009262
+          "lat": 47.5879204,
+          "lon": 15.2962323
         }
       ],
       "lat": null,
@@ -1060,44 +1024,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.5948,
-          "lon": 15.134
-        },
-        {
-          "nome": "Gr. Beilstein",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-6:routes:routes-ice_mixed:0040",
-              "nome": "Die Brücke von Khazad -Dûm",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M8+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2015.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/die-bruecke-von-khazad-dum/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.6032,
-          "lon": 15.1138
-        },
-        {
-          "nome": "Mühlbachkogel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-6:routes:routes-ice_mixed:0041",
               "nome": "Matrix",
@@ -1137,8 +1064,36 @@
               ]
             }
           ],
-          "lat": 47.59507,
-          "lon": 15.13477
+          "lat": 47.5948,
+          "lon": 15.134
+        },
+        {
+          "nome": "Gr. Beilstein",
+          "disciplina": "ice_mixed",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-ice_mixed:0040",
+              "nome": "Die Brücke von Khazad - Dûm",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M8+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2015.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/die-bruecke-von-khazad-dum/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.6032,
+          "lon": 15.1138
         },
         {
           "nome": "Festbeilstein",

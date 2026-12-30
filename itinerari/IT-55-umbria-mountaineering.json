@@ -1,0 +1,71 @@
+{
+  "formato": "4monkeys-itinerari",
+  "versione": 1,
+  "esportato": "2026-09-20T00:00:00Z",
+  "luoghi": [
+    {
+      "nome": "Norcia",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Cima del Redentore - Canale Ovest",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-55:routes:routes-mountaineering:0001",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1050.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2450.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/redentore-cima-del-canale-ovest/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.82921232,
+          "lon": 13.21723937
+        },
+        {
+          "nome": "Monte Vettore - Canale dei Mezzi Litri",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-55:routes:routes-mountaineering:0002",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 940.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2476.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vettore-monte-canale-dei-mezzi-litri/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.79085066,
+          "lon": 13.25730141
+        }
+      ],
+      "lat": null,
+      "lon": null
+    }
+  ]
+}

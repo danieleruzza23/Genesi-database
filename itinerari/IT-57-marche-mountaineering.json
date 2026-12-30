@@ -8,13 +8,13 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Cima del Lago",
+          "nome": "Cima del Lago - Canale Nord di destra",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "IT-57:routes:routes-mountaineering:0001",
-              "nome": "Canale Nord di destra",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -36,7 +36,7 @@
           "lon": 13.260498046875
         },
         {
-          "nome": "Monte Vettore - Piramide Parete Sud – Dani",
+          "nome": "Monte Vettore - Piramide Parete Sud - Dani",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -72,7 +72,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Nerone - Balza della Palirosa – Via Ferraglia",
+          "nome": "Monte Nerone - Balza della Palirosa - Via Ferraglia",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -108,7 +108,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Gola della Rossa - Paretone Oggioni – Badiali Conti",
+          "nome": "Gola della Rossa - Paretone Oggioni - Badiali Conti",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -144,7 +144,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Gelagna Alta – Via degli Alpini",
+          "nome": "Gelagna Alta - Via degli Alpini",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -180,7 +180,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Bove - Cima sud – Canale Primavera",
+          "nome": "Monte Bove - Cima sud - Canale Primavera",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -206,6 +206,106 @@
           ],
           "lat": 42.919712219405355,
           "lon": 13.165002872643399
+        },
+        {
+          "nome": "Monte Bicco - Canale N",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-57:routes:routes-mountaineering:0007",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2020.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/bicco-monte-canale-n/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.944769,
+          "lon": 13.136721
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Castelsantangelo sul Nera",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Argentella - Canale San Lorenzo",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-57:routes:routes-mountaineering:0008",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 900.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2200.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/argentella-monte-canale-san-lorenzo/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.8465832,
+          "lon": 13.19483757
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Monte Vettore",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Vettore - Traversée Valle Santa - Couloir SW",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 42.824587,
+          "lon": 13.275254,
+          "itinerari": [
+            {
+              "id": "IT-57:routes:routes-mountaineering:0009",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2476,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/120444",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ],
       "lat": null,

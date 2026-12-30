@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0001",
-              "nome": "\"J'ai rendez-vous quelque part\"",
+              "nome": "Sud-est",
               "gradoObbligatorio": "4.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0002",
-              "nome": "Depuis Svolvær",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -70,7 +70,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0003",
-              "nome": "Versant N",
+              "nome": "Est",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -92,41 +92,13 @@
           "lon": 14.565417
         },
         {
-          "nome": "Couloir S",
-          "disciplina": "skialp",
-          "esposizione": "S",
-          "itinerari": [
-            {
-              "id": "NO-18:routes:routes-skialp:0004",
-              "nome": "Couloir S",
-              "gradoObbligatorio": "3.3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1080.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1085.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1882152",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 68.342583,
-          "lon": 14.803995
-        },
-        {
           "nome": "Voie normale",
           "disciplina": "skialp",
           "esposizione": "W",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0005",
-              "nome": "Voie normale",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -148,41 +120,13 @@
           "lon": 14.813245
         },
         {
-          "nome": "Couloir de la Camarandine",
-          "disciplina": "skialp",
-          "esposizione": "W",
-          "itinerari": [
-            {
-              "id": "NO-18:routes:routes-skialp:0006",
-              "nome": "Couloir de la Camarandine",
-              "gradoObbligatorio": "4.1",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 630.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 683.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1781824",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 68.581032,
-          "lon": 15.389142
-        },
-        {
           "nome": "versant NE",
           "disciplina": "skialp",
           "esposizione": "N",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0007",
-              "nome": "versant NE",
+              "nome": "Nord",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -210,7 +154,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0008",
-              "nome": "Épaule E",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -238,7 +182,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0009",
-              "nome": "Versant E",
+              "nome": "Ovest",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -266,7 +210,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0010",
-              "nome": "Versant W",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": "2.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -294,7 +238,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0011",
-              "nome": "Voie normale (depuis la station électrique de Kvitforsen)",
+              "nome": "Est",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -322,7 +266,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0012",
-              "nome": "Face E depuis Napp",
+              "nome": "Est",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -350,7 +294,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0013",
-              "nome": "Versant S",
+              "nome": "Sud",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -378,7 +322,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0014",
-              "nome": "Depuis Kongsmark",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -400,41 +344,13 @@
           "lon": 15.248371
         },
         {
-          "nome": "Couloir W en boucle",
-          "disciplina": "skialp",
-          "esposizione": "W",
-          "itinerari": [
-            {
-              "id": "NO-18:routes:routes-skialp:0015",
-              "nome": "Couloir W en boucle",
-              "gradoObbligatorio": "4.1",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1700.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1633.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/212049",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 68.337483,
-          "lon": 17.671685
-        },
-        {
           "nome": "Traversée Face NW >> Arête S",
           "disciplina": "skialp",
           "esposizione": "NW",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0016",
-              "nome": "Traversée Face NW >> Arête S",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -462,7 +378,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0017",
-              "nome": "Face NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -484,41 +400,13 @@
           "lon": 17.65906
         },
         {
-          "nome": "Couloir SW en boucle",
-          "disciplina": "skialp",
-          "esposizione": "W",
-          "itinerari": [
-            {
-              "id": "NO-18:routes:routes-skialp:0018",
-              "nome": "Couloir SW en boucle",
-              "gradoObbligatorio": "4.1",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1470.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1412.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/212037",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 68.341434,
-          "lon": 17.65906
-        },
-        {
           "nome": "Face W",
           "disciplina": "skialp",
           "esposizione": "W",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0019",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -546,7 +434,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0020",
-              "nome": "Versant NW",
+              "nome": "Nord",
               "gradoObbligatorio": "3.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -574,7 +462,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0021",
-              "nome": "Da Solbakken",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -602,7 +490,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0022",
-              "nome": "Pendio E",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -630,7 +518,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0023",
-              "nome": "Torskmannen da Vestpollen",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -658,7 +546,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0024",
-              "nome": "En traversée par le col W",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -686,7 +574,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0025",
-              "nome": "Depuis la baie de Rana",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -708,13 +596,13 @@
           "lon": 17.109894
         },
         {
-          "nome": "Combe SE (Bogdalen) - depuis Kongsmarka",
+          "nome": "Combe SE (Bogdalen) - Depuis Kongsmarka",
           "disciplina": "skialp",
           "esposizione": "SE",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0026",
-              "nome": "Combe SE (Bogdalen) - depuis Kongsmarka",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -736,13 +624,13 @@
           "lon": 14.454231
         },
         {
-          "nome": "Combe W - depuis Liland",
+          "nome": "Combe W - Depuis Liland",
           "disciplina": "skialp",
           "esposizione": "W",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0027",
-              "nome": "Combe W - depuis Liland",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -764,13 +652,13 @@
           "lon": 14.566667
         },
         {
-          "nome": "Combe E - depuis Higrav",
+          "nome": "Combe E - Depuis Higrav",
           "disciplina": "skialp",
           "esposizione": "E",
           "itinerari": [
             {
               "id": "NO-18:routes:routes-skialp:0028",
-              "nome": "Combe E - depuis Higrav",
+              "nome": "Est",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,

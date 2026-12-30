@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-mountaineering:0001",
-              "nome": "Traversée de l'arête N",
+              "nome": "-",
               "gradoObbligatorio": "PD+",
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-mountaineering:0002",
-              "nome": "Voie normale - Arête W",
+              "nome": "-",
               "gradoObbligatorio": "PD",
               "gradoMassimo": null,
               "spittatura": null,
@@ -62,6 +62,34 @@
           ],
           "lat": 61.461123,
           "lon": 7.872084
+        },
+        {
+          "nome": "Stølsmaradalstind (2026m), north east couloir.",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "NO-34:routes:routes-mountaineering:0003",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1226.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2026.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1105178",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 61.431922,
+          "lon": 7.834488
         }
       ],
       "lat": null,

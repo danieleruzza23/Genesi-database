@@ -132,16 +132,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.313058,
-          "lon": 11.881349
-        },
-        {
-          "nome": "Canale d’Agordo",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0006",
               "nome": "Cascata Tris",
@@ -162,8 +153,8 @@
               ]
             }
           ],
-          "lat": 46.31148578,
-          "lon": 11.88823699
+          "lat": 46.313058,
+          "lon": 11.881349
         }
       ],
       "lat": null,
@@ -288,6 +279,101 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0012",
+              "nome": "Cascata Attraverso Travenanzes",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 155.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/attraverso-travenanzes-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0013",
+              "nome": "Cascata Belvedere",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/belvedere-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0014",
+              "nome": "Cascata Sogno Canadese",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/val-travenanzes-sogno-canadese/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0015",
+              "nome": "Cascata Topazio",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/val-travenanzes-topazio-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0016",
+              "nome": "Candela di Supermario",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 50.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/supermario-candela-di/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.57774276,
@@ -320,146 +406,6 @@
           ],
           "lat": 46.56946766,
           "lon": 12.05084976
-        },
-        {
-          "nome": "Cortina d’Ampezzo, Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0012",
-              "nome": "Cascata Attraverso Travenanzes",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 155.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/attraverso-travenanzes-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5719283,
-          "lon": 12.1179696
-        },
-        {
-          "nome": "Cortina d’Ampezzo, Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0013",
-              "nome": "Cascata Belvedere",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/belvedere-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5801026,
-          "lon": 12.07157135
-        },
-        {
-          "nome": "Cortina d’Ampezzo, Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0014",
-              "nome": "Cascata Sogno Canadese",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/val-travenanzes-sogno-canadese/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5647347,
-          "lon": 12.045387
-        },
-        {
-          "nome": "Cortina d’Ampezzo, Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0015",
-              "nome": "Cascata Topazio",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/val-travenanzes-topazio-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.58095843,
-          "lon": 12.06904863
-        },
-        {
-          "nome": "Cortina d’Ampezzo, Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0016",
-              "nome": "Candela di Supermario",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 50.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/supermario-candela-di/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57727078,
-          "lon": 12.06951141
         },
         {
           "nome": "Val Travenanzes",
@@ -503,16 +449,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.5647347,
-          "lon": 12.045387
-        },
-        {
-          "nome": "Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0019",
               "nome": "Cascata Primavera",
@@ -531,44 +468,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.57713690623639,
-          "lon": 12.066454864626834
-        },
-        {
-          "nome": "Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0020",
-              "nome": "Himmelsleiter",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI6",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 65.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter-val-travenanzes/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.57686,
-          "lon": 12.06119
-        },
-        {
-          "nome": "Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0021",
               "nome": "Barba Bianca",
@@ -587,16 +487,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.578384,
-          "lon": 12.066997
-        },
-        {
-          "nome": "Val Travenanzes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0022",
               "nome": "Lucky Strike",
@@ -693,8 +584,36 @@
               ]
             }
           ],
-          "lat": 46.577664,
-          "lon": 12.066561
+          "lat": 46.5647347,
+          "lon": 12.045387
+        },
+        {
+          "nome": "Val Travenanzes",
+          "disciplina": "ice_mixed",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0020",
+              "nome": "Himmelsleiter",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI6",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 65.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter-val-travenanzes/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.57686,
+          "lon": 12.06119
         },
         {
           "nome": "Val Travenanzes",
@@ -977,6 +896,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0042",
+              "nome": "La Spirale della Contingenza",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/la-spirale-della-contingenza/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.4249181,
@@ -1005,16 +943,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.424918,
-          "lon": 11.93718
-        },
-        {
-          "nome": "Serrai di Sottoguda",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0038",
               "nome": "Cascata Trasparenze",
@@ -1033,16 +962,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.42491641,
-          "lon": 11.93016529
-        },
-        {
-          "nome": "Serrai di Sottoguda",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0039",
               "nome": "Cascata Moulinette",
@@ -1061,16 +981,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.4246058,
-          "lon": 11.93338394
-        },
-        {
-          "nome": "Serrai di Sottoguda",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0040",
               "nome": "Cascata delle Attraversate",
@@ -1089,16 +1000,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.424736,
-          "lon": 11.9339465
-        },
-        {
-          "nome": "Serrai di Sottoguda",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-ice_mixed:0041",
               "nome": "Cascata Excalibur",
@@ -1119,36 +1021,8 @@
               ]
             }
           ],
-          "lat": 46.42469455,
-          "lon": 11.93138837
-        },
-        {
-          "nome": "Serrai di Sottoguda",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0042",
-              "nome": "La Spirale della Contingenza",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/la-spirale-della-contingenza/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.42507911,
-          "lon": 11.92325592
+          "lat": 46.424918,
+          "lon": 11.93718
         }
       ],
       "lat": null,
@@ -1373,6 +1247,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "IT-34:routes:routes-ice_mixed:0051",
+              "nome": "Cascata Pinocchio",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muro-del-pianto-pinocchio/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.31581352,
@@ -1405,34 +1298,6 @@
           ],
           "lat": 46.34303,
           "lon": 12.159541
-        },
-        {
-          "nome": "Val di Zoldo, Muro del Pianto",
-          "disciplina": "ice_mixed",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-ice_mixed:0051",
-              "nome": "Cascata Pinocchio",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muro-del-pianto-pinocchio/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.31661382,
-          "lon": 12.16740131
         }
       ],
       "lat": null,

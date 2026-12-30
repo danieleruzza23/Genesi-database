@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0001",
-              "nome": "De Bjorli à Lesjakog",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0002",
-              "nome": "Traversée de Turtagro à Randsverk",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -70,7 +70,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0003",
-              "nome": "Traversée de Beitostolen à Turtagro",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -98,7 +98,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0004",
-              "nome": "via Slingsbybreen",
+              "nome": "-",
               "gradoObbligatorio": "4.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -126,7 +126,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0005",
-              "nome": "Store Styggedalstind (2383m), north-east ridge.",
+              "nome": "Nord",
               "gradoObbligatorio": "4.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -148,41 +148,13 @@
           "lon": 7.904251
         },
         {
-          "nome": "Stølsmaradalstind (2026m), north east couloir.",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "NO-34:routes:routes-skialp:0006",
-              "nome": "Stølsmaradalstind (2026m), north east couloir.",
-              "gradoObbligatorio": "4.3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1226.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2026.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1105178",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 61.431922,
-          "lon": 7.834488
-        },
-        {
           "nome": "Midtre Ringstind (2025m) from Ringsdalen",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0007",
-              "nome": "Midtre Ringstind (2025m) from Ringsdalen",
+              "nome": "-",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -210,7 +182,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0008",
-              "nome": "Fanaråken (2068m) from Helgedalen.",
+              "nome": "-",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -238,7 +210,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0009",
-              "nome": "Lavskar roundtrip",
+              "nome": "-",
               "gradoObbligatorio": "4.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -266,7 +238,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0010",
-              "nome": "Par le Styggedalsbreen, depuis Turtagro",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -294,7 +266,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0011",
-              "nome": "Voie normale depuis Turtagrø",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -322,7 +294,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0012",
-              "nome": "Face N, depuis Dovre",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -344,13 +316,13 @@
           "lon": 9.246033
         },
         {
-          "nome": "En boucle épaule E - glacier de Styggebreen, depuis Spiterstulen",
+          "nome": "En boucle épaule E - Glacier de Styggebreen, depuis Spiterstulen",
           "disciplina": "skialp",
           "esposizione": "NE",
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0013",
-              "nome": "En boucle épaule E - glacier de Styggebreen, depuis Spiterstulen",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -378,7 +350,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0014",
-              "nome": "da N, dalla Jotunheimen Fjellstue",
+              "nome": "Nord",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -406,7 +378,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0015",
-              "nome": "da W per il Glitteroksle",
+              "nome": "Ovest",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -434,7 +406,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0016",
-              "nome": "da Nord, dalla Raudbergstulen",
+              "nome": "Nord",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -462,7 +434,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0017",
-              "nome": "Versant Est",
+              "nome": "Est",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -490,7 +462,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0018",
-              "nome": "dalla strada E55",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -518,7 +490,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0019",
-              "nome": "cima sciistica",
+              "nome": "Nord",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -546,7 +518,7 @@
           "itinerari": [
             {
               "id": "NO-34:routes:routes-skialp:0020",
-              "nome": "Depuis Spiterstulen",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

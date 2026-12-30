@@ -8,7 +8,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Croce Matese - Grotta delle Ciaole – Canale di destra",
+          "nome": "Monte Croce Matese - Grotta delle Ciaole - Canale di destra",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -34,6 +34,42 @@
           ],
           "lat": 41.46157531,
           "lon": 14.39382791
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Pizzone",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Meta - Da Piana Campitelli per il canalone centrale",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-67:routes:routes-mountaineering:0002",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 900.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2242.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/meta-monteper-il-canalone-centrale/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 41.70124284,
+          "lon": 13.98070335
         }
       ],
       "lat": null,

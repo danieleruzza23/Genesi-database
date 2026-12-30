@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "PL-12:routes:routes-mountaineering:0001",
-              "nome": "\"Przypadek\"",
+              "nome": "Est",
               "gradoObbligatorio": "D",
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "PL-12:routes:routes-mountaineering:0002",
-              "nome": "The Gypsy's Route",
+              "nome": "Nord-est",
               "gradoObbligatorio": "PD",
               "gradoMassimo": null,
               "spittatura": null,
@@ -70,7 +70,7 @@
           "itinerari": [
             {
               "id": "PL-12:routes:routes-mountaineering:0003",
-              "nome": "Długosz",
+              "nome": "Nord-est",
               "gradoObbligatorio": "TD",
               "gradoMassimo": null,
               "spittatura": null,
@@ -98,7 +98,7 @@
           "itinerari": [
             {
               "id": "PL-12:routes:routes-mountaineering:0004",
-              "nome": "Voie Normale",
+              "nome": "Ovest",
               "gradoObbligatorio": "PD",
               "gradoMassimo": null,
               "spittatura": null,
@@ -118,6 +118,146 @@
           ],
           "lat": 49.15445,
           "lon": 20.128026
+        },
+        {
+          "nome": "Par le couloir Flaška et l'Arête SE",
+          "disciplina": "mountaineering",
+          "esposizione": "E",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0005",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 976.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2526.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1881860",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.210102,
+          "lon": 20.221142
+        },
+        {
+          "nome": "Couloir NE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0006",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1393489",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.220601,
+          "lon": 20.026395
+        },
+        {
+          "nome": "Par le couloir NE et la face SW",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0007",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2220.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1393151",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.219401,
+          "lon": 20.017829
+        },
+        {
+          "nome": "Couloir W",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0008",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2135.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1392598",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.228996,
+          "lon": 20.027532
+        },
+        {
+          "nome": "Couloir N",
+          "disciplina": "mountaineering",
+          "esposizione": "N",
+          "itinerari": [
+            {
+              "id": "PL-12:routes:routes-mountaineering:0009",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 950.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1500.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1392092",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 49.203759,
+          "lon": 19.70158
         }
       ],
       "lat": null,

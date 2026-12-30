@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0058",
-              "nome": "Chammliberg",
+              "nome": "Nord",
               "gradoObbligatorio": "6",
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0059",
-              "nome": "Clariden",
+              "nome": "Nord",
               "gradoObbligatorio": "4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -75,7 +75,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0060",
-              "nome": "Schärhorn",
+              "nome": "Nord",
               "gradoObbligatorio": "5",
               "gradoMassimo": null,
               "spittatura": null,
@@ -103,7 +103,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0061",
-              "nome": "Tödi",
+              "nome": "Nord-est",
               "gradoObbligatorio": "5",
               "gradoMassimo": null,
               "spittatura": null,
@@ -133,7 +133,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tödi / Piz Russein",
+          "nome": "Tödi / Piz Russein - Dalla Camona da Punteglias per la Fuorcla da Punteglias e la Porta da Gliems. Discesa per la Val da Gliems.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.811144,
@@ -141,7 +141,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0001",
-              "nome": "Dalla Camona da Punteglias per la Fuorcla da Punteglias e la Porta da Gliems. Discesa per la Val da Gliems.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -157,10 +157,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tödi / Piz Russein - Depuis la Camona da Punteglias",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.811144,
+          "lon": 8.914913,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0026",
-              "nome": "Depuis la Camona da Punteglias",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -176,10 +185,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tödi / Piz Russein - Traversée Fridolinhütte >>Val Russein",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.811144,
+          "lon": 8.914913,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0031",
-              "nome": "Traversée Fridolinhütte >>Val Russein",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -195,10 +213,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tödi / Piz Russein - Von der Fridolinshütte über den Bifertenfirn",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.811144,
+          "lon": 8.914913,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0042",
-              "nome": "Von der Fridolinshütte über den Bifertenfirn",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -214,10 +241,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tödi / Piz Russein - Traversée Fridolinhütte >> Planurahütte",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.811144,
+          "lon": 8.914913,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0055",
-              "nome": "Traversée Fridolinhütte >> Planurahütte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -245,7 +281,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rad - Punta 2662 ",
+          "nome": "Rad - Punta 2662 - Dalla Klontal per la Rossmatter Tal e Bächi.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.990088,
@@ -253,7 +289,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0002",
-              "nome": "Dalla Klontal per la Rossmatter Tal e Bächi.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -281,7 +317,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Alpbigligenstockli",
+          "nome": "Alpbigligenstockli - Da Huttenberg per il versante N, Robmen e la cresta SW.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.07859,
@@ -289,7 +325,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0003",
-              "nome": "Da Huttenberg per il versante N, Robmen e la cresta SW.",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -317,7 +353,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chli Chärpf",
+          "nome": "Chli Chärpf - Anello nel gruppo dei Charpf concatenando il Vorder-Blistock m 2405.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.919564,
@@ -325,7 +361,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0004",
-              "nome": "Anello nel gruppo dei Charpf concatenando il Vorder-Blistock m 2405.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -341,10 +377,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chli Chärpf - Traversata Elm-Schwanden concatenando Franzenhorn e Schönau",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.919564,
+          "lon": 9.09335,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0007",
-              "nome": "Traversata Elm-Schwanden concatenando Franzenhorn e Schönau",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -360,10 +405,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chli Chärpf - Traversée Elm-Schwanden",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.919564,
+          "lon": 9.09335,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0035",
-              "nome": "Traversée Elm-Schwanden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -379,10 +433,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chli Chärpf - Par Mettmen-Alp",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.919564,
+          "lon": 9.09335,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0036",
-              "nome": "Par Mettmen-Alp",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -398,10 +461,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Chli Chärpf - Versant SE - depuis Steinibach (Elm)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.919564,
+          "lon": 9.09335,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0053",
-              "nome": "Versant SE - depuis Steinibach (Elm)",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -429,7 +501,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Lochegg",
+          "nome": "Lochegg - Traversée d’Innerthal à Oberurnen",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.116354,
@@ -437,7 +509,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0005",
-              "nome": "Traversée d’Innerthal à Oberurnen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -453,10 +525,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Lochegg - Per la Oberurnen Tal",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.116354,
+          "lon": 9.010849,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0011",
-              "nome": "Per la Oberurnen Tal",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -476,7 +557,7 @@
           ]
         },
         {
-          "nome": "Tour du Tödi",
+          "nome": "Tour du Tödi - Urnerboden > Fridolinhütte > Hüfihütte > Urnerboden",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.836372,
@@ -484,7 +565,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0015",
-              "nome": "Urnerboden > Fridolinhütte > Hüfihütte > Urnerboden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -500,10 +581,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Tour du Tödi - Par le Clariden et le Gross Schärhorn",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.836372,
+          "lon": 8.889099,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0018",
-              "nome": "Par le Clariden et le Gross Schärhorn",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -523,7 +613,7 @@
           ]
         },
         {
-          "nome": "Planurahütte SAC",
+          "nome": "Planurahütte SAC - En traversée - Fridolin Hütte - Hüfihütte",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.817122,
@@ -531,7 +621,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0016",
-              "nome": "En traversée: Fridolin Hütte - Hüfihütte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -547,10 +637,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Planurahütte SAC - Traversée Planurahütte - Fridolinshütte",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.817122,
+          "lon": 8.896151,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0043",
-              "nome": "Traversée Planurahütte - Fridolinshütte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -570,7 +669,7 @@
           ]
         },
         {
-          "nome": "Col NW de l'Erbser Stock",
+          "nome": "Col NW de l'Erbser Stock - Versant NE",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.906866,
@@ -578,7 +677,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0019",
-              "nome": "Versant NE",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -598,7 +697,7 @@
           ]
         },
         {
-          "nome": "Sonnenhorn",
+          "nome": "Sonnenhorn - Traversée S >> N de Matt à Engi",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.97529,
@@ -606,7 +705,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0024",
-              "nome": "Traversée S >> N de Matt à Engi",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -622,10 +721,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Sonnenhorn - Traversée Wissenberg (Matt) >> Engi",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.97529,
+          "lon": 9.178723,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0028",
-              "nome": "Traversée Wissenberg (Matt) >> Engi",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -641,10 +749,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Sonnenhorn - Von Weissenberg",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.97529,
+          "lon": 9.178723,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0050",
-              "nome": "Von Weissenberg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -664,7 +781,7 @@
           ]
         },
         {
-          "nome": "Claridenhütte SAC",
+          "nome": "Claridenhütte SAC - Depuis Tierfed",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.869712,
@@ -672,7 +789,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0045",
-              "nome": "Depuis Tierfed",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -700,7 +817,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gulderstock",
+          "nome": "Gulderstock - Traversata - Matt - Engi per la Mulibachtal",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.992871,
@@ -708,7 +825,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0006",
-              "nome": "Traversata: Matt - Engi per la Mulibachtal",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -724,10 +841,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Traversata Wissenberg >> Sunnenhornli >> Gulderstock >> skihutte Mulibachtal",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.992871,
+          "lon": 9.200321,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0033",
-              "nome": "Traversata Wissenberg >> Sunnenhornli >> Gulderstock >> skihutte Mulibachtal",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -755,7 +881,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gemsfairenstock",
+          "nome": "Gemsfairenstock - Da Urnerboden-Fisetenpass alla Hufi Hutte attraverso il Clariden Pass m 2952",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.860463,
@@ -763,7 +889,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0008",
-              "nome": "Da Urnerboden-Fisetenpass alla Hufi Hutte attraverso il Clariden Pass m 2952",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -779,10 +905,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Gemsfairenstock - Traversée Urner Boden - Fridolin Hütte",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.860463,
+          "lon": 8.917893,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0017",
-              "nome": "Traversée Urner Boden - Fridolin Hütte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -810,7 +945,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Vorder Blistock",
+          "nome": "Vorder Blistock - Traversata Elm >> Schwanden",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.952184,
@@ -818,7 +953,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0009",
-              "nome": "Traversata Elm >> Schwanden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -838,7 +973,7 @@
           ]
         },
         {
-          "nome": "Vorder Blisögg",
+          "nome": "Vorder Blisögg - Mettmen - Ober Stafel",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.946293,
@@ -846,7 +981,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0051",
-              "nome": "Mettmen - Ober Stafel",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -874,7 +1009,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Nuenchamm",
+          "nome": "Nuenchamm - Traversata Filzbach >> Beglingen",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.091496,
@@ -882,7 +1017,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0010",
-              "nome": "Traversata Filzbach >> Beglingen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -910,7 +1045,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schilt",
+          "nome": "Schilt - Depuis Ennet Berg",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.054264,
@@ -918,7 +1053,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0012",
-              "nome": "Depuis Ennet Berg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -934,10 +1069,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Schilt - Da Obstalden attraverso Murtschen",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.054264,
+          "lon": 9.117167,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0039",
-              "nome": "Da Obstalden attraverso Murtschen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -953,10 +1097,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Schilt - Von der Fronalp nach Mühlehorn",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.054264,
+          "lon": 9.117167,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0048",
-              "nome": "Von der Fronalp nach Mühlehorn",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -984,7 +1137,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tierberg",
+          "nome": "Tierberg - Face S",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.095788,
@@ -992,7 +1145,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0013",
-              "nome": "Face S",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1020,7 +1173,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Chärpf",
+          "nome": "Gross Chärpf - Da Elm",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.917845,
@@ -1028,7 +1181,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0014",
-              "nome": "Da Elm",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1044,10 +1197,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Gross Chärpf - En traversée",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.917845,
+          "lon": 9.13223,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0052",
-              "nome": "En traversée",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1075,7 +1237,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rüfihorn",
+          "nome": "Rüfihorn - Traversée Schwanden >> Betschwanden",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.965253,
@@ -1083,7 +1245,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0020",
-              "nome": "Traversée Schwanden >> Betschwanden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1111,7 +1273,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Fuggstock",
+          "nome": "Fuggstock - Par le télécabine et la skihütte Stafeli (itinéraire 52+504)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.973065,
@@ -1119,7 +1281,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0021",
-              "nome": "Par le télécabine et la skihütte Stafeli (itinéraire 52+504)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1135,10 +1297,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Fuggstock - Ab Wissenberg, Abfahrt nach Matt",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.973065,
+          "lon": 9.187812,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0037",
-              "nome": "Ab Wissenberg, Abfahrt nach Matt",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1154,10 +1325,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Fuggstock - Montée par le versant SW, descente sur Engi - depuis Matt-Wissenberg",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.973065,
+          "lon": 9.187812,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0054",
-              "nome": "montée par le versant SW, descente  sur Engi - depuis Matt-Wissenberg",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1185,7 +1365,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Silberen",
+          "nome": "Silberen - Traversata Versante E >> Vesante N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.008312,
@@ -1193,7 +1373,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0022",
-              "nome": "Traversata Versante E >> Vesante N",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1209,10 +1389,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Silberen - Versant N",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.008312,
+          "lon": 8.920027,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0034",
-              "nome": "Versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1240,7 +1429,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gufelstock",
+          "nome": "Gufelstock - Per il versante N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.029429,
@@ -1248,7 +1437,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0023",
-              "nome": "per il versante N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1276,7 +1465,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Rautispitz",
+          "nome": "Rautispitz - Von Obersee",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.079592,
@@ -1284,7 +1473,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0025",
-              "nome": "Von Obersee",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1312,7 +1501,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Clariden",
+          "nome": "Clariden - Depuis ClaridenHütte",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.850753,
@@ -1320,7 +1509,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0027",
-              "nome": "Depuis ClaridenHütte",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1336,10 +1525,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Clariden - Traversée E → SE (Claridenhütte → Planurahütte)",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.850753,
+          "lon": 8.903502,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0044",
-              "nome": "Traversée  E → SE (Claridenhütte → Planurahütte)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1367,7 +1565,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Hanenstock",
+          "nome": "Hanenstock - Traversata Mettmen >> Haslen concatenando Franzenhorn e Schonau.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.931596,
@@ -1375,7 +1573,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0029",
-              "nome": "Traversata Mettmen >> Haslen concatenando Franzenhorn e Schonau.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1403,7 +1601,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Näbelchäppler",
+          "nome": "Näbelchäppler - Face W",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.015232,
@@ -1411,7 +1609,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0030",
-              "nome": "Face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1439,7 +1637,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Etscherzapfen",
+          "nome": "Etscherzapfen - In traversata da skihutte Mulibachtal a Ennenda, scavalcando la cresta del Butzi St. e Rotard.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.020141,
@@ -1447,7 +1645,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0032",
-              "nome": "In traversata da skihutte Mulibachtal a Ennenda, scavalcando la cresta del Butzi St. e Rotard.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1475,7 +1673,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schwarzstöckli",
+          "nome": "Schwarzstöckli - Dal rif. Naturfreundehaus e discesa su Muhlehorn passando per la cima del Alpbigligenstockli.",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.076712,
@@ -1483,7 +1681,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0038",
-              "nome": "Dal rif. Naturfreundehaus e discesa su Muhlehorn passando per la cima del Alpbigligenstockli.",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1511,7 +1709,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Wissgandstöckli",
+          "nome": "Wissgandstöckli - Traversata dalla skihutte Mulibachtal a Matt passando per la Wissmilen",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.988534,
@@ -1519,7 +1717,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0040",
-              "nome": "Traversata dalla skihutte Mulibachtal a Matt passando per la Wissmilen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1535,10 +1733,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Wissgandstöckli - Von Flumserbergen über Spitzmeilen nach Matt",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 46.988534,
+          "lon": 9.192804,
+          "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0046",
-              "nome": "Von Flumserbergen über Spitzmeilen nach Matt",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1566,7 +1773,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Tristelhoreli",
+          "nome": "Tristelhoreli - Per la Mulibachtal e Ubelis",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.00867,
@@ -1574,7 +1781,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0041",
-              "nome": "Per la Mulibachtal e Ubelis",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1602,7 +1809,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Firzstock",
+          "nome": "Firzstock - Von Mühlehorn",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.101135,
@@ -1610,7 +1817,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0047",
-              "nome": "Von Mühlehorn",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1638,7 +1845,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Hausstock",
+          "nome": "Hausstock - Par le Panixer Pass",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.883079,
@@ -1646,7 +1853,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0049",
-              "nome": "Par le Panixer Pass",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1674,7 +1881,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Fanenstock",
+          "nome": "Fanenstock - Von Elm",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.932153,
@@ -1682,7 +1889,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0056",
-              "nome": "Von Elm",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -1710,7 +1917,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Erbser Chärpf",
+          "nome": "Erbser Chärpf - Voie normale - depuis Unter Erbs (Elm)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 46.910561,
@@ -1718,7 +1925,7 @@
           "itinerari": [
             {
               "id": "CH-GL:routes:routes-skialp:0057",
-              "nome": "Voie normale - depuis Unter Erbs (Elm)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

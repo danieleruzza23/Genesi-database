@@ -8,13 +8,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schesaplana Traversata Luenersee",
+          "nome": "Schesaplana Traversata Luenersee - Mannheimer Huette e Leibner Steig",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "AT-8:routes:routes-mountaineering:0001",
-              "nome": "Mannheimer Huette e Leibner Steig",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -36,7 +36,7 @@
           "lon": 9.735912323
         },
         {
-          "nome": "Wildberg Via Normale da Brand",
+          "nome": "Wildberg Via Normale - Da Brand",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -108,7 +108,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Rufispitze da Lech al parco geologico del Rufispitze",
+          "nome": "Rufispitze - Da Lech al parco geologico del Rufispitze",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -144,7 +144,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Roggalspitze",
+          "nome": "Roggalspitze - Kerstin-Grundke-Gedächtnisweg",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.164575,
@@ -152,7 +152,7 @@
           "itinerari": [
             {
               "id": "AT-8:routes:routes-mountaineering:0005",
-              "nome": "Kerstin-Grundke-Gedächtnisweg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": null,
@@ -168,10 +168,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Roggalspitze - Direkte W-Wand",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.164575,
+          "lon": 10.094324,
+          "itinerari": [
             {
               "id": "AT-8:routes:routes-mountaineering:0006",
-              "nome": "Direkte W-Wand",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": null,
@@ -187,10 +196,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Roggalspitze - N-Kante",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.164575,
+          "lon": 10.094324,
+          "itinerari": [
             {
               "id": "AT-8:routes:routes-mountaineering:0008",
-              "nome": "N-Kante",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D-",
               "spittatura": null,
@@ -210,7 +228,7 @@
           ]
         },
         {
-          "nome": "Roggalspitze – Baureinstieg + NE Pfeiler",
+          "nome": "Roggalspitze - Baureinstieg + NE Pfeiler",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.164575,
@@ -246,7 +264,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Piz Buin – Versant W (voie normale hiver) depuis la Wiesbadenerhütte",
+          "nome": "Piz Buin - Versant W (voie normale hiver) depuis la Wiesbadenerhütte",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.844888,
@@ -267,6 +285,42 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/45258",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Drusenfluh",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Drusenfluh - Da Latschau per la Gauertal e la Blodigrinne.",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.02893,
+          "lon": 9.801584,
+          "itinerari": [
+            {
+              "id": "AT-8:routes:routes-mountaineering:0010",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1830,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2827,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/983259",
                   "siteName": null
                 }
               ]

@@ -138,6 +138,120 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0006",
+              "nome": "Cascata Y Droite",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/y-droite-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0007",
+              "nome": "Cascata L’Arlesienne",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/larlesienne-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0008",
+              "nome": "Cascata Easy Rider",
+              "gradoObbligatorio": "I",
+              "gradoMassimo": "3",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/easy-rider-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0009",
+              "nome": "Cascata Y Gauche",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ceillac-y-gauche-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0010",
+              "nome": "Cascata Sombre Heros",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/sombre-heros-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0011",
+              "nome": "Cascata Les Formes du Chaos",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/les-formes-du-chaos-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 44.650703907509985,
@@ -170,174 +284,6 @@
           ],
           "lat": 44.667563,
           "lon": 6.778179
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0006",
-              "nome": "Cascata Y Droite",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/y-droite-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.64836830824014,
-          "lon": 6.789164542163566
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0007",
-              "nome": "Cascata L’Arlesienne",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/larlesienne-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.652115910977074,
-          "lon": 6.7871904369955915
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0008",
-              "nome": "Cascata Easy Rider",
-              "gradoObbligatorio": "I",
-              "gradoMassimo": "3",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/easy-rider-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.65004751062063,
-          "lon": 6.786836384738639
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0009",
-              "nome": "Cascata Y Gauche",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ceillac-y-gauche-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.64838357345931,
-          "lon": 6.7891860001316084
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0010",
-              "nome": "Cascata Sombre Heros",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/sombre-heros-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.64819274714585,
-          "lon": 6.790323256836417
-        },
-        {
-          "nome": "Ceillac",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0011",
-              "nome": "Cascata Les Formes du Chaos",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/les-formes-du-chaos-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.64789506233471,
-          "lon": 6.791846751243886
         },
         {
           "nome": "Ceillac, Vallon du Cristillan",
@@ -426,16 +372,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.87071281,
-          "lon": 6.72466278
-        },
-        {
-          "nome": "Cervieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0015",
               "nome": "Cascata Ancrage de Dent",
@@ -454,16 +391,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.8688969,
-          "lon": 6.7219664
-        },
-        {
-          "nome": "Cervieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0016",
               "nome": "Cascade du Bourget",
@@ -484,8 +412,8 @@
               ]
             }
           ],
-          "lat": 44.868897,
-          "lon": 6.721966
+          "lat": 44.87071281,
+          "lon": 6.72466278
         },
         {
           "nome": "Cervieres (Falesia di Dry)",
@@ -666,16 +594,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.74594076,
-          "lon": 6.502361297
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0023",
               "nome": "Cascata Cousin Hubert",
@@ -694,16 +613,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.7460876,
-          "lon": 6.5024457
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0024",
               "nome": "Cascata Juste Une Illusion",
@@ -760,16 +670,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.754204,
-          "lon": 6.536942
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0027",
               "nome": "Cascata Aux Trois Gnomes",
@@ -788,16 +689,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.745900289578984,
-          "lon": 6.504034340652445
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0028",
               "nome": "Cascata di Les Viollins",
@@ -816,16 +708,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.74386808,
-          "lon": 6.503820419
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0029",
               "nome": "Cascata Esmeralda",
@@ -844,16 +727,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.7384422,
-          "lon": 6.484422683
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0030",
               "nome": "Cascata Paulo Folie",
@@ -872,16 +746,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.73353566098788,
-          "lon": 6.449795336375561
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0031",
               "nome": "Cascata Les Larmes de Nicodeme",
@@ -900,10 +765,48 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0033",
+              "nome": "Cascata Le Troisieme Oeil",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "6+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/le-troisieme-oeil/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0034",
+              "nome": "Cascata Eysserennes",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/eysserennes/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 44.73683342,
-          "lon": 6.45665583
+          "lat": 44.74594076,
+          "lon": 6.502361297
         },
         {
           "nome": "Freissinieres",
@@ -932,62 +835,6 @@
           ],
           "lat": 44.73620155078191,
           "lon": 6.452398430187785
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0033",
-              "nome": "Cascata Le Troisieme Oeil",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "6+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/le-troisieme-oeil/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.74478251,
-          "lon": 6.502618789
-        },
-        {
-          "nome": "Freissinieres",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0034",
-              "nome": "Cascata Eysserennes",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/eysserennes/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.74600172,
-          "lon": 6.502275466
         },
         {
           "nome": "Fressinieres",
@@ -1040,16 +887,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.73584062304408,
-          "lon": 6.459001193740814
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0037",
               "nome": "Cascata Ice Pocalypse",
@@ -1068,16 +906,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.73404889980487,
-          "lon": 6.450764267930631
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0038",
               "nome": "Cascata Directe des Ombres",
@@ -1096,16 +925,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.73842687,
-          "lon": 6.467391815
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0039",
               "nome": "Happy Together",
@@ -1124,16 +944,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.73539372,
-          "lon": 6.468887329
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0040",
               "nome": "Cascata Le Dièdre",
@@ -1152,16 +963,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.7349013,
-          "lon": 6.459321727
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0041",
               "nome": "Cascata Torrent de Gramusat",
@@ -1180,10 +982,86 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0043",
+              "nome": "Cascata Directe de Granmusat",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/granmusat-tete-de-directe-de-granmusat/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0044",
+              "nome": "Cascata Juste une Illusion - Presque une Illusion-",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 330.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusat-tete-de-juste-une-illusion-presque-une-illusion/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0045",
+              "nome": "Cascata Geronimo",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 650.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/granmusat-tete-de-geronimo/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0046",
+              "nome": "Cascata Au-Delà des Ombres",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gramusat-tete-de-au-dela-des-ombres/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 44.735726011717325,
-          "lon": 6.452502679006322
+          "lat": 44.73584062304408,
+          "lon": 6.459001193740814
         },
         {
           "nome": "Tete de Gramusat",
@@ -1212,118 +1090,6 @@
           ],
           "lat": 44.73002802,
           "lon": 6.459617614
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0043",
-              "nome": "Cascata Directe de Granmusat",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/granmusat-tete-de-directe-de-granmusat/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.73548508761637,
-          "lon": 6.45255949905347
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0044",
-              "nome": "Cascata Juste une Illusion -Presque une Illusion-",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 330.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusat-tete-de-juste-une-illusion-presque-une-illusion/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.73795445,
-          "lon": 6.483306884
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0045",
-              "nome": "Cascata Geronimo",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 650.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/granmusat-tete-de-geronimo/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.73475110655273,
-          "lon": 6.451540661353263
-        },
-        {
-          "nome": "Tete de Gramusat",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0046",
-              "nome": "Cascata Au-Delà des Ombres",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 500.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gramusat-tete-de-au-dela-des-ombres/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.73743622,
-          "lon": 6.457643508
         }
       ],
       "lat": null,
@@ -1476,16 +1242,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.77974834,
-          "lon": 6.411773529
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0052",
               "nome": "Cascata Davidoff",
@@ -1504,10 +1261,105 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0068",
+              "nome": "Cascata Gèant des Tempetes",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-geant-des-tempetes-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0071",
+              "nome": "Cascata La Smorfia",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-la-smorfia-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0077",
+              "nome": "Cascata Caligula",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-caligula-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0081",
+              "nome": "Cascata Ravin de la Folie",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-ravin-de-la-folie-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0082",
+              "nome": "Cascata Les Naufrages",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-les-naufrages-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 44.79535816,
-          "lon": 6.502103805
+          "lat": 44.77974834,
+          "lon": 6.411773529
         },
         {
           "nome": "Vallon du Fournel",
@@ -1665,16 +1517,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.795471,
-          "lon": 6.50212
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0061",
               "nome": "Cascata Delicados",
@@ -1731,16 +1574,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.79547099999999,
-          "lon": 6.502120000000007
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0064",
               "nome": "Cascata Les Grands Yeux de la Chouette",
@@ -1759,16 +1593,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.77492997260213,
-          "lon": 6.415325183473528
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0065",
               "nome": "Cascata Clair de Lunule",
@@ -1787,16 +1612,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.78832419344915,
-          "lon": 6.45999704356278
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0066",
               "nome": "Cascata Le Grand Bleu",
@@ -1815,16 +1631,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.79137398,
-          "lon": 6.503440704
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0067",
               "nome": "Cascata Clownerie",
@@ -1843,44 +1650,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.76434774,
-          "lon": 6.375203132
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0068",
-              "nome": "Cascata Gèant des Tempetes",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-geant-des-tempetes-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.78354083,
-          "lon": 6.412239074
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0069",
               "nome": "Cascata Damocles",
@@ -1899,10 +1669,162 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0072",
+              "nome": "Cascata Capitaine Courageux",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-capitaine-courageux-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0073",
+              "nome": "Cascata Les Nains des Ravines",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/les-nains-des-ravines-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0074",
+              "nome": "Cascata Vision de Marco",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vision-de-marco-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0075",
+              "nome": "Cascata A la Recherche du Temp Perdu",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-a-la-recherche-du-temp-perdu-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0076",
+              "nome": "Cascata Au Paradis Perdu",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-au-paradis-perdu-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0078",
+              "nome": "Cascata Délicatesse",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vallon-du-fournel-delicatesse-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0079",
+              "nome": "Cascata Croc Blanc",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vallon-du-fournel-croc-blanc-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0080",
+              "nome": "Cascata Dessous Chics",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 30.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-dessous-chics-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 44.7739463,
-          "lon": 6.419105529
+          "lat": 44.795471,
+          "lon": 6.50212
         },
         {
           "nome": "Vallon du Fournel",
@@ -1931,333 +1853,6 @@
           ],
           "lat": 44.790301112069244,
           "lon": 6.521920473429992
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0071",
-              "nome": "Cascata La Smorfia",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-la-smorfia-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.78573392,
-          "lon": 6.416594982
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0072",
-              "nome": "Cascata Capitaine Courageux",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-capitaine-courageux-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79565372288657,
-          "lon": 6.50203416931153
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0073",
-              "nome": "Cascata Les Nains des Ravines",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/les-nains-des-ravines-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79547099999999,
-          "lon": 6.502205830688483
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0074",
-              "nome": "Cascata Vision de Marco",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/vision-de-marco-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79551259839813,
-          "lon": 6.502461030852444
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0075",
-              "nome": "Cascata A la Recherche du Temp Perdu",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-a-la-recherche-du-temp-perdu-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79529726,
-          "lon": 6.502189636
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0076",
-              "nome": "Cascata Au Paradis Perdu",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-au-paradis-perdu-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.77584905,
-          "lon": 6.437093582
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0077",
-              "nome": "Cascata Caligula",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-caligula-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.78055566,
-          "lon": 6.452836989
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0078",
-              "nome": "Cascata Délicatesse",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/vallon-du-fournel-delicatesse-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.78001615,
-          "lon": 6.451394112
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0079",
-              "nome": "Cascata Croc Blanc",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/vallon-du-fournel-croc-blanc-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.78172531,
-          "lon": 6.461520102
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0080",
-              "nome": "Cascata Dessous Chics",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 30.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-dessous-chics-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79596944,
-          "lon": 6.502101422
-        },
-        {
-          "nome": "Vallon du Fournel",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0081",
-              "nome": "Cascata Ravin de la Folie",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-ravin-de-la-folie-cascata/",
-                  "siteName": null
-                }
-              ]
-            },
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0082",
-              "nome": "Cascata Les Naufrages",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/fournel-vallon-du-les-naufrages-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 44.79582316,
-          "lon": 6.501989422
         },
         {
           "nome": "Vallon du Fournel",
@@ -2438,16 +2033,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.039257647839555,
-          "lon": 6.299355874928625
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0089",
               "nome": "Cascata Le Colere du Ciel",
@@ -2466,16 +2052,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.03725239396622,
-          "lon": 6.283978359619153
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0090",
               "nome": "Cascata Mini Moulin",
@@ -2494,16 +2071,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.04233870583972,
-          "lon": 6.265010955051822
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0091",
               "nome": "Cascata di les Moulins",
@@ -2546,16 +2114,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.03865719,
-          "lon": 6.251220703
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0093",
               "nome": "Cascata La Nuit Serà Fraiche",
@@ -2593,16 +2152,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.04337,
-          "lon": 6.284102
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0095",
               "nome": "Cascata La Croupe de la Poufiasse",
@@ -2621,16 +2171,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.042963,
-          "lon": 6.286755
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0096",
               "nome": "Cascata Erection",
@@ -2706,16 +2247,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.044985,
-          "lon": 6.306466
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0100",
               "nome": "Cascata Le Doigt d’Astarothe - Cigare de droite",
@@ -2734,16 +2266,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.04282101,
-          "lon": 6.290044103
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0101",
               "nome": "Cascata Le Doigt d’Astarothe - Cigare de gauche",
@@ -2762,16 +2285,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.04270539,
-          "lon": 6.29036602
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0102",
               "nome": "Cascata La Sourche des Dieux",
@@ -2790,16 +2304,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.045842,
-          "lon": 6.304706
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0103",
               "nome": "Cascata di le Grand Clot",
@@ -2818,10 +2323,48 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0105",
+              "nome": "Cascata Ectoplasme-Cascade Petiot",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ectoplasme-cascade-petiot-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "FR-PAC:routes:routes-ice_mixed:0106",
+              "nome": "Cascata Le Pylon",
+              "gradoObbligatorio": "I",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/le-pylon-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 45.04187158,
-          "lon": 6.264438629
+          "lat": 45.039257647839555,
+          "lon": 6.299355874928625
         },
         {
           "nome": "La Grave",
@@ -2850,62 +2393,6 @@
           ],
           "lat": 45.0449472,
           "lon": 6.3064669
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0105",
-              "nome": "Cascata Ectoplasme-Cascade Petiot",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ectoplasme-cascade-petiot-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.045842,
-          "lon": 6.304705999999999
-        },
-        {
-          "nome": "La Grave",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "FR-PAC:routes:routes-ice_mixed:0106",
-              "nome": "Cascata Le Pylon",
-              "gradoObbligatorio": "I",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/le-pylon-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 45.04504564375991,
-          "lon": 6.306466000000013
         },
         {
           "nome": "La Grave, Malaval",
@@ -2986,16 +2473,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.0449472,
-          "lon": 6.3064669
-        },
-        {
-          "nome": "La Grave, Malval",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0110",
               "nome": "Cascata Orgasme",
@@ -3016,8 +2494,8 @@
               ]
             }
           ],
-          "lat": 45.044985,
-          "lon": 6.306466
+          "lat": 45.0449472,
+          "lon": 6.3064669
         }
       ],
       "lat": null,
@@ -3309,16 +2787,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.38052219,
-          "lon": 6.51449901
-        },
-        {
-          "nome": "Vallon du Laverq, Barre de Vautreuil",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0121",
               "nome": "Cascade du Milieu",
@@ -3337,16 +2806,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.4022222,
-          "lon": 6.5122222
-        },
-        {
-          "nome": "Vallon du Laverq, Barre de Vautreuil",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0122",
               "nome": "Cascade Tube de Gauche - (Cascata)",
@@ -3367,8 +2827,8 @@
               ]
             }
           ],
-          "lat": 44.32156073,
-          "lon": 6.483478545
+          "lat": 44.38052219,
+          "lon": 6.51449901
         }
       ],
       "lat": null,
@@ -3637,16 +3097,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.59627364,
-          "lon": 6.853237152
-        },
-        {
-          "nome": "Pointe Basse de Mary",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0131",
               "nome": "La Cabriette",
@@ -3667,8 +3118,8 @@
               ]
             }
           ],
-          "lat": 44.59333992,
-          "lon": 6.847658157
+          "lat": 44.59627364,
+          "lon": 6.853237152
         },
         {
           "nome": "Grande Sarenne",
@@ -3777,16 +3228,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.59340104,
-          "lon": 6.848258972
-        },
-        {
-          "nome": "Aiguille Pierre André",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0136",
               "nome": "Cascata della P.A.",
@@ -3807,8 +3249,8 @@
               ]
             }
           ],
-          "lat": 44.59333992,
-          "lon": 6.847572326
+          "lat": 44.59340104,
+          "lon": 6.848258972
         },
         {
           "nome": "Val d’Escreins",
@@ -3833,16 +3275,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.60947354,
-          "lon": 6.725006103
-        },
-        {
-          "nome": "Val d’Escreins",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0138",
               "nome": "Cascata No Concession",
@@ -3861,16 +3294,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.61234535,
-          "lon": 6.724834442
-        },
-        {
-          "nome": "Val d’Escreins",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0139",
               "nome": "Cascade Profession Homme",
@@ -3891,8 +3315,8 @@
               ]
             }
           ],
-          "lat": 44.62112782,
-          "lon": 6.720249023
+          "lat": 44.60947354,
+          "lon": 6.725006103
         }
       ],
       "lat": null,
@@ -3925,16 +3349,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.31930404,
-          "lon": 6.649990081
-        },
-        {
-          "nome": "Villard d’Abas",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0141",
               "nome": "Cascata L’Innomèe",
@@ -3953,16 +3368,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.31930404,
-          "lon": 6.650075912
-        },
-        {
-          "nome": "Villard d’Abas",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0142",
               "nome": "Cascata Roure",
@@ -3983,8 +3389,8 @@
               ]
             }
           ],
-          "lat": 44.31924263,
-          "lon": 6.650075912
+          "lat": 44.31930404,
+          "lon": 6.649990081
         }
       ],
       "lat": null,
@@ -4232,16 +3638,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.90583041,
-          "lon": 6.498434543
-        },
-        {
-          "nome": "Vallon de Chambran",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0152",
               "nome": "Cascata Ravin du Pissa",
@@ -4262,8 +3659,8 @@
               ]
             }
           ],
-          "lat": 44.90390018,
-          "lon": 6.501895751
+          "lat": 44.90583041,
+          "lon": 6.498434543
         },
         {
           "nome": "Vallouise",
@@ -16996,7 +16393,7 @@
           "itinerari": [
             {
               "id": "FR-PAC:routes:routes-ice_mixed:0421",
-              "nome": "en boucle couloir N- Arête E",
+              "nome": "en boucle couloir N - Arête E",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,

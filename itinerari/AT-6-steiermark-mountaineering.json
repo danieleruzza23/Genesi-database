@@ -8,13 +8,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - Dachstein über den Randkluftsteig",
           "disciplina": "mountaineering",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0014",
-              "nome": "Dachstein über den Randkluftsteig",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": null,
@@ -44,7 +44,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Festkogel",
+          "nome": "Festkogel - Eiffelturm",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.556983,
@@ -52,7 +52,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0001",
-              "nome": "Eiffelturm",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "8a",
               "spittatura": "P2",
@@ -80,7 +80,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Großer Ödstein",
+          "nome": "Großer Ödstein - The beauty and the beast",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.554048,
@@ -88,7 +88,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0002",
-              "nome": "The beauty and the beast",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "6b",
               "spittatura": "P3",
@@ -116,7 +116,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hochtor",
+          "nome": "Hochtor - Grazerweg, face E directe",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.561114,
@@ -124,7 +124,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0003",
-              "nome": "Grazerweg, face E directe",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD+",
               "spittatura": "P1+",
@@ -140,10 +140,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Hochtor - Dachlgrat (N ridge)",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.561114,
+          "lon": 14.639025,
+          "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0011",
-              "nome": "Dachlgrat (N ridge)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": "P4+",
@@ -171,7 +180,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hohes Dirndl",
+          "nome": "Hohes Dirndl - Traversée",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.472417,
@@ -179,7 +188,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0004",
-              "nome": "Traversée",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD+",
               "spittatura": "P2",
@@ -195,10 +204,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Hohes Dirndl - Maixkante (Eperon S)",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.472417,
+          "lon": 13.617682,
+          "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0013",
-              "nome": "Maixkante (Eperon S)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "TD",
               "spittatura": "P2",
@@ -226,7 +244,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Mitterspitz",
+          "nome": "Mitterspitz - Voie Schmidt Drasch",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.471629,
@@ -234,7 +252,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0005",
-              "nome": "Voie Schmidt Drasch",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD-",
               "spittatura": "P4",
@@ -262,7 +280,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - Steinerweg",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.472992,
@@ -270,7 +288,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0006",
-              "nome": "Steinerweg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D-",
               "spittatura": "P1+",
@@ -286,10 +304,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Hoher Dachstein - Pichlweg",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.472992,
+          "lon": 13.605288,
+          "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0007",
-              "nome": "Pichlweg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD-",
               "spittatura": null,
@@ -325,7 +352,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0008",
-              "nome": "Gesause durchquerung",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": "P3",
@@ -353,7 +380,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Gamskögel",
+          "nome": "Gamskögel - Arête E",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.366526,
@@ -361,7 +388,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0009",
-              "nome": "Arête E",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD+",
               "spittatura": "P2",
@@ -379,6 +406,90 @@
               ]
             }
           ]
+        },
+        {
+          "nome": "Gamskögel - Mittelschartenrinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.36794,
+          "lon": 14.557443,
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0015",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1083384",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gamskögel - Couloir sommital direct",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.36794,
+          "lon": 14.557443,
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0016",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "AD-",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2386,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1083105",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gamskögel - Prinzessinenrinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.36794,
+          "lon": 14.557443,
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0017",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "PD+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2386,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1083091",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ],
       "lat": null,
@@ -389,7 +500,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Vordernberger Griesmauer",
+          "nome": "Vordernberger Griesmauer - Fledermausgrat (SW-Grat)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.539429,
@@ -397,7 +508,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0010",
-              "nome": "Fledermausgrat (SW-Grat)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD+",
               "spittatura": "P1+",
@@ -425,7 +536,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Admonter Reichenstein",
+          "nome": "Admonter Reichenstein - Voie normale",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.546394,
@@ -433,7 +544,7 @@
           "itinerari": [
             {
               "id": "AT-6:routes:routes-mountaineering:0012",
-              "nome": "Voie normale",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": "P1",
@@ -446,6 +557,450 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/762693",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Admont",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Sparafeld Nord durch die Goferrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0018",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1780.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2247.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/sparafeld-nord-durch-die-goferrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.57828,
+          "lon": 14.55957
+        },
+        {
+          "nome": "Mühlauer Stadel Südrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "ne",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0019",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 740.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1541.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/muehlauer-stadel-suedrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.628443,
+          "lon": 14.4422505
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Eisenerz",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Kaiserschild - Rote Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0020",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2084.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/kaiserschild-rote-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.550557,
+          "lon": 14.862814
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Filzmoos",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Torstein Eisrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "ne",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0021",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2948.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/torstein-eisrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.446474,
+          "lon": 13.582094
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Hohentauern",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Großer Bösenstein durch die Rote Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0022",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 870.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2448.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/grosser-boesenstein-durch-die-rote-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.441241,
+          "lon": 14.437033
+        },
+        {
+          "nome": "Gamskogel Nordwestrinne aus dem Triebental",
+          "disciplina": "mountaineering",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0023",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2386.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/gamskogel-nordwestrinne-aus-dem-triebental/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.398612,
+          "lon": 14.571891
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Kapellen",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Gsollerrinne-Südwestrinne - Heukuppe - Rax",
+          "disciplina": "mountaineering",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0024",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 820.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2007.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/gsollerrinne-suedwestrinne-heukuppe-rax/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.678242,
+          "lon": 15.672613
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Seckau",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Seckauer Zinken Südrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0025",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2397.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/seckauer-zinken-suedrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.286835,
+          "lon": 14.756253
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Trieben",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Mödringkogel Nordrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0026",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1080.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2142.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/moedringkogel-nordrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.39859,
+          "lon": 14.57181
+        },
+        {
+          "nome": "Gamskögel Nordrinne - Direkte Gipfelrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0027",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2386.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/gamskoegel-nordrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.39865,
+          "lon": 14.57201
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Veitsch",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hohe Veitsch - Veitsch Schaller Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0028",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 827.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1981.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/veitsch-schaller-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.633335,
+          "lon": 15.425837
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Hohe Gamsfeldspitze",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hohe Gamsfeldspitze - Groẞe Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.455531,
+          "lon": 13.642702,
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0029",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "AD",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2655,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1101246",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Moserspitz",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Moserspitz - Couloir N",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.475298,
+          "lon": 14.387615,
+          "itinerari": [
+            {
+              "id": "AT-6:routes:routes-mountaineering:0030",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2230,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/845936",
                   "siteName": null
                 }
               ]

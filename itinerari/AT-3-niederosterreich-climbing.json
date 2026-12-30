@@ -80,6 +80,26 @@
                 }
               ],
               "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0017",
+              "nome": "Nasenwand Routenkombination - Dürnstein",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7/7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 546.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nasenwand-routenkombination-duernstein-wachau/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
             }
           ],
           "lat": 48.4027283,
@@ -162,35 +182,6 @@
           ],
           "lat": 48.3976,
           "lon": 15.5235
-        },
-        {
-          "nome": "Wachau",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0017",
-              "nome": "Nasenwand Routenkombination - Dürnstein",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7/7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 546.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nasenwand-routenkombination-duernstein-wachau/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 48.402037,
-          "lon": 15.518013700000001
         }
       ],
       "lat": null,
@@ -224,16 +215,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7483,
-          "lon": 16.0154
-        },
-        {
-          "nome": "Flatzer Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0019",
               "nome": "Windbacher Gedenkweg",
@@ -253,16 +235,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.748,
-          "lon": 16.0154
-        },
-        {
-          "nome": "Flatzer Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0020",
               "nome": "Der große Affenzirkus",
@@ -282,16 +255,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7476956,
-          "lon": 16.0130829
-        },
-        {
-          "nome": "Flatzer Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0021",
               "nome": "Kleine Klapsmühle",
@@ -313,8 +277,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7477064,
-          "lon": 16.013203
+          "lat": 47.7483,
+          "lon": 16.0154
         }
       ],
       "lat": null,
@@ -516,16 +480,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8093,
-          "lon": 16.0124
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0028",
               "nome": "Fredsteig",
@@ -545,16 +500,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.012
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0029",
               "nome": "Kanzelsteig und Technikersteig",
@@ -574,16 +520,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8093,
-          "lon": 16.01436
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0030",
               "nome": "Grafenbergsteig",
@@ -663,10 +600,210 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0035",
+              "nome": "Tiwaz Tyr",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/tiaz-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0036",
+              "nome": "Eichertsteig",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "3+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1052.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/eichertsteig-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0037",
+              "nome": "Zentennium",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "6-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/zentennium-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0038",
+              "nome": "Non plus ultra Steig",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "4+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 50.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/non-plus-ultra-steig-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0039",
+              "nome": "Fredi",
+              "gradoObbligatorio": "5-",
+              "gradoMassimo": "5+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 85.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/fredi-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0046",
+              "nome": "Herbertsteig",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "5-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/herbertsteig/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0047",
+              "nome": "Wilder Herbert",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/wilder-herbert/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0048",
+              "nome": "Neue Schillerkante",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": "6/6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/neue-schillerkante/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0049",
+              "nome": "Neuer Mackiesteig - Hohe Wand",
+              "gradoObbligatorio": "1",
+              "gradoMassimo": "1",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 990.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/neuer-mackiesteig-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0050",
+              "nome": "Nieberl Variante",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "6",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nieberlvariante-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 47.8093,
-          "lon": 16.0173
+          "lon": 16.0124
         },
         {
           "nome": "Hohe Wand",
@@ -692,161 +829,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8093,
-          "lon": 16.0186
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0035",
-              "nome": "Tiwaz Tyr",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/tiaz-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.0124
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0036",
-              "nome": "Eichertsteig",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "3+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1052.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/eichertsteig-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.80936573,
-          "lon": 16.0145986
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0037",
-              "nome": "Zentennium",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "6-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/zentennium-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.0127
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0038",
-              "nome": "Non plus ultra Steig",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "4+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 50.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/non-plus-ultra-steig-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.0117
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0039",
-              "nome": "Fredi",
-              "gradoObbligatorio": "5-",
-              "gradoMassimo": "5+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 85.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/fredi-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.0118
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0040",
               "nome": "Babygrat",
@@ -866,16 +849,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.80882,
-          "lon": 16.00465
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0041",
               "nome": "Appelsteig",
@@ -895,10 +869,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0052",
+              "nome": "Zahmes Pechersteiglein",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "1-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1132.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/zahmes-pechersteiglein-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.80928,
-          "lon": 16.00815
+          "lat": 47.8093,
+          "lon": 16.0186
         },
         {
           "nome": "Babywand",
@@ -984,152 +978,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8089,
-          "lon": 16.0055
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0046",
-              "nome": "Herbertsteig",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "5-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/herbertsteig/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
             },
-            {
-              "id": "AT-3:routes:routes-climbing:0047",
-              "nome": "Wilder Herbert",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/wilder-herbert/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8092,
-          "lon": 16.019
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0048",
-              "nome": "Neue Schillerkante",
-              "gradoObbligatorio": "5",
-              "gradoMassimo": "6/6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/neue-schillerkante/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.809255,
-          "lon": 16.018843
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0049",
-              "nome": "Neuer Mackiesteig- Hohe Wand",
-              "gradoObbligatorio": "1",
-              "gradoMassimo": "1",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 990.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/neuer-mackiesteig-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.80949,
-          "lon": 16.01628
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0050",
-              "nome": "Nieberl Variante",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "6",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nieberlvariante-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8093101,
-          "lon": 16.0135562
-        },
-        {
-          "nome": "Babywand",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
             {
               "id": "AT-3:routes:routes-climbing:0051",
               "nome": "Holzmafia",
@@ -1151,37 +1000,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.8088179,
-          "lon": 16.0051898
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0052",
-              "nome": "Zahmes Pechersteiglein",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "1-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1132.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/zahmes-pechersteiglein-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8091734,
-          "lon": 16.0077647
+          "lat": 47.8089,
+          "lon": 16.0055
         }
       ],
       "lat": null,
@@ -1289,16 +1109,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74471307,
-          "lon": 15.76111078
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0056",
               "nome": "Fantastische Phantasien",
@@ -1318,10 +1129,170 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0060",
+              "nome": "Malaga-Steig",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/malaga-steig/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0061",
+              "nome": "King Kong Karl",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "6+/7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 750.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/king-kong-karl-blechmauer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0140",
+              "nome": "Rosenhochzeit",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 155.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 800.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/rosenhochzeit/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0141",
+              "nome": "Gott Kupfer",
+              "gradoObbligatorio": "7+",
+              "gradoMassimo": "9+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 800.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/gott-kupfer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0144",
+              "nome": "Blechmauernpogo",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 260.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 690.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/blechmauernpogo-blechmauer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0145",
+              "nome": "Weg der Freiheit + Stadler Kröttlinger Risse",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 310.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 690.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/weg-der-freiheit-stadler-kroettlinger-risse/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0170",
+              "nome": "Dreisterndltour",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 800.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/dreisterndltour-bleuchmauer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0171",
+              "nome": "Diesseits von Eden",
+              "gradoObbligatorio": "7",
+              "gradoMassimo": "8",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/diesseits-von-eden-blechmauer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.74272533,
-          "lon": 15.760231019999999
+          "lat": 47.74471307,
+          "lon": 15.76111078
         },
         {
           "nome": "Bleuchmauer",
@@ -1396,74 +1367,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74452177,
-          "lon": 15.76091766
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0060",
-              "nome": "Malaga-Steig",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/malaga-steig/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74575357,
-          "lon": 15.76097667
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0061",
-              "nome": "King Kong Karl",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "6+/7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 750.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/king-kong-karl-blechmauer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74494393,
-          "lon": 15.76104641
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0062",
               "nome": "Gratkamine - Loswand",
@@ -1483,16 +1387,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74175308,
-          "lon": 15.76024175
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0063",
               "nome": "Akademiker-Steig",
@@ -1512,10 +1407,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0137",
+              "nome": "Gelber Oktober",
+              "gradoObbligatorio": "7-",
+              "gradoMassimo": "7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 375.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 690.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/gelber-oktober-rax/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7412421,
-          "lon": 15.7600631
+          "lat": 47.74452177,
+          "lon": 15.76091766
         },
         {
           "nome": "Rax",
@@ -1566,6 +1481,26 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/herrgottsloata/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0169",
+              "nome": "Terrasimi",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "5",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/terrasimi-klobenwand/",
                   "siteName": null
                 }
               ],
@@ -1624,6 +1559,46 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/doide-wurzn-vordere-klobenwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0112",
+              "nome": "Nix für Suderer",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "6",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 750.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nix-fuer-suderer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0139",
+              "nome": "John Wayne der Alpen",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 165.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 900.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/john-wayne-der-alpen/",
                   "siteName": null
                 }
               ],
@@ -1726,6 +1701,66 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0105",
+              "nome": "Die Geister die ich rief",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 863.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/die-geister-die-ich-rief-verlorener-turm/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0106",
+              "nome": "Vergessene Welt",
+              "gradoObbligatorio": "7-",
+              "gradoMassimo": "8",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 863.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/vergessene-welt-verlorener-turm/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0107",
+              "nome": "Sommernachtstraum",
+              "gradoObbligatorio": "5+",
+              "gradoMassimo": "6",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 863.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/sommernachtstraum-verlorener-turm/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 47.7531,
@@ -1755,16 +1790,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7253,
-          "lon": 15.8093
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0073",
               "nome": "Weg ohne Zukunft",
@@ -1804,45 +1830,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.72624,
-          "lon": 15.80903
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0075",
-              "nome": "Weg der Zuversicht",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "6-",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 155.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/weg-der-zuversicht-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.72624,
-          "lon": 15.80903
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0076",
               "nome": "Kopfgeld",
@@ -1882,74 +1870,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.72493,
-          "lon": 15.80936
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0078",
-              "nome": "Sonnenplatten",
-              "gradoObbligatorio": "5",
-              "gradoMassimo": "6",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/sonnenplatten-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7258,
-          "lon": 15.80941
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0079",
-              "nome": "Himmelsleiter",
-              "gradoObbligatorio": "5+",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 340.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 900.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/himmelsleiter-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7256,
-          "lon": 15.8094
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0080",
               "nome": "Untergang des Alpinismus",
@@ -1969,10 +1890,159 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0149",
+              "nome": "Reifweg & Herbstwind",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "4+/5-",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1040.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/reifweg-herbstwind-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0165",
+              "nome": "ÖAK Steig",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "7-/7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 205.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/oeak-steig-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.72434,
-          "lon": 15.80967
+          "lat": 47.7253,
+          "lon": 15.8093
+        },
+        {
+          "nome": "Grossofen",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "AT-3:routes:routes-climbing:0075",
+              "nome": "Weg der Zuversicht",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "6-",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 155.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/weg-der-zuversicht-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0078",
+              "nome": "Sonnenplatten",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": "6",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/sonnenplatten-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0079",
+              "nome": "Himmelsleiter",
+              "gradoObbligatorio": "5+",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 340.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 900.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/himmelsleiter-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0117",
+              "nome": "Reichensteinerweg",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/reichensteinerweg-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0148",
+              "nome": "In Vino Veritas",
+              "gradoObbligatorio": "5/5+",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/in-vino-veritas-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 47.72624,
+          "lon": 15.80903
         },
         {
           "nome": "Großofen",
@@ -2023,6 +2093,26 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/joe-stickler-gedaechtnisweg-grossofen/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0167",
+              "nome": "Kombinationsweg",
+              "gradoObbligatorio": "4-",
+              "gradoMassimo": "4-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 360.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 900.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kombinationsweg-grossofen/",
                   "siteName": null
                 }
               ],
@@ -2085,16 +2175,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7478,
-          "lon": 15.7903
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0085",
               "nome": "Nebulah Frost",
@@ -2114,10 +2195,230 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0087",
+              "nome": "Moderne Zeiten",
+              "gradoObbligatorio": "7",
+              "gradoMassimo": "7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1407.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/moderne-zeiten/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0088",
+              "nome": "Schwarzer Bruder",
+              "gradoObbligatorio": "8-",
+              "gradoMassimo": "8",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 320.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1407.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/schwarzer-bruder-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0098",
+              "nome": "Richterweg",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 360.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2076.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/richterweg-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0099",
+              "nome": "Richterkante",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1400.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/richterkante-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0119",
+              "nome": "Neuer Zimmerweg",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "5",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1400.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/neuer-zimmerweg/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0121",
+              "nome": "Brunnerweg",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 435.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2076.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/brunnerweg-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0122",
+              "nome": "Des Kessels neue Kleider",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 590.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2076.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/des-kessels-neue-kleider-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0123",
+              "nome": "Durststrecke",
+              "gradoObbligatorio": "6/6+",
+              "gradoMassimo": "7-/7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 615.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2076.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/durststrecke-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0130",
+              "nome": "Plattensymphonie",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 335.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1400.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/plattensymphonie-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0131",
+              "nome": "MAD",
+              "gradoObbligatorio": "7-",
+              "gradoMassimo": "7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 175.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1407.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/mad-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0173",
+              "nome": "Reifweg",
+              "gradoObbligatorio": "4+",
+              "gradoMassimo": "4+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1407.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25859&cHash=70ea3d84c3ebbdecf9f433a41592a25f",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7483,
-          "lon": 15.7888
+          "lat": 47.7478,
+          "lon": 15.7903
         },
         {
           "nome": "Stadelwandplatte",
@@ -2149,64 +2450,6 @@
           "lon": 15.78899503
         },
         {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0087",
-              "nome": "Moderne Zeiten",
-              "gradoObbligatorio": "7",
-              "gradoMassimo": "7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1407.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/moderne-zeiten/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7483,
-          "lon": 15.794599999999999
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0088",
-              "nome": "Schwarzer Bruder",
-              "gradoObbligatorio": "8-",
-              "gradoMassimo": "8",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 320.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1407.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/schwarzer-bruder-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7481,
-          "lon": 15.7892
-        },
-        {
           "nome": "Vordere Stadelwand",
           "disciplina": "climbing",
           "esposizione": "s",
@@ -2230,16 +2473,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74593951,
-          "lon": 15.78409195
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0090",
               "nome": "Brüderlein Fein",
@@ -2259,16 +2493,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74586737,
-          "lon": 15.78377008
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0091",
               "nome": "Welcome to Stadliwand",
@@ -2308,16 +2533,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7457733,
-          "lon": 15.7809484
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0093",
               "nome": "Witchkraft",
@@ -2357,16 +2573,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7461,
-          "lon": 15.7842
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0095",
               "nome": "Peternpfad",
@@ -2406,16 +2613,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7458057,
-          "lon": 15.7817021
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0097",
               "nome": "Plattenführe",
@@ -2435,68 +2633,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7458112,
-          "lon": 15.7809484
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
-              "id": "AT-3:routes:routes-climbing:0098",
-              "nome": "Richterweg",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5",
-              "spittatura": "P1",
+              "id": "AT-3:routes:routes-climbing:0124",
+              "nome": "Altspatzenweg",
+              "gradoObbligatorio": "4-",
+              "gradoMassimo": "4",
+              "spittatura": "P2",
               "tiri": null,
-              "sviluppo": 360.0,
+              "sviluppo": 180.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": 2076.0,
+              "quotaMassima": 950.0,
               "links": [
                 {
                   "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/richterweg-stadelwand/",
+                  "url": "https://www.bergsteigen.com/touren/klettern/altspatzenweg-vordere-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0172",
+              "nome": "Sanduhrenparadies",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "4-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/sanduhrenparadies-vordere-stadelwand/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7476,
-          "lon": 15.79
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0099",
-              "nome": "Richterkante",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1400.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/richterkante-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7481,
-          "lon": 15.7931
+          "lat": 47.74593951,
+          "lon": 15.78409195
         },
         {
           "nome": "Obere Wachtüttelwand",
@@ -2518,6 +2698,26 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/wachthuettelwandkamine/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0114",
+              "nome": "Nik&Fred",
+              "gradoObbligatorio": "4-",
+              "gradoMassimo": "5",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 700.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nikfred/",
                   "siteName": null
                 }
               ],
@@ -2609,16 +2809,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.71804165,
-          "lon": 15.73072672
-        },
-        {
-          "nome": "Lechnermauern",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0104",
               "nome": "Bartlrisse",
@@ -2640,95 +2831,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.71858999,
-          "lon": 15.73300123
-        },
-        {
-          "nome": "Verlorener Turm",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0105",
-              "nome": "Die Geister die ich rief",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 863.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/die-geister-die-ich-rief-verlorener-turm/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7532,
-          "lon": 15.7678
-        },
-        {
-          "nome": "Verlorener Turm",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0106",
-              "nome": "Vergessene Welt",
-              "gradoObbligatorio": "7-",
-              "gradoMassimo": "8",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 863.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/vergessene-welt-verlorener-turm/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7532,
-          "lon": 15.767900000000001
-        },
-        {
-          "nome": "Verlorener Turm",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0107",
-              "nome": "Sommernachtstraum",
-              "gradoObbligatorio": "5+",
-              "gradoMassimo": "6",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 863.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/sommernachtstraum-verlorener-turm/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7531,
-          "lon": 15.7677
+          "lat": 47.71804165,
+          "lon": 15.73072672
         },
         {
           "nome": "Rosaroter Pfeiler / Schneeberg",
@@ -2847,35 +2951,6 @@
           "lon": 15.75647056
         },
         {
-          "nome": "Vordere Klobenwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0112",
-              "nome": "Nix für Suderer",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "6",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 750.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nix-fuer-suderer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74550106,
-          "lon": 15.75662076
-        },
-        {
           "nome": "Blechmauernkante",
           "disciplina": "climbing",
           "esposizione": "e",
@@ -2903,35 +2978,6 @@
           ],
           "lat": 47.7461,
           "lon": 15.7614
-        },
-        {
-          "nome": "Obere Wachtüttelwand",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0114",
-              "nome": "Nik&Fred",
-              "gradoObbligatorio": "4-",
-              "gradoMassimo": "5",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 700.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nikfred/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74421155,
-          "lon": 15.76550961
         },
         {
           "nome": "Kamine",
@@ -2992,35 +3038,6 @@
           "lon": 15.7614
         },
         {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0117",
-              "nome": "Reichensteinerweg",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/reichensteinerweg-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7261,
-          "lon": 15.8091
-        },
-        {
           "nome": "Hintere Loswand/Gr. Höllental",
           "disciplina": "climbing",
           "esposizione": "w",
@@ -3050,35 +3067,6 @@
           "lon": 15.75789213
         },
         {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0119",
-              "nome": "Neuer Zimmerweg",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "5",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1400.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/neuer-zimmerweg/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74806047,
-          "lon": 15.79381227
-        },
-        {
           "nome": "Vordere Kobenwand",
           "disciplina": "climbing",
           "esposizione": "s",
@@ -3106,113 +3094,6 @@
           ],
           "lat": 47.745,
           "lon": 15.756499999999999
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0121",
-              "nome": "Brunnerweg",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 435.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2076.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/brunnerweg-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7477,
-          "lon": 15.7907
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0122",
-              "nome": "Des Kessels neue Kleider",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 590.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2076.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/des-kessels-neue-kleider-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "AT-3:routes:routes-climbing:0123",
-              "nome": "Durststrecke",
-              "gradoObbligatorio": "6/6+",
-              "gradoMassimo": "7-/7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 615.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2076.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/durststrecke-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7474808,
-          "lon": 15.7909481
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0124",
-              "nome": "Altspatzenweg",
-              "gradoObbligatorio": "4-",
-              "gradoMassimo": "4",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/altspatzenweg-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7457986,
-          "lon": 15.7811951
         },
         {
           "nome": "Kaiserbrunner Turmstein",
@@ -3258,16 +3139,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.73345359,
-          "lon": 15.79810381
-        },
-        {
-          "nome": "Kaiserbrunner Turmstein",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0127",
               "nome": "Runa Runa",
@@ -3289,8 +3161,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.73350062,
-          "lon": 15.79816818
+          "lat": 47.73345359,
+          "lon": 15.79810381
         },
         {
           "nome": "Kaiersbrunner Turmstein",
@@ -3345,68 +3217,90 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74576264,
-          "lon": 15.76172233
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
-              "id": "AT-3:routes:routes-climbing:0130",
-              "nome": "Plattensymphonie",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "7-",
+              "id": "AT-3:routes:routes-climbing:0134",
+              "nome": "Nebel von Avalon",
+              "gradoObbligatorio": "7+",
+              "gradoMassimo": "8",
               "spittatura": "P1",
               "tiri": null,
-              "sviluppo": 335.0,
+              "sviluppo": 150.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": 1400.0,
+              "quotaMassima": 640.0,
               "links": [
                 {
                   "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/plattensymphonie-stadelwand/",
+                  "url": "https://www.bergsteigen.com/touren/klettern/nebel-von-avalon-rax/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74818112,
-          "lon": 15.79327047
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
-              "id": "AT-3:routes:routes-climbing:0131",
-              "nome": "MAD",
+              "id": "AT-3:routes:routes-climbing:0135",
+              "nome": "Toymachine",
               "gradoObbligatorio": "7-",
               "gradoMassimo": "7",
               "spittatura": "P1",
               "tiri": null,
-              "sviluppo": 175.0,
+              "sviluppo": 150.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": 1407.0,
+              "quotaMassima": 700.0,
               "links": [
                 {
                   "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/mad-stadelwand/",
+                  "url": "https://www.bergsteigen.com/touren/klettern/toymachine-rax/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0136",
+              "nome": "Tod des Weberknechts",
+              "gradoObbligatorio": "7-",
+              "gradoMassimo": "7+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 700.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/tod-des-weberknechts-rax/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0153",
+              "nome": "Wasserverschneidung",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": "6/6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/wasserverschneidung/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.74838672,
-          "lon": 15.79462767
+          "lat": 47.74576264,
+          "lon": 15.76172233
         },
         {
           "nome": "Hainboden",
@@ -3432,16 +3326,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74848633,
-          "lon": 15.73997498
-        },
-        {
-          "nome": "Hainboden",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0133",
               "nome": "Romantiker Promenade",
@@ -3463,124 +3348,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7485943,
-          "lon": 15.74094057
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0134",
-              "nome": "Nebel von Avalon",
-              "gradoObbligatorio": "7+",
-              "gradoMassimo": "8",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 640.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/nebel-von-avalon-rax/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74587,
-          "lon": 15.76155
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0135",
-              "nome": "Toymachine",
-              "gradoObbligatorio": "7-",
-              "gradoMassimo": "7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 700.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/toymachine-rax/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74571,
-          "lon": 15.76161
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0136",
-              "nome": "Tod des Weberknechts",
-              "gradoObbligatorio": "7-",
-              "gradoMassimo": "7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 700.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/tod-des-weberknechts-rax/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7458,
-          "lon": 15.7616
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0137",
-              "nome": "Gelber Oktober",
-              "gradoObbligatorio": "7-",
-              "gradoMassimo": "7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 375.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 690.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/gelber-oktober-rax/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7428,
-          "lon": 15.76
+          "lat": 47.74848633,
+          "lon": 15.73997498
         },
         {
           "nome": "Klobenwand",
@@ -3606,103 +3375,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.73739,
-          "lon": 15.754
-        },
-        {
-          "nome": "Vordere Klobenwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0139",
-              "nome": "John Wayne der Alpen",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 165.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 900.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/john-wayne-der-alpen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74516,
-          "lon": 15.75651
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0140",
-              "nome": "Rosenhochzeit",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 155.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 800.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/rosenhochzeit/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7448562,
-          "lon": 15.7606325
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0141",
-              "nome": "Gott Kupfer",
-              "gradoObbligatorio": "7+",
-              "gradoMassimo": "9+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 800.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/gott-kupfer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7446,
-          "lon": 15.761
-        },
-        {
-          "nome": "Klobenwand",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0142",
               "nome": "Gelber Pfeiler",
@@ -3724,8 +3397,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.737382,
-          "lon": 15.753861
+          "lat": 47.73739,
+          "lon": 15.754
         },
         {
           "nome": "Wachtüttelturm",
@@ -3755,64 +3428,6 @@
           ],
           "lat": 47.7458,
           "lon": 15.7642
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0144",
-              "nome": "Blechmauernpogo",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 260.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 690.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/blechmauernpogo-blechmauer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7418,
-          "lon": 15.7597
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0145",
-              "nome": "Weg der Freiheit + Stadler Kröttlinger Risse",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 310.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 690.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/weg-der-freiheit-stadler-kroettlinger-risse/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7419,
-          "lon": 15.7597
         },
         {
           "nome": "Hochgang",
@@ -3873,64 +3488,6 @@
           "lon": 15.8119
         },
         {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0148",
-              "nome": "In Vino Veritas",
-              "gradoObbligatorio": "5/5+",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/in-vino-veritas-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.726134,
-          "lon": 15.809209
-        },
-        {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0149",
-              "nome": "Reifweg & Herbstwind",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "4+/5-",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1040.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/reifweg-herbstwind-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7243,
-          "lon": 15.8097
-        },
-        {
           "nome": "Vordere Loswand",
           "disciplina": "climbing",
           "esposizione": "w",
@@ -3983,16 +3540,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7462783,
-          "lon": 15.7856958
-        },
-        {
-          "nome": "Hotel Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0152",
               "nome": "Go Manfred Go",
@@ -4012,39 +3560,90 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7461923,
-          "lon": 15.785595
-        },
-        {
-          "nome": "Rax",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
-              "id": "AT-3:routes:routes-climbing:0153",
-              "nome": "Wasserverschneidung",
-              "gradoObbligatorio": "5",
-              "gradoMassimo": "6/6+",
+              "id": "AT-3:routes:routes-climbing:0158",
+              "nome": "Genuss Pur",
+              "gradoObbligatorio": "5+",
+              "gradoMassimo": "6+",
               "spittatura": "P1",
               "tiri": null,
-              "sviluppo": 80.0,
+              "sviluppo": 100.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
-              "quotaMassima": 600.0,
+              "quotaMassima": 950.0,
               "links": [
                 {
                   "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/wasserverschneidung/",
+                  "url": "https://www.bergsteigen.com/touren/klettern/genuss-pur-vordere-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0159",
+              "nome": "70 plus",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 55.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 950.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/75-plus-vordere-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0160",
+              "nome": "Auch Hexen wollen klettern",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 47.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 950.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/auch-hexen-wollen-klettern-vordere-stadelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0161",
+              "nome": "Superspur",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 50.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 950.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/superspur-vordere-stadelwand/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.722885,
-          "lon": 15.801897
+          "lat": 47.7462783,
+          "lon": 15.7856958
         },
         {
           "nome": "Wachthüttelturm",
@@ -4163,104 +3762,6 @@
           "lon": 15.7606325
         },
         {
-          "nome": "Hotel Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0158",
-              "nome": "Genuss Pur",
-              "gradoObbligatorio": "5+",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/genuss-pur-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7461376,
-          "lon": 15.7853311
-        },
-        {
-          "nome": "Hotel Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0159",
-              "nome": "70 plus",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 55.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/75-plus-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "AT-3:routes:routes-climbing:0160",
-              "nome": "Auch Hexen wollen klettern",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 47.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/auch-hexen-wollen-klettern-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "AT-3:routes:routes-climbing:0161",
-              "nome": "Superspur",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 50.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 950.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/superspur-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7463973,
-          "lon": 15.7860714
-        },
-        {
           "nome": "Krottenseemauern",
           "disciplina": "climbing",
           "esposizione": "sw",
@@ -4339,35 +3840,6 @@
           "lon": 15.782292
         },
         {
-          "nome": "Grossofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0165",
-              "nome": "ÖAK Steig",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "7-/7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 205.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/oeak-steig-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7261353,
-          "lon": 15.8094929
-        },
-        {
           "nome": "Lechnermauern",
           "disciplina": "climbing",
           "esposizione": "se",
@@ -4397,35 +3869,6 @@
           "lon": 15.73072672
         },
         {
-          "nome": "Großofen",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0167",
-              "nome": "Kombinationsweg",
-              "gradoObbligatorio": "4-",
-              "gradoMassimo": "4-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 360.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 900.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kombinationsweg-grossofen/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7257939,
-          "lon": 15.8091884
-        },
-        {
           "nome": "Gaisbauerwand",
           "disciplina": "climbing",
           "esposizione": "ne",
@@ -4453,151 +3896,6 @@
           ],
           "lat": 47.7457784,
           "lon": 15.7615727
-        },
-        {
-          "nome": "Klobenwand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0169",
-              "nome": "Terrasimi",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "5",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/terrasimi-klobenwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7429068,
-          "lon": 15.7545727
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0170",
-              "nome": "Dreisterndltour",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 800.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/dreisterndltour-bleuchmauer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7439916,
-          "lon": 15.7604397
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0171",
-              "nome": "Diesseits von Eden",
-              "gradoObbligatorio": "7",
-              "gradoMassimo": "8",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/diesseits-von-eden-blechmauer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74452177,
-          "lon": 15.76091766
-        },
-        {
-          "nome": "Vordere Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0172",
-              "nome": "Sanduhrenparadies",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "4-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/sanduhrenparadies-vordere-stadelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.745672,
-          "lon": 15.78071
-        },
-        {
-          "nome": "Stadelwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0173",
-              "nome": "Reifweg",
-              "gradoObbligatorio": "4+",
-              "gradoMassimo": "4+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1407.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25859&cHash=70ea3d84c3ebbdecf9f433a41592a25f",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.748561,
-          "lon": 15.794039
         }
       ],
       "lat": null,
@@ -4799,16 +4097,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.798681,
-          "lon": 15.579959
-        },
-        {
-          "nome": "Gippel",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0180",
               "nome": "Friends & Family",
@@ -4830,8 +4119,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.798707,
-          "lon": 15.579447
+          "lat": 47.798681,
+          "lon": 15.579959
         },
         {
           "nome": "Gippel",
@@ -5251,16 +4540,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8104,
-          "lon": 16.0202
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0194",
               "nome": "Adalbertsteig",
@@ -5282,8 +4562,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.8094,
-          "lon": 16.0152
+          "lat": 47.8104,
+          "lon": 16.0202
         }
       ],
       "lat": null,
@@ -5354,16 +4634,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7003025,
-          "lon": 15.7348701
-        },
-        {
-          "nome": "Preinerwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0197",
               "nome": "Direkte Preinerwandplatte",
@@ -5383,10 +4654,90 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0200",
+              "nome": "Ostweg Preinerwandplatte",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "5",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1783.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/ostweg-preinerwandplatte/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0201",
+              "nome": "Westweg Preinerwand",
+              "gradoObbligatorio": "3+",
+              "gradoMassimo": "3+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 185.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1783.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/westweg-preinerwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0204",
+              "nome": "Seehütten Trophy - Obere Preinerwand",
+              "gradoObbligatorio": "6+",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 105.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1783.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/seehuetten-trophy-obere-preinerwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "AT-3:routes:routes-climbing:0207",
+              "nome": "Obere Preinerwand Kurzrouten",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1783.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kurzrouten-obere-preinerwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.70118805,
-          "lon": 15.73302269
+          "lat": 47.7003025,
+          "lon": 15.7348701
         },
         {
           "nome": "Scheibenwaldhöhe-Ostwand",
@@ -5447,64 +4798,6 @@
           "lon": 15.73294
         },
         {
-          "nome": "Preinerwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0200",
-              "nome": "Ostweg Preinerwandplatte",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "5",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1783.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/ostweg-preinerwandplatte/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.70134,
-          "lon": 15.73293
-        },
-        {
-          "nome": "Preinerwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0201",
-              "nome": "Westweg Preinerwand",
-              "gradoObbligatorio": "3+",
-              "gradoMassimo": "3+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 185.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1783.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/westweg-preinerwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7013,
-          "lon": 15.7329
-        },
-        {
           "nome": "Herbert Kreuzer",
           "disciplina": "climbing",
           "esposizione": "sw",
@@ -5563,35 +4856,6 @@
           "lon": 15.725809
         },
         {
-          "nome": "Preinerwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0204",
-              "nome": "Seehütten Trophy- Obere Preinerwand",
-              "gradoObbligatorio": "6+",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 105.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1783.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/seehuetten-trophy-obere-preinerwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7004569,
-          "lon": 15.7345015
-        },
-        {
           "nome": "Obere Preinerwand",
           "disciplina": "climbing",
           "esposizione": "s",
@@ -5631,35 +4895,6 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/klettern/rote-fantasie-obere-preinerwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.70261,
-          "lon": 15.73214
-        },
-        {
-          "nome": "Preinerwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0207",
-              "nome": "Obere Preinerwand Kurzrouten",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1783.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kurzrouten-obere-preinerwand/",
                   "siteName": null
                 }
               ],
@@ -5730,16 +4965,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7697758,
-          "lon": 15.826508
-        },
-        {
-          "nome": "Schneeberg",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0210",
               "nome": "Bürkle Steig",
@@ -5759,16 +4985,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7721188,
-          "lon": 15.8227873
-        },
-        {
-          "nome": "Schneeberg",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0211",
               "nome": "Nandlgrat",
@@ -5788,16 +5005,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7809,
-          "lon": 15.8254
-        },
-        {
-          "nome": "Schneeberg",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0212",
               "nome": "Oberer Herminensteig",
@@ -5817,16 +5025,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7671,
-          "lon": 15.8408
-        },
-        {
-          "nome": "Schneeberg",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0213",
               "nome": "Novembergrat",
@@ -5846,16 +5045,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.77176,
-          "lon": 15.8309
-        },
-        {
-          "nome": "Schneeberg",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0214",
               "nome": "Garmelsteig",
@@ -5877,8 +5067,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7871,
-          "lon": 15.8097
+          "lat": 47.7697758,
+          "lon": 15.826508
         }
       ],
       "lat": null,
@@ -5978,16 +5168,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.7226,
-          "lon": 15.8101
-        },
-        {
-          "nome": "Grossofenturm",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0218",
               "nome": "Rad der Sonne",
@@ -6009,8 +5190,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.7227,
-          "lon": 15.8098
+          "lat": 47.7226,
+          "lon": 15.8101
         },
         {
           "nome": "Rax",
@@ -6093,16 +5274,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74435235,
-          "lon": 15.76108932
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0222",
               "nome": "Pandämonium",
@@ -6122,16 +5294,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.74483199,
-          "lon": 15.76104641
-        },
-        {
-          "nome": "Blechmauer",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0223",
               "nome": "Absurdistan",
@@ -6153,8 +5316,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.74436305,
-          "lon": 15.76098204
+          "lat": 47.74435235,
+          "lon": 15.76108932
         },
         {
           "nome": "Rax",
@@ -6254,16 +5417,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8254,
-          "lon": 16.0435
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0227",
               "nome": "Postlgrat",
@@ -6283,16 +5437,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82988,
-          "lon": 16.05032
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0228",
               "nome": "Austria Steig",
@@ -6312,16 +5457,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8339,
-          "lon": 16.0548
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0229",
               "nome": "Teufelsgrat",
@@ -6341,16 +5477,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83729,
-          "lon": 16.0614
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0230",
               "nome": "Norbertsteig",
@@ -6370,16 +5497,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83329,
-          "lon": 16.05498
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0231",
               "nome": "Zahmer Fuchslochsteig",
@@ -6399,16 +5517,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83328,
-          "lon": 16.05504
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0232",
               "nome": "Draschgrat und Varianten",
@@ -6428,16 +5537,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8332,
-          "lon": 16.0548
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0233",
               "nome": "Duettsteig",
@@ -6457,16 +5557,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83304,
-          "lon": 16.05456
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0234",
               "nome": "Direkter Bergfreundesteig",
@@ -6486,16 +5577,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8381,
-          "lon": 16.062
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0235",
               "nome": "Sollenauer-Steig",
@@ -6515,16 +5597,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8373,
-          "lon": 16.0612
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0236",
               "nome": "Hochempor Verschneidung",
@@ -6544,16 +5617,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8329,
-          "lon": 16.0538
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0237",
               "nome": "Totenköpflsteig",
@@ -6673,16 +5737,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83141,
-          "lon": 16.05235
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0243",
               "nome": "Richters Ende",
@@ -6702,16 +5757,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8297,
-          "lon": 16.048
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0244",
               "nome": "Detonation Boulvard",
@@ -6731,16 +5777,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82987,
-          "lon": 16.04846
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0245",
               "nome": "Durchlauferhitzer",
@@ -6780,16 +5817,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8299,
-          "lon": 16.0485
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0247",
               "nome": "Hamburger Pfeiler",
@@ -6809,16 +5837,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82498,
-          "lon": 16.04294
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0248",
               "nome": "Sag Niemals Nie",
@@ -6838,16 +5857,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8299,
-          "lon": 16.0494
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0249",
               "nome": "Fuchslochturm Südkante",
@@ -6867,16 +5877,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8334,
-          "lon": 16.0551
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0250",
               "nome": "Rote Ernte",
@@ -6896,16 +5897,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83378,
-          "lon": 16.05472
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0251",
               "nome": "Aeroplansteig",
@@ -6925,16 +5917,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.833,
-          "lon": 16.0544
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0252",
               "nome": "Turnerbergsteiger Steig (Kamin)",
@@ -6954,16 +5937,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8328,
-          "lon": 16.05408
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0253",
               "nome": "ÖAK Jubiläumsweg",
@@ -6983,45 +5957,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8339,
-          "lon": 16.0559
-        },
-        {
-          "nome": "Teufelsgrat",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0254",
-              "nome": "Kletterbrüderpfad - Hohe Wand",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 946.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kletterbruederpfad-hohe-wand-teufelsgrat/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83751,
-          "lon": 16.0616
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0255",
               "nome": "Puzzle für Fortgeschrittene",
@@ -7041,16 +5977,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82988,
-          "lon": 16.0494
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0256",
               "nome": "Die Eleganz im Meerschweinchentanz",
@@ -7090,16 +6017,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8375,
-          "lon": 16.0614
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0258",
               "nome": "Osterhasi",
@@ -7159,16 +6077,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8314,
-          "lon": 16.0523
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0261",
               "nome": "Hinterholz",
@@ -7188,16 +6097,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83278,
-          "lon": 16.05313
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0262",
               "nome": "Auf Wildenauers Spuren",
@@ -7217,16 +6117,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8235,
-          "lon": 16.0409
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0263",
               "nome": "Almauftrieb",
@@ -7246,16 +6137,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8335,
-          "lon": 16.0553
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0264",
               "nome": "Junge Füchsin",
@@ -7295,16 +6177,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8334,
-          "lon": 16.0552
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0266",
               "nome": "Steinbockalarm",
@@ -7344,16 +6217,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83043,
-          "lon": 16.05094
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0268",
               "nome": "Schlüsselerlebnis",
@@ -7373,16 +6237,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8302,
-          "lon": 16.0507
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0269",
               "nome": "Elfenstaub",
@@ -7422,16 +6277,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8363,
-          "lon": 16.0605
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0271",
               "nome": "Tirolersteig Mixtüre",
@@ -7471,16 +6317,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8252,
-          "lon": 16.0434
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0273",
               "nome": "Sonne, Mond, Sterne",
@@ -7500,16 +6337,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8361,
-          "lon": 16.0603
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0274",
               "nome": "Tristanexpress",
@@ -7529,16 +6357,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83293,
-          "lon": 16.05437
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0275",
               "nome": "Oh Otto",
@@ -7558,16 +6377,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83153,
-          "lon": 16.05193
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0276",
               "nome": "Walkürenritt",
@@ -7587,16 +6397,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82981,
-          "lon": 16.04856
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0277",
               "nome": "Traum und Wirklichkeit",
@@ -7616,16 +6417,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83321,
-          "lon": 16.0548
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0278",
               "nome": "Draschgrat light",
@@ -7645,16 +6437,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83324,
-          "lon": 16.05485
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0279",
               "nome": "Brandlochsteig",
@@ -7674,16 +6457,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82357,
-          "lon": 16.04102
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0280",
               "nome": "Kronjuwel",
@@ -7723,16 +6497,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8297,
-          "lon": 16.0484
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0282",
               "nome": "Smokyjoki",
@@ -7752,16 +6517,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82981,
-          "lon": 16.04907
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0283",
               "nome": "Neue Turnerbergsteiger Kante",
@@ -7781,16 +6537,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83278,
-          "lon": 16.05417
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0284",
               "nome": "Sonnenhur",
@@ -7810,16 +6557,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8298,
-          "lon": 16.0485
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0285",
               "nome": "Varianten Achter",
@@ -7839,16 +6577,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8285,
-          "lon": 16.0474
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0286",
               "nome": "Weg zum Kreuz",
@@ -7868,16 +6597,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82833,
-          "lon": 16.0471
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0287",
               "nome": "Ein alter Stern",
@@ -7897,16 +6617,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83251,
-          "lon": 16.0528
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0288",
               "nome": "Himmelspfeiler",
@@ -7926,16 +6637,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8326,
-          "lon": 16.05271
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0289",
               "nome": "Sternenhimmel",
@@ -7955,16 +6657,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8326,
-          "lon": 16.0526
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0290",
               "nome": "Coco + Cocobine",
@@ -7984,16 +6677,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8234,
-          "lon": 16.0409
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0291",
               "nome": "Sonnenschlange",
@@ -8033,16 +6717,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8299,
-          "lon": 16.0488
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0293",
               "nome": "Don Alfredo",
@@ -8062,16 +6737,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.822926,
-          "lon": 16.047845
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0294",
               "nome": "Der alte Wolf",
@@ -8091,16 +6757,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8328587,
-          "lon": 16.0541159
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0295",
               "nome": "Festung Europa",
@@ -8120,16 +6777,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82344,
-          "lon": 16.0409571
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0296",
               "nome": "Neuer Innerkoflersteig und Pannenstreifen",
@@ -8149,16 +6797,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.829,
-          "lon": 16.0483
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0297",
               "nome": "Neuer BG Steig",
@@ -8178,16 +6817,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8334,
-          "lon": 16.0553
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0298",
               "nome": "Via Angelika",
@@ -8207,16 +6837,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.829,
-          "lon": 16.0486
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0299",
               "nome": "Der Wegscheider",
@@ -8236,16 +6857,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8256786,
-          "lon": 16.0439972
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0300",
               "nome": "Coronablau",
@@ -8265,16 +6877,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8255343,
-          "lon": 16.0438369
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0301",
               "nome": "Alpenmordor",
@@ -8294,16 +6897,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8197869,
-          "lon": 16.0333418
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0302",
               "nome": "Autoput",
@@ -8323,16 +6917,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.837988,
-          "lon": 16.0621942
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0303",
               "nome": "Panorama Put",
@@ -8352,19 +6937,10 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8378128,
-          "lon": 16.0620279
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0304",
-              "nome": "Postlsteig- Hohe Wand",
+              "nome": "Postlsteig - Hohe Wand",
               "gradoObbligatorio": null,
               "gradoMassimo": "3+",
               "spittatura": "P2",
@@ -8381,16 +6957,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.829909,
-          "lon": 16.050436
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0305",
               "nome": "Wind der Verdammnis",
@@ -8410,16 +6977,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.823289,
-          "lon": 16.0408364
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0306",
               "nome": "Viktor-Frankl-Steig",
@@ -8439,16 +6997,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8379814,
-          "lon": 16.0621227
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0307",
               "nome": "Die letzte Party",
@@ -8468,16 +7017,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.82522,
-          "lon": 16.04347
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0308",
               "nome": "Köpfltraverse",
@@ -8497,45 +7037,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8315759,
-          "lon": 16.0528537
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-climbing:0309",
-              "nome": "Klausengrat Kleine Klause",
-              "gradoObbligatorio": "2+",
-              "gradoMassimo": "3",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1078.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/klausengrat-kleine-klause-hohe-wand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8438,
-          "lon": 16.02437
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0310",
               "nome": "Beuteösterreichersteig",
@@ -8555,16 +7057,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.832477,
-          "lon": 16.0537209
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0311",
               "nome": "Kundfahrt",
@@ -8604,16 +7097,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8326343,
-          "lon": 16.0529985
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0313",
               "nome": "A-Steig und A-Kamine",
@@ -8653,16 +7137,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8322175,
-          "lon": 16.0534469
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0315",
               "nome": "Neuer Gößnitzersteig",
@@ -8682,16 +7157,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8310524,
-          "lon": 16.0519573
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0316",
               "nome": "Kleine Wilde - Ofenwand",
@@ -8731,16 +7197,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8409061,
-          "lon": 16.0666333
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0318",
               "nome": "Au so rau - Ofenwand",
@@ -8780,16 +7237,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8409476,
-          "lon": 16.067295
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0320",
               "nome": "Melancholia",
@@ -8809,16 +7257,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8297487,
-          "lon": 16.050025
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0321",
               "nome": "Höhlensteig und Klaussteig",
@@ -8840,8 +7279,66 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.837115,
-          "lon": 16.060682
+          "lat": 47.8254,
+          "lon": 16.0435
+        },
+        {
+          "nome": "Teufelsgrat",
+          "disciplina": "climbing",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "AT-3:routes:routes-climbing:0254",
+              "nome": "Kletterbrüderpfad - Hohe Wand",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 946.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kletterbruederpfad-hohe-wand-teufelsgrat/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 47.83751,
+          "lon": 16.0616
+        },
+        {
+          "nome": "Hohe Wand",
+          "disciplina": "climbing",
+          "esposizione": "w",
+          "itinerari": [
+            {
+              "id": "AT-3:routes:routes-climbing:0309",
+              "nome": "Klausengrat Kleine Klause",
+              "gradoObbligatorio": "2+",
+              "gradoMassimo": "3",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1078.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/klausengrat-kleine-klause-hohe-wand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 47.8438,
+          "lon": 16.02437
         }
       ],
       "lat": null,
@@ -8912,16 +7409,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83151,
-          "lon": 16.0521
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0324",
               "nome": "Vier Dörfer Steig",
@@ -8941,16 +7429,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.83269,
-          "lon": 16.05394
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0325",
               "nome": "Dirnblüte",
@@ -8972,8 +7451,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.84229,
-          "lon": 16.07172
+          "lat": 47.83151,
+          "lon": 16.0521
         },
         {
           "nome": "Vordere Mandling",
@@ -9065,16 +7544,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.81547512,
-          "lon": 16.03372132
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0329",
               "nome": "Grenzenlos",
@@ -9094,16 +7564,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.824015,
-          "lon": 16.041209
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0330",
               "nome": "Te....zor",
@@ -9125,8 +7586,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.8197869,
-          "lon": 16.0333418
+          "lat": 47.81547512,
+          "lon": 16.03372132
         }
       ],
       "lat": null,
@@ -9197,16 +7658,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8106,
-          "lon": 16.0207
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0333",
               "nome": "Hochfallpfeiler",
@@ -9226,16 +7678,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8105,
-          "lon": 16.0209
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0334",
               "nome": "Danglweg",
@@ -9258,7 +7701,7 @@
             }
           ],
           "lat": 47.8106,
-          "lon": 16.0208
+          "lon": 16.0207
         },
         {
           "nome": "Hoche Wand",
@@ -9361,16 +7804,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8105,
-          "lon": 16.021
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0339",
               "nome": "Free Tibet",
@@ -9390,16 +7824,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8106,
-          "lon": 16.0207
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0340",
               "nome": "Schilddrüsen - Generator",
@@ -9419,16 +7844,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8105,
-          "lon": 16.0209
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0341",
               "nome": "Sonnenkind",
@@ -9448,16 +7864,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8102,
-          "lon": 16.0202
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0342",
               "nome": "Knusperstilzchen",
@@ -9477,16 +7884,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.81055,
-          "lon": 16.02103
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0343",
               "nome": "Der fliegende Rudi",
@@ -9506,16 +7904,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8108,
-          "lon": 16.0238
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0344",
               "nome": "Seniorengymnastik",
@@ -9535,16 +7924,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 47.8109,
-          "lon": 16.0233
-        },
-        {
-          "nome": "Hohe Wand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-3:routes:routes-climbing:0345",
               "nome": "Edelweißsteig und Verlängerungen",
@@ -9566,8 +7946,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 47.8104,
-          "lon": 16.0203
+          "lat": 47.8105,
+          "lon": 16.021
         }
       ],
       "lat": null,

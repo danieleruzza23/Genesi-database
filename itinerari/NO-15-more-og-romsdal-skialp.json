@@ -8,41 +8,13 @@
       "paese": "NO",
       "pareti": [
         {
-          "nome": "Couloir NE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "NO-15:routes:routes-skialp:0001",
-              "nome": "Couloir NE",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1687353",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 62.405828,
-          "lon": 7.358097
-        },
-        {
           "nome": "De Bjorli à Lesjakog",
           "disciplina": "skialp",
           "esposizione": "N",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0002",
-              "nome": "De Bjorli à Lesjakog",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -64,41 +36,13 @@
           "lon": 8.110673
         },
         {
-          "nome": "Couloir E",
-          "disciplina": "skialp",
-          "esposizione": "E",
-          "itinerari": [
-            {
-              "id": "NO-15:routes:routes-skialp:0003",
-              "nome": "Couloir E",
-              "gradoObbligatorio": "4.2",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1650.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1527872",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 62.618675,
-          "lon": 8.217094
-        },
-        {
           "nome": "Voie normale",
           "disciplina": "skialp",
           "esposizione": "E",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0004",
-              "nome": "Voie normale",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -120,13 +64,13 @@
           "lon": 8.214666
         },
         {
-          "nome": "Nivane (936m) : Face Sud depuis Ørsta",
+          "nome": "Nivane (936m) - Face Sud depuis Ørsta",
           "disciplina": "skialp",
           "esposizione": "S",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0005",
-              "nome": "Nivane (936m) : Face Sud depuis Ørsta",
+              "nome": "Sud",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -154,7 +98,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0006",
-              "nome": "face SSW depuis Barstad",
+              "nome": "Sud",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -182,7 +126,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0007",
-              "nome": "Tour du Hjørunfjorden",
+              "nome": "Nord",
               "gradoObbligatorio": "3.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -210,7 +154,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0008",
-              "nome": "Montée à Patchellhytta depuis Brundstad",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -238,7 +182,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0009",
-              "nome": "Nordre Smørskredtindane depuis Patchellhytta",
+              "nome": "Nord",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -266,7 +210,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0010",
-              "nome": "Versant SW depuis Urke",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -294,7 +238,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0011",
-              "nome": "Face E depuis Urke",
+              "nome": "Est",
               "gradoObbligatorio": "4.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -322,7 +266,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0012",
-              "nome": "Voie normale depuis Urke",
+              "nome": "Sud",
               "gradoObbligatorio": "3.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -350,7 +294,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0013",
-              "nome": "Traversée Ytre Standal >> Standalhytta",
+              "nome": "Nord",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -378,7 +322,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0014",
-              "nome": "vallon de l'Ytstenesdalen",
+              "nome": "Est",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -406,7 +350,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0015",
-              "nome": "Versant SE (voie normale)",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2.2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -434,7 +378,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0016",
-              "nome": "Depuis Sylte, en boucle par les lacs du Brekkevatnet, du Kyrfonnsdalvatnet et du Bjornevatnet",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -462,7 +406,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0017",
-              "nome": "Depuis Geirangelva",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -490,7 +434,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0018",
-              "nome": "Face NE, par le Flydalen",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -518,7 +462,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0019",
-              "nome": "Versant NW",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -546,7 +490,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0020",
-              "nome": "Versant N, par le Stadheimsnibba et le Kalvedalsegga",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -574,7 +518,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0021",
-              "nome": "Face E et arête S",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -602,7 +546,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0022",
-              "nome": "En boucle par le Grandevatnet et la face W",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -630,7 +574,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0023",
-              "nome": "Versant W depuis l'Eidsvatnet, par l'Oaldsvatnet",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -658,7 +602,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0024",
-              "nome": "Depuis Høydal / Ovreberg, par le Grøndalsvatnet et l'Eggene",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -680,13 +624,13 @@
           "lon": 6.149549
         },
         {
-          "nome": "Per il versante E da Skinnviksetra - discesa diretta",
+          "nome": "Per il versante E da Skinnviksetra - Discesa diretta",
           "disciplina": "skialp",
           "esposizione": "E",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0025",
-              "nome": "Per il versante E da Skinnviksetra - discesa diretta",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -714,7 +658,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0026",
-              "nome": "Per il versante N da Skinnviksetra",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -736,13 +680,13 @@
           "lon": 6.261781
         },
         {
-          "nome": "Versante N - da Kvistad",
+          "nome": "Versante N - Da Kvistad",
           "disciplina": "skialp",
           "esposizione": "NE",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0027",
-              "nome": "Versante N - da Kvistad",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -764,13 +708,13 @@
           "lon": 6.416667
         },
         {
-          "nome": "Versant S - depuis Halse",
+          "nome": "Versant S - Depuis Halse",
           "disciplina": "skialp",
           "esposizione": "S",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0028",
-              "nome": "Versant S - depuis Halse",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -792,13 +736,13 @@
           "lon": 6.01759
         },
         {
-          "nome": "Versante SW - da Kvistad",
+          "nome": "Versante SW - Da Kvistad",
           "disciplina": "skialp",
           "esposizione": "SW",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0029",
-              "nome": "Versante SW - da Kvistad",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -820,13 +764,13 @@
           "lon": 6.463889
         },
         {
-          "nome": "Versant WSW - depuis Burstadsaetra",
+          "nome": "Versant WSW - Depuis Burstadsaetra",
           "disciplina": "skialp",
           "esposizione": "W",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0030",
-              "nome": "Versant WSW - depuis Burstadsaetra",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -848,13 +792,13 @@
           "lon": 6.310433
         },
         {
-          "nome": "Face E - depuis Burstadsaetra",
+          "nome": "Face E - Depuis Burstadsaetra",
           "disciplina": "skialp",
           "esposizione": "E",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0031",
-              "nome": "Face E - depuis Burstadsaetra",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -876,13 +820,13 @@
           "lon": 6.3325
         },
         {
-          "nome": "Versant WNW - depuis Erdal",
+          "nome": "Versant WNW - Depuis Erdal",
           "disciplina": "skialp",
           "esposizione": "W",
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0032",
-              "nome": "Versant WNW - depuis Erdal",
+              "nome": "Ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -910,7 +854,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0033",
-              "nome": "Voie du Petit Everest",
+              "nome": "Est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -938,7 +882,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0034",
-              "nome": "Versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -966,7 +910,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0035",
-              "nome": "From Standalen",
+              "nome": "Ovest",
               "gradoObbligatorio": "2.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -994,7 +938,7 @@
           "itinerari": [
             {
               "id": "NO-15:routes:routes-skialp:0036",
-              "nome": "Via normale dalla Standalhytta",
+              "nome": "Nord-est",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

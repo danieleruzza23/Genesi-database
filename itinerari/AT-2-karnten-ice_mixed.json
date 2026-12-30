@@ -58,6 +58,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0004",
+              "nome": "Cascata Aluhohl",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/aluhohl-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.95503508,
@@ -86,44 +105,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.95444922,
-          "lon": 13.50662086
-        },
-        {
-          "nome": "Malta",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0004",
-              "nome": "Cascata Aluhohl",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/aluhohl-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.95509367,
-          "lon": 13.50636337
-        },
-        {
-          "nome": "Malta",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0005",
               "nome": "Cascata Toom Stoned",
@@ -144,8 +126,8 @@
               ]
             }
           ],
-          "lat": 46.95485932,
-          "lon": 13.50584839
+          "lat": 46.95444922,
+          "lon": 13.50662086
         },
         {
           "nome": "Malta",
@@ -198,6 +180,63 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0010",
+              "nome": "Rechter Dreifaltigkeitsfall",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI3",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 65.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/rechter-dreifaltigkeitsfall/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0012",
+              "nome": "Grundeis",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI6+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 165.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 911.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/grundeis-maltatal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0023",
+              "nome": "Kerschhacklfall",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 185.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1000.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/kerschhacklfall-maltatal/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 47.0104,
@@ -223,6 +262,82 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/hochalmfall/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0011",
+              "nome": "Columbus",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 45.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/columbus-maltatal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0015",
+              "nome": "Hochzeitsmarsch",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1230.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/hochzeitsmarsch-maltatal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0016",
+              "nome": "Kobold",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1230.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/kobold-maltatal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0017",
+              "nome": "Aug um Aug",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI4+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1230.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/aug-um-aug-maltatal/",
                   "siteName": null
                 }
               ]
@@ -260,90 +375,6 @@
           "lon": 13.39284
         },
         {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0010",
-              "nome": "Rechter Dreifaltigkeitsfall",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI3",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 65.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/rechter-dreifaltigkeitsfall/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0097,
-          "lon": 13.4307
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0011",
-              "nome": "Columbus",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 45.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/columbus-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0149,
-          "lon": 13.4251
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0012",
-              "nome": "Grundeis",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI6+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 165.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 911.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/grundeis-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.99917837,
-          "lon": 13.44812393
-        },
-        {
           "nome": "Hochalmspitze",
           "disciplina": "ice_mixed",
           "esposizione": "w",
@@ -366,16 +397,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.01604152,
-          "lon": 13.3184123
-        },
-        {
-          "nome": "Hochalmspitze",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0014",
               "nome": "Nördlichste Rinne",
@@ -396,92 +418,8 @@
               ]
             }
           ],
-          "lat": 47.0183676,
-          "lon": 13.31757545
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0015",
-              "nome": "Hochzeitsmarsch",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1230.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/hochzeitsmarsch-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.996944,
-          "lon": 13.446389
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0016",
-              "nome": "Kobold",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1230.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/kobold-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.997574,
-          "lon": 13.445777
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0017",
-              "nome": "Aug um Aug",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI4+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1230.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/aug-um-aug-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.993236,
-          "lon": 13.450032
+          "lat": 47.01604152,
+          "lon": 13.3184123
         },
         {
           "nome": "Matlatal",
@@ -503,6 +441,25 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/titanus-nove-matlatal/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0024",
+              "nome": "Zeit zum Warten",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI6",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 215.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1230.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/zeit-zum-warten-matlatal/",
                   "siteName": null
                 }
               ]
@@ -622,62 +579,6 @@
           ],
           "lat": 46.988337,
           "lon": 13.373505
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0023",
-              "nome": "Kerschhacklfall",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI5+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 185.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1000.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/kerschhacklfall-maltatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.002901,
-          "lon": 13.443284
-        },
-        {
-          "nome": "Matlatal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0024",
-              "nome": "Zeit zum Warten",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI6",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 215.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1230.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/zeit-zum-warten-matlatal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0163,
-          "lon": 13.4062
         }
       ],
       "lat": null,
@@ -818,16 +719,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0775,
-          "lon": 12.6991
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0050",
               "nome": "Berglerrinne",
@@ -846,16 +738,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0776,
-          "lon": 12.6972
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0051",
               "nome": "Mayerlrampe",
@@ -874,16 +757,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0784,
-          "lon": 12.6927
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0052",
               "nome": "Theo-Riml-Gedenkweg",
@@ -902,10 +776,48 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0058",
+              "nome": "Schneiderrinne Light",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "75°",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3798.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/schneiderrinne-light/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0064",
+              "nome": "Facilides Direkt",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "75°",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3798.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/facilides-direkt/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 47.0774,
-          "lon": 12.6996
+          "lat": 47.0775,
+          "lon": 12.6991
         },
         {
           "nome": "Nordwand",
@@ -1048,34 +960,6 @@
           "lon": 12.6621
         },
         {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0058",
-              "nome": "Schneiderrinne Light",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "75°",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3798.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/schneiderrinne-light/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0773,
-          "lon": 12.699
-        },
-        {
           "nome": "Romariswandkopf",
           "disciplina": "ice_mixed",
           "esposizione": "n",
@@ -1216,34 +1100,6 @@
           "lon": 12.6971
         },
         {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0064",
-              "nome": "Facilides Direkt",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "75°",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3798.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/facilides-direkt/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.0783,
-          "lon": 12.6926
-        },
-        {
           "nome": "Großglockner Nordwand",
           "disciplina": "ice_mixed",
           "esposizione": "n",
@@ -1374,16 +1230,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.07105,
-          "lon": 12.69194
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0069",
               "nome": "Das 3. Leben",
@@ -1402,16 +1249,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0717,
-          "lon": 12.6921
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0070",
               "nome": "Großglockner Südostgrat",
@@ -1430,10 +1268,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0073",
+              "nome": "Petit Hiking",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "M6+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3798.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/petit-hiking-grossglockner/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 47.070033,
-          "lon": 12.697109
+          "lat": 47.07105,
+          "lon": 12.69194
         },
         {
           "nome": "Großglockner",
@@ -1481,34 +1338,6 @@
           ],
           "lat": 47.070089,
           "lon": 12.69519
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0073",
-              "nome": "Petit Hiking",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "M6+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3798.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/petit-hiking-grossglockner/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.07086216,
-          "lon": 12.69000763
         },
         {
           "nome": "Grossglockner",
@@ -1624,16 +1453,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.665186,
-          "lon": 13.620508
-        },
-        {
-          "nome": "Koflachgraben",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0078",
               "nome": "Poolboy",
@@ -1652,16 +1472,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.664095,
-          "lon": 13.616696
-        },
-        {
-          "nome": "Koflachgraben",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0079",
               "nome": "The sweet taste oft he unexpected",
@@ -1682,8 +1493,8 @@
               ]
             }
           ],
-          "lat": 46.668582,
-          "lon": 13.610253
+          "lat": 46.665186,
+          "lon": 13.620508
         }
       ],
       "lat": null,
@@ -1846,44 +1657,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.015751,
-          "lon": 13.257131
-        },
-        {
-          "nome": "Hinteres Seebachtal",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-ice_mixed:0086",
-              "nome": "Icebreaker",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "WI6+",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 175.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2325.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/eisklettern/icebreaker-hinteres-seebachtal/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.01617,
-          "lon": 13.25555
-        },
-        {
-          "nome": "Hinteres Seebachtal",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0087",
               "nome": "Zen, oder die Kunst, Eis zu hacken",
@@ -1918,6 +1692,34 @@
                 {
                   "provider": "bergsteigen",
                   "url": "https://www.bergsteigen.com/touren/eisklettern/alles-in-buddha-hinteres-seebachtal/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.015751,
+          "lon": 13.257131
+        },
+        {
+          "nome": "Hinteres Seebachtal",
+          "disciplina": "ice_mixed",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-ice_mixed:0086",
+              "nome": "Icebreaker",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "WI6+",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 175.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2325.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/eisklettern/icebreaker-hinteres-seebachtal/",
                   "siteName": null
                 }
               ]
@@ -2005,16 +1807,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.995156,
-          "lon": 13.115241
-        },
-        {
-          "nome": "Mallnitzer Tauerntal",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0092",
               "nome": "Großlaabfall",
@@ -2035,8 +1828,8 @@
               ]
             }
           ],
-          "lat": 46.994404,
-          "lon": 13.111184
+          "lat": 46.995156,
+          "lon": 13.115241
         },
         {
           "nome": "Mallnitzer Tauerntal",
@@ -2125,16 +1918,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0163,
-          "lon": 13.4062
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0096",
               "nome": "Superfeucht",
@@ -2153,16 +1937,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 47.0193,
-          "lon": 13.4057
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "ice_mixed",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-ice_mixed:0097",
               "nome": "Supermax",
@@ -2183,8 +1958,8 @@
               ]
             }
           ],
-          "lat": 47.002901,
-          "lon": 13.443284
+          "lat": 47.0163,
+          "lon": 13.4062
         }
       ],
       "lat": null,

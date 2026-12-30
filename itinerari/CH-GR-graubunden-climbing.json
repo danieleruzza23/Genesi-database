@@ -139,16 +139,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.31942723042037,
-          "lon": 9.660474886194583
-        },
-        {
-          "nome": "Punta Albigna",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0005",
               "nome": "Tempi Moderni",
@@ -175,8 +166,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.31847279672974,
-          "lon": 9.664126313322962
+          "lat": 46.31942723042037,
+          "lon": 9.660474886194583
         },
         {
           "nome": "Punta Albigna",
@@ -304,16 +295,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.299715,
-          "lon": 9.588704
-        },
-        {
-          "nome": "Pizzo Badile",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0010",
               "nome": "Linea Bianca",
@@ -335,8 +317,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.29518,
-          "lon": 9.586837
+          "lat": 46.299715,
+          "lon": 9.588704
         },
         {
           "nome": "Pizzo Badile",
@@ -454,16 +436,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.32726311005819,
-          "lon": 9.676629330385284
-        },
-        {
-          "nome": "Pilastro Bio Pfeiler",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0015",
               "nome": "Miky",
@@ -485,8 +458,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.32729066531531,
-          "lon": 9.676628079090136
+          "lat": 46.32726311005819,
+          "lon": 9.676629330385284
         },
         {
           "nome": "Pizzo Frachiccio",
@@ -508,6 +481,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/frachiccio-pizzo-ana-maria/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0018",
+              "nome": "Forza Bregaglia",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 320.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/frachiccio-pizzo-forza-bregaglia/",
                   "siteName": null
                 }
               ],
@@ -551,35 +544,6 @@
           ],
           "lat": 46.32440665238757,
           "lon": 9.633867372766849
-        },
-        {
-          "nome": "Pizzo Frachiccio",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0018",
-              "nome": "Forza Bregaglia",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 320.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/frachiccio-pizzo-forza-bregaglia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.324870815740276,
-          "lon": 9.635013762724132
         },
         {
           "nome": "Pizzo Frachiccio",
@@ -897,16 +861,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.33732858,
-          "lon": 9.640331268
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0030",
               "nome": "Nuova via per Claudia",
@@ -953,10 +908,86 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0036",
+              "nome": "Nasi Goreng",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 7,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-nasi-goreng/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/175114",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Albigna-Spazzacaldera-viaNasiGoreng/801/",
+                  "siteName": null
+                },
+                {
+                  "provider": "onice",
+                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=3&id=41",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0039",
+              "nome": "Coco Driller",
+              "gradoObbligatorio": "6c+",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 280.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-coco-driller/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0040",
+              "nome": "Peperina + Benno",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-peperina-benno/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.33907667,
-          "lon": 9.641039371
+          "lat": 46.33732858,
+          "lon": 9.640331268
         },
         {
           "nome": "Pizzo Spazzacaldera",
@@ -1053,61 +1084,7 @@
               ],
               "tipoRoccia": "granito",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.338306015632334,
-          "lon": 9.639687130923837
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0036",
-              "nome": "Nasi Goreng",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-nasi-goreng/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/175114",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Albigna-Spazzacaldera-viaNasiGoreng/801/",
-                  "siteName": null
-                },
-                {
-                  "provider": "onice",
-                  "url": "http://on-ice.it/onice/onice_view_itinerario.php?type=3&id=41",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.33513596136549,
-          "lon": 9.637047399439197
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0037",
               "nome": "Sun Power",
@@ -1127,10 +1104,70 @@
                 }
               ],
               "tipoRoccia": "granito"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0042",
+              "nome": "Spazzalunga Alta",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-spazzalunga-alta/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0043",
+              "nome": "Buttamigiù",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-buttamigiu/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
+            },
+            {
+              "id": "CH-GR:routes:routes-climbing:0044",
+              "nome": "Via Seifert",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-via-seifert/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "granito"
             }
           ],
-          "lat": 46.338005477447226,
-          "lon": 9.641113869370104
+          "lat": 46.338306015632334,
+          "lon": 9.639687130923837
         },
         {
           "nome": "Pizzo Spazzacaldera",
@@ -1160,64 +1197,6 @@
           ],
           "lat": 46.35811039940653,
           "lon": 9.644507915364517
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0039",
-              "nome": "Coco Driller",
-              "gradoObbligatorio": "6c+",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 280.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-coco-driller/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.34088397,
-          "lon": 9.642906188
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0040",
-              "nome": "Peperina + Benno",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-peperina-benno/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.34097285,
-          "lon": 9.642080068
         },
         {
           "nome": "Pizzo Spazzacaldera",
@@ -1253,93 +1232,6 @@
           ],
           "lat": 46.33715315225141,
           "lon": 9.639607759790332
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0042",
-              "nome": "Spazzalunga Alta",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-spazzalunga-alta/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.33878479641775,
-          "lon": 9.640282740392982
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0043",
-              "nome": "Buttamigiù",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-buttamigiu/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.338399234201724,
-          "lon": 9.641225693814327
-        },
-        {
-          "nome": "Pizzo Spazzacaldera",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-climbing:0044",
-              "nome": "Via Seifert",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/spazzacaldera-pizzo-via-seifert/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.39359963241048,
-          "lon": 9.671974848942817
         },
         {
           "nome": "Pizzo di Val della Neve",
@@ -1879,16 +1771,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 46.28942677,
-          "lon": 9.702386856
-        },
-        {
-          "nome": "Pizzo Torrone Orientale",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-climbing:0061",
               "nome": "via Osio-Canali allo spigolo sud",

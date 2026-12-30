@@ -31,16 +31,7 @@
                 }
               ],
               "tipoRoccia": "scisto"
-            }
-          ],
-          "lat": 46.7876539,
-          "lon": 13.6519835
-        },
-        {
-          "nome": "Breitwand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0002",
               "nome": "Licht und Schatten",
@@ -142,8 +133,8 @@
               "tipoRoccia": "scisto"
             }
           ],
-          "lat": 46.787527,
-          "lon": 13.652148
+          "lat": 46.7876539,
+          "lon": 13.6519835
         },
         {
           "nome": "Breitwand",
@@ -169,16 +160,7 @@
                 }
               ],
               "tipoRoccia": "scisto"
-            }
-          ],
-          "lat": 46.787515,
-          "lon": 13.651454
-        },
-        {
-          "nome": "Breitwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0008",
               "nome": "Peppino",
@@ -198,16 +180,7 @@
                 }
               ],
               "tipoRoccia": "scisto"
-            }
-          ],
-          "lat": 46.787515,
-          "lon": 13.6527285
-        },
-        {
-          "nome": "Breitwand",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0009",
               "nome": "Tiga",
@@ -230,7 +203,7 @@
             }
           ],
           "lat": 46.787515,
-          "lon": 13.65273
+          "lon": 13.651454
         }
       ],
       "lat": null,
@@ -441,6 +414,26 @@
                 }
               ],
               "tipoRoccia": "basalto"
+            },
+            {
+              "id": "AT-2:routes:routes-climbing:0017",
+              "nome": "Südgrat",
+              "gradoObbligatorio": "5",
+              "gradoMassimo": "5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3798.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/suedgrat-grossglockner/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "basalto"
             }
           ],
           "lat": 47.0717,
@@ -474,35 +467,6 @@
           ],
           "lat": 47.0712,
           "lon": 12.69167
-        },
-        {
-          "nome": "Großglockner",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0017",
-              "nome": "Südgrat",
-              "gradoObbligatorio": "5",
-              "gradoMassimo": "5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 700.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3798.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/suedgrat-grossglockner/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 47.07059144,
-          "lon": 12.69370996
         }
       ],
       "lat": null,
@@ -573,6 +537,26 @@
                 }
               ],
               "tipoRoccia": "scisto"
+            },
+            {
+              "id": "AT-2:routes:routes-climbing:0021",
+              "nome": "Mölltalperle",
+              "gradoObbligatorio": "8",
+              "gradoMassimo": "9-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 320.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2517.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/moelltalperle-gruebelwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "scisto"
             }
           ],
           "lat": 46.928848,
@@ -606,35 +590,6 @@
           ],
           "lat": 46.929667,
           "lon": 13.341444
-        },
-        {
-          "nome": "Grübelwand",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0021",
-              "nome": "Mölltalperle",
-              "gradoObbligatorio": "8",
-              "gradoMassimo": "9-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 320.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2517.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/moelltalperle-gruebelwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "scisto"
-            }
-          ],
-          "lat": 46.928778,
-          "lon": 13.342528
         }
       ],
       "lat": null,
@@ -948,16 +903,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.9921,
-          "lon": 13.3313
-        },
-        {
-          "nome": "Hochalmspitze",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0031",
               "nome": "Hochalmspitze Südpfeiler",
@@ -999,8 +945,8 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 47.013729,
-          "lon": 13.32198
+          "lat": 46.9921,
+          "lon": 13.3313
         },
         {
           "nome": "Maltatal",
@@ -1026,103 +972,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.98773,
-          "lon": 13.465091
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0034",
-              "nome": "In der Moltingerwond hängt a Steirale - Schleierfallwand",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "9",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 75.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1100.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/in-der-moltingerwond-haengt-a-steirale-schleierfallwand-maltatal/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 47.00404,
-          "lon": 13.448383
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0035",
-              "nome": "Hubertus Alptraum",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "6+",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1600.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/hubertus-alptraum-maltatal/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.97961,
-          "lon": 13.476112
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0036",
-              "nome": "Humuspfeiler",
-              "gradoObbligatorio": "7",
-              "gradoMassimo": "7",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1100.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/humuspfeiler-maltatal/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.987067,
-          "lon": 13.464838
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0037",
               "nome": "Vierte Dimension - Schluchtpfeiler",
@@ -1182,16 +1032,7 @@
                 }
               ],
               "tipoRoccia": "gneiss"
-            }
-          ],
-          "lat": 46.987411,
-          "lon": 13.464977
-        },
-        {
-          "nome": "Maltatal",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0040",
               "nome": "Sunshine Reggae mit BSE06-Einstieg - Schluchtpfeiler",
@@ -1213,8 +1054,77 @@
               "tipoRoccia": "gneiss"
             }
           ],
-          "lat": 46.98733,
-          "lon": 13.464924
+          "lat": 46.98773,
+          "lon": 13.465091
+        },
+        {
+          "nome": "Maltatal",
+          "disciplina": "climbing",
+          "esposizione": "sw",
+          "itinerari": [
+            {
+              "id": "AT-2:routes:routes-climbing:0034",
+              "nome": "In der Moltingerwond hängt a Steirale - Schleierfallwand",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "9",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 75.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1100.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/in-der-moltingerwond-haengt-a-steirale-schleierfallwand-maltatal/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "AT-2:routes:routes-climbing:0035",
+              "nome": "Hubertus Alptraum",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "6+",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1600.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/hubertus-alptraum-maltatal/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            },
+            {
+              "id": "AT-2:routes:routes-climbing:0036",
+              "nome": "Humuspfeiler",
+              "gradoObbligatorio": "7",
+              "gradoMassimo": "7",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1100.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/humuspfeiler-maltatal/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "gneiss"
+            }
+          ],
+          "lat": 47.00404,
+          "lon": 13.448383
         },
         {
           "nome": "Maltatal",
@@ -2085,7 +1995,7 @@
           "itinerari": [
             {
               "id": "AT-2:routes:routes-climbing:0074",
-              "nome": "Murmeltierexpress -Trogkofel Nordwand",
+              "nome": "Murmeltierexpress - Trogkofel Nordwand",
               "gradoObbligatorio": "5",
               "gradoMassimo": "6+",
               "spittatura": "P3",
@@ -2291,16 +2201,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.446517,
-          "lon": 14.408582
-        },
-        {
-          "nome": "Koschutnikturm",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0081",
               "nome": "Westwand Gedächtnisweg",
@@ -2320,16 +2221,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.446583,
-          "lon": 14.408645
-        },
-        {
-          "nome": "Koschutnikturm",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0082",
               "nome": "Pretterebner",
@@ -2429,10 +2321,30 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "AT-2:routes:routes-climbing:0089",
+              "nome": "Karantanien 2000",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "8-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 335.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2136.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/karantanien-2000-koschutnikturm/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.446612,
-          "lon": 14.408645
+          "lat": 46.446517,
+          "lon": 14.408582
         },
         {
           "nome": "Koschutnikturm",
@@ -2482,35 +2394,6 @@
           ],
           "lat": 46.446612,
           "lon": 14.408645
-        },
-        {
-          "nome": "Koschutnikturm",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "AT-2:routes:routes-climbing:0089",
-              "nome": "Karantanien 2000",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "8-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 335.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2136.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/karantanien-2000-koschutnikturm/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.447043,
-          "lon": 14.408731
         },
         {
           "nome": "Lärchenberg",
@@ -2573,16 +2456,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.7371,
-          "lon": 13.4376
-        },
-        {
-          "nome": "Staff",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "AT-2:routes:routes-climbing:0092",
               "nome": "Weg der Freunde",
@@ -2604,8 +2478,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.737492,
-          "lon": 13.43859
+          "lat": 46.7371,
+          "lon": 13.4376
         }
       ],
       "lat": null,

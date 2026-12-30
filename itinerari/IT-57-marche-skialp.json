@@ -116,41 +116,13 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Argentella - Canale San Lorenzo",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-57:routes:routes-skialp:0004",
-              "nome": "Ovest",
-              "gradoObbligatorio": "BS",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 900.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2200.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/argentella-monte-canale-san-lorenzo/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 42.8465832,
-          "lon": 13.19483757
-        },
-        {
           "nome": "Monte Argentella - Anello del Laghetto",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "IT-57:routes:routes-skialp:0005",
-              "nome": "Monte Argentella - Anello del Laghetto",
+              "nome": "-",
               "gradoObbligatorio": "OS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -178,7 +150,7 @@
           "itinerari": [
             {
               "id": "IT-57:routes:routes-skialp:0006",
-              "nome": "Monte Lieto - Da Forca di Gualdo",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -262,7 +234,7 @@
           "itinerari": [
             {
               "id": "IT-57:routes:routes-skialp:0009",
-              "nome": "Monte Porche - E Laghetto di Palazzo Borghese da parcheggio Monte Prata",
+              "nome": "-",
               "gradoObbligatorio": "BS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -360,47 +332,11 @@
       "lon": null
     },
     {
-      "nome": "Ussita",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Bicco - Canale N",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-57:routes:routes-skialp:0012",
-              "nome": "Nord",
-              "gradoObbligatorio": "OS",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2020.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/bicco-monte-canale-n/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 42.944769,
-          "lon": 13.136721
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Monte Sibilla",
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Sibilla – Versant E",
+          "nome": "Monte Sibilla - Versant E",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.901076,
@@ -436,7 +372,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Cima delle Prata – versant E, depuis Altino",
+          "nome": "Cima delle Prata - Versant E, depuis Altino",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.873923,
@@ -472,7 +408,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Palazzo Borghese",
+          "nome": "Palazzo Borghese - Versant SW depuis Castellucio",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.867953,
@@ -480,7 +416,7 @@
           "itinerari": [
             {
               "id": "IT-57:routes:routes-skialp:0015",
-              "nome": "Versant SW depuis Castellucio",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -504,47 +440,11 @@
       "lon": null
     },
     {
-      "nome": "Monte Vettore",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Vettore",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 42.824587,
-          "lon": 13.275254,
-          "itinerari": [
-            {
-              "id": "IT-57:routes:routes-skialp:0016",
-              "nome": "Traversée Valle Santa - Couloir SW",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2476,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/120444",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Punta di Prato Polito",
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Punta di Prato Polito – De la Plaine de Castelluccio par la Pente SW",
+          "nome": "Punta di Prato Polito - De la Plaine de Castelluccio par la Pente SW",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.817841,

@@ -122,16 +122,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.66139539,
-          "lon": 9.61315092
-        },
-        {
-          "nome": "Surava",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0005",
               "nome": "Cascata I Tre Moschettieri",
@@ -152,8 +143,8 @@
               ]
             }
           ],
-          "lat": 46.65083539,
-          "lon": 9.62716278
+          "lat": 46.66139539,
+          "lon": 9.61315092
         }
       ],
       "lat": null,
@@ -214,6 +205,44 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-GR:routes:routes-ice_mixed:0010",
+              "nome": "Cascate Palestra di Campsut",
+              "gradoObbligatorio": "I",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 45.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/palestra-di-campsut-cascate/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-GR:routes:routes-ice_mixed:0011",
+              "nome": "Cascata Risiko",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/val-davers-risiko/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.50382768,
@@ -242,16 +271,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.47773858,
-          "lon": 9.497423171
-        },
-        {
-          "nome": "Avers",
-          "disciplina": "ice_mixed",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0009",
               "nome": "Cascata Stalattite del Ponte",
@@ -272,64 +292,8 @@
               ]
             }
           ],
-          "lat": 46.4457543,
-          "lon": 9.579142
-        },
-        {
-          "nome": "Avers",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-ice_mixed:0010",
-              "nome": "Cascate Palestra di Campsut",
-              "gradoObbligatorio": "I",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 45.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/palestra-di-campsut-cascate/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.48840619,
-          "lon": 9.481201171
-        },
-        {
-          "nome": "Avers",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-ice_mixed:0011",
-              "nome": "Cascata Risiko",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/val-davers-risiko/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.50413776,
-          "lon": 9.472710456
+          "lat": 46.47773858,
+          "lon": 9.497423171
         },
         {
           "nome": "Val Madris",
@@ -395,16 +359,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.34515013,
-          "lon": 9.656467437
-        },
-        {
-          "nome": "Pizzo Balzetto",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0014",
               "nome": "Cascata Hidden Beauty",
@@ -425,8 +380,8 @@
               ]
             }
           ],
-          "lat": 46.3578874,
-          "lon": 9.643807411
+          "lat": 46.34515013,
+          "lon": 9.656467437
         },
         {
           "nome": "Bregaglia",
@@ -596,16 +551,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.358896121289305,
-          "lon": 9.64153703173829
-        },
-        {
-          "nome": "Val Bregaglia",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0021",
               "nome": "Cascata La Diagonale",
@@ -624,16 +570,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.35935800000001,
-          "lon": 9.644299499999999
-        },
-        {
-          "nome": "Val Bregaglia",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0022",
               "nome": "Cascata Candela della Rampa",
@@ -652,10 +589,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-GR:routes:routes-ice_mixed:0028",
+              "nome": "cascata Cà d'Farett",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "3+/II",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1500.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Bregaglia-cascataCaDFarett/577/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.34497238,
-          "lon": 9.638442993
+          "lat": 46.358896121289305,
+          "lon": 9.64153703173829
         },
         {
           "nome": "Val Bregaglia",
@@ -713,16 +669,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.32356398,
-          "lon": 9.572574462
-        },
-        {
-          "nome": "Val Bondasca",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0025",
               "nome": "Seconda cascata dell'Alpe Laret (*)",
@@ -741,16 +688,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.32356398,
-          "lon": 9.572574462
-        },
-        {
-          "nome": "Val Bondasca",
-          "disciplina": "ice_mixed",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0026",
               "nome": "Terza cascata dell'Alpe Laret (*)",
@@ -801,34 +739,6 @@
           ],
           "lat": 46.32356398,
           "lon": 9.572574462
-        },
-        {
-          "nome": "Val Bregaglia",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-ice_mixed:0028",
-              "nome": "cascata Cà d'Farett",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "3+/II",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1500.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Bregaglia-cascataCaDFarett/577/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.3373672797727,
-          "lon": 9.647519211602361
         }
       ],
       "lat": null,
@@ -897,16 +807,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.8001204,
-          "lon": 9.8308896
-        },
-        {
-          "nome": "Sertig",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0031",
               "nome": "Gutes Eis und Fixe Standplatze (Cascata 5.5)",
@@ -925,16 +826,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.72097581,
-          "lon": 9.849500656
-        },
-        {
-          "nome": "Sertig",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0032",
               "nome": "Der Einfachste (Cascata 5.2)",
@@ -953,16 +845,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.7210935,
-          "lon": 9.848899841
-        },
-        {
-          "nome": "Sertig",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0033",
               "nome": "Cascata Hoche Ducan Stephenstrasse",
@@ -981,16 +864,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.68652782,
-          "lon": 9.847919311
-        },
-        {
-          "nome": "Sertig",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0034",
               "nome": "Cascata 5.1",
@@ -1011,8 +885,8 @@
               ]
             }
           ],
-          "lat": 46.71138382,
-          "lon": 9.846153259
+          "lat": 46.8001204,
+          "lon": 9.8308896
         }
       ],
       "lat": null,
@@ -1081,6 +955,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-GR:routes:routes-ice_mixed:0040",
+              "nome": "Cascata di Plan Davains",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/plan-davains-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.55679144,
@@ -1137,16 +1030,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.51268863,
-          "lon": 9.461374282
-        },
-        {
-          "nome": "Val d’Avers",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0039",
               "nome": "Cascata Tel Two",
@@ -1167,36 +1051,8 @@
               ]
             }
           ],
-          "lat": 46.51203887,
-          "lon": 9.462661743
-        },
-        {
-          "nome": "Val d’Avers",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-ice_mixed:0040",
-              "nome": "Cascata di Plan Davains",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 500.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/plan-davains-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.5395548,
-          "lon": 9.433454451
+          "lat": 46.51268863,
+          "lon": 9.461374282
         },
         {
           "nome": "Val d’Avers",
@@ -1393,16 +1249,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.48827737,
-          "lon": 9.215014457
-        },
-        {
-          "nome": "San Bernardino",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0047",
               "nome": "Cascata Volpe Grigia",
@@ -1423,8 +1270,8 @@
               ]
             }
           ],
-          "lat": 46.483604453248496,
-          "lon": 9.209040306411147
+          "lat": 46.48827737,
+          "lon": 9.215014457
         }
       ],
       "lat": null,
@@ -1893,16 +1740,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.33920994,
-          "lon": 10.05253966
-        },
-        {
-          "nome": "Val Poschiavo",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0063",
               "nome": "Cascatone di Cavaglia",
@@ -1928,8 +1766,8 @@
               ]
             }
           ],
-          "lat": 46.36067143,
-          "lon": 10.03910064
+          "lat": 46.33920994,
+          "lon": 10.05253966
         },
         {
           "nome": "Val Poschiavo",
@@ -2018,6 +1856,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-GR:routes:routes-ice_mixed:0068",
+              "nome": "Cascata Isteria",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 65.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/rheinwald-hinterrhein-isteria/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.49728601,
@@ -2050,34 +1907,6 @@
           ],
           "lat": 46.5265235,
           "lon": 9.170543518
-        },
-        {
-          "nome": "Hinterrhein",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-GR:routes:routes-ice_mixed:0068",
-              "nome": "Cascata Isteria",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 65.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/rheinwald-hinterrhein-isteria/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.49568769,
-          "lon": 9.121187249
         },
         {
           "nome": "Nufenen",
@@ -2196,16 +2025,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.52868235630035,
-          "lon": 9.189548955551702
-        },
-        {
-          "nome": "San Bernardino",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0074",
               "nome": "Cascata Volpe Rossa",
@@ -2226,8 +2046,8 @@
               ]
             }
           ],
-          "lat": 46.52734446383463,
-          "lon": 9.188380671394567
+          "lat": 46.52868235630035,
+          "lon": 9.189548955551702
         }
       ],
       "lat": null,
@@ -2332,16 +2152,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.44978551703967,
-          "lon": 9.80999479152227
-        },
-        {
-          "nome": "Silvaplana",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0078",
               "nome": "Cascata Panorama su Sainkt Moritz",
@@ -2360,16 +2171,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.46423115,
-          "lon": 9.771137237
-        },
-        {
-          "nome": "Silvaplana",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-GR:routes:routes-ice_mixed:0079",
               "nome": "Cascata Requiem per zia Domenica",
@@ -2390,8 +2192,8 @@
               ]
             }
           ],
-          "lat": 46.46257575,
-          "lon": 9.775943756
+          "lat": 46.44978551703967,
+          "lon": 9.80999479152227
         },
         {
           "nome": "Silvaplana",

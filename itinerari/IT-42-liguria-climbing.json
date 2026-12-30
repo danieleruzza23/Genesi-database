@@ -459,16 +459,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.42812112,
-          "lon": 8.629931623
-        },
-        {
-          "nome": "Monte Rama",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0017",
               "nome": "Mediterranea",
@@ -488,10 +479,30 @@
                 }
               ],
               "tipoRoccia": "basalto"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0021",
+              "nome": "Via Centrale del Vecchio",
+              "gradoObbligatorio": "3",
+              "gradoMassimo": "3",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/rama-monte-via-centrale-del-vecchio/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.3894304,
-          "lon": 8.6445575
+          "lat": 44.42812112,
+          "lon": 8.629931623
         },
         {
           "nome": "Monte Rama",
@@ -513,6 +524,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/rama-monte-sogno-dinverno-spigolo-so-al-campaniletto-del-rio-carbunea/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "basalto"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0022",
+              "nome": "Traversata delle 3 punte (versante SO al Castelletto del Rio Carbunea)",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/rama-monte-traversata-delle-3-punte-versante-so-al-castelletto-del-rio-carbunea/",
                   "siteName": null
                 }
               ],
@@ -546,16 +577,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.42421491,
-          "lon": 8.619703145
-        },
-        {
-          "nome": "Monte Rama",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0020",
               "nome": "Via dell’Acqua",
@@ -577,66 +599,8 @@
               "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.42378439,
-          "lon": 8.627683932
-        },
-        {
-          "nome": "Monte Rama",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0021",
-              "nome": "Via Centrale del Vecchio",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": "3",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/rama-monte-via-centrale-del-vecchio/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.42584239,
-          "lon": 8.622085418
-        },
-        {
-          "nome": "Monte Rama",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0022",
-              "nome": "Traversata delle 3 punte (versante SO al Castelletto del Rio Carbunea)",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/rama-monte-traversata-delle-3-punte-versante-so-al-castelletto-del-rio-carbunea/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.42962726,
-          "lon": 8.628730773
+          "lat": 44.42421491,
+          "lon": 8.619703145
         }
       ],
       "lat": null,
@@ -670,16 +634,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.59447828,
-          "lon": 9.014829397
-        },
-        {
-          "nome": "Biurca",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0024",
               "nome": "Titti",
@@ -701,8 +656,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.584654,
-          "lon": 9.022132
+          "lat": 44.59447828,
+          "lon": 9.014829397
         },
         {
           "nome": "Biurca sud",
@@ -728,16 +683,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.58447674,
-          "lon": 9.022865295
-        },
-        {
-          "nome": "Biurca sud",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0026",
               "nome": "Via dei Re",
@@ -759,8 +705,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.5862557,
-          "lon": 9.024845599999999
+          "lat": 44.58447674,
+          "lon": 9.022865295
         },
         {
           "nome": "Biurca sud",
@@ -1000,6 +946,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0036",
+              "nome": "Ipsilon",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-rocca-di-ipsilon/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.19749653,
@@ -1064,35 +1030,6 @@
           "lon": 8.368002847656255
         },
         {
-          "nome": "Rocca di Corno",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0036",
-              "nome": "Ipsilon",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-rocca-di-ipsilon/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19291294,
-          "lon": 8.364715576
-        },
-        {
           "nome": "Bric del Frate",
           "disciplina": "climbing",
           "esposizione": "ne",
@@ -1116,16 +1053,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.2070506,
-          "lon": 8.316809799999998
-        },
-        {
-          "nome": "Bric del Frate",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0038",
               "nome": "Lo Scorpione",
@@ -1147,8 +1075,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.20706807894043,
-          "lon": 8.318194702069084
+          "lat": 44.2070506,
+          "lon": 8.316809799999998
         },
         {
           "nome": "Bric Grigio",
@@ -1203,16 +1131,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19696831,
-          "lon": 8.3176589
-        },
-        {
-          "nome": "Montesordo, Placca di Mu",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0041",
               "nome": "Excalibur",
@@ -1234,8 +1153,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.197179450889266,
-          "lon": 8.317414819356594
+          "lat": 44.19696831,
+          "lon": 8.3176589
         },
         {
           "nome": "Rocca di Perti",
@@ -1272,85 +1191,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19426682,
-          "lon": 8.3066082
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0043",
-              "nome": "Aprosdoketon",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-aprosdoketon/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1462748",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19340526,
-          "lon": 8.313474655
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0044",
-              "nome": "Panta Rei",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 135.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-panta-rei/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1521113",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19605142,
-          "lon": 8.311843872
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0045",
               "nome": "Il Vecchio",
@@ -1376,103 +1217,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19371296,
-          "lon": 8.310170173
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0046",
-              "nome": "Pilastro Josephine con variante SuperWalter",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-pilastro-josephine-con-variante-superwalter/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19368219,
-          "lon": 8.311843872
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0047",
-              "nome": "Bruja Baracche",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-bruja-baracche/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19665132,
-          "lon": 8.310090866
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0048",
-              "nome": "Spigolo Nord",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": "3",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-spigolo-nord/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19611295,
-          "lon": 8.309311866
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0049",
               "nome": "Antica Osteria",
@@ -1492,171 +1237,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19433605,
-          "lon": 8.309805393
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0050",
-              "nome": "Via Avanzini-Rossa",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-avanzini-rossa/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1439744",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaAvanziniRossa/3/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19100516,
-          "lon": 8.311071395
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0051",
-              "nome": "Scrivure e Purchin",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-scrivure-e-purchin/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19648217,
-          "lon": 8.311500549
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0052",
-              "nome": "1977-2003",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-1997-2003/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19549758,
-          "lon": 8.31287384
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0053",
-              "nome": "Purchin",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-purchin/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19740522,
-          "lon": 8.309869766
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0054",
-              "nome": "La Barata",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-la-barata/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19388405958216,
-          "lon": 8.309751748956842
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0055",
               "nome": "Via dell’Edera",
@@ -1676,16 +1257,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19365142,
-          "lon": 8.308922946
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0056",
               "nome": "Canto del Navajo 2.0",
@@ -1725,16 +1297,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19481779999999,
-          "lon": 8.310210399999997
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0058",
               "nome": "Mariangela",
@@ -1760,16 +1323,602 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0066",
+              "nome": "Flavia 2.0",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 145.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-flavia-2-0/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0068",
+              "nome": "Ambigua + Antica Osteria + Ciao Angelo",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 190.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-ambigua-antica-osteria-ciao-angelo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0075",
+              "nome": "Carmen Russo",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-carmen-russo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0078",
+              "nome": "Muro del Pianto",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-dimuro-del-pianto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0080",
+              "nome": "Nadia",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nadia/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaNadia/212/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0081",
+              "nome": "Via di Tutti",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-divia-di-tutti/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0087",
+              "nome": "Flavia",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-flavia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.19334372,
-          "lon": 8.31167221
+          "lat": 44.19426682,
+          "lon": 8.3066082
+        },
+        {
+          "nome": "Rocca di Perti",
+          "disciplina": "climbing",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "IT-42:routes:routes-climbing:0043",
+              "nome": "Aprosdoketon",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-aprosdoketon/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1462748",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0044",
+              "nome": "Panta Rei",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 135.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-panta-rei/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1521113",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0047",
+              "nome": "Bruja Baracche",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-bruja-baracche/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0048",
+              "nome": "Spigolo Nord",
+              "gradoObbligatorio": "3",
+              "gradoMassimo": "3",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-spigolo-nord/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0050",
+              "nome": "Via Avanzini-Rossa",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 125.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-avanzini-rossa/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1439744",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaAvanziniRossa/3/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0051",
+              "nome": "Scrivure e Purchin",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-scrivure-e-purchin/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0052",
+              "nome": "1977-2003",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-1997-2003/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0053",
+              "nome": "Purchin",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-purchin/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0063",
+              "nome": "Chiodi di Garofano",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-chiodi-di-garofano/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0064",
+              "nome": "Allor quando il Cavalier Giovanni del Carretto Conobbe Brigida, sua Futura Sposa",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nord-allor-quando-il-cavalier-giovanni-del-carretto-conobbe-brigida-sua-futura-sposa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0065",
+              "nome": "Nonno Dino",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nonno-dino/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaNonnoDino/7/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0071",
+              "nome": "Attraverso il Fico",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-attraverso-il-fico/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0072",
+              "nome": "Camino dei Purchin",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-camino-dei-purchin/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0083",
+              "nome": "Nord-End",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-dinord-end/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0084",
+              "nome": "Nonno Dino + Vecchie Beline",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nonno-dino-vecchie-beline/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0086",
+              "nome": "L’Altra Faccia della Luna, attacco Opus III",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-laltra-faccia-della-luna-attacco-su-opus-iii/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0088",
+              "nome": "Vecchie Beline",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-vecchie-beline/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1439746",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0089",
+              "nome": "Via Anna Pagnini",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 85.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-via-anna-pagnini/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 44.19340526,
+          "lon": 8.313474655
         },
         {
           "nome": "Rocca di Perti",
           "disciplina": "climbing",
           "esposizione": "sw",
           "itinerari": [
+            {
+              "id": "IT-42:routes:routes-climbing:0046",
+              "nome": "Pilastro Josephine con variante SuperWalter",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-pilastro-josephine-con-variante-superwalter/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0054",
+              "nome": "La Barata",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-la-barata/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
             {
               "id": "IT-42:routes:routes-climbing:0059",
               "nome": "L’Altra Faccia del Vecchio",
@@ -1851,79 +2000,32 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.1948178,
-          "lon": 8.310210399999999
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
-              "id": "IT-42:routes:routes-climbing:0063",
-              "nome": "Chiodi di Garofano",
+              "id": "IT-42:routes:routes-climbing:0069",
+              "nome": "Via dei Sabipodi",
               "gradoObbligatorio": "5c",
               "gradoMassimo": "6a",
               "spittatura": null,
               "tiri": null,
-              "sviluppo": 150.0,
+              "sviluppo": 80.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
               "quotaMassima": null,
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-chiodi-di-garofano/",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-via-dei-sabipodi/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19504366,
-          "lon": 8.309345211
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
-              "id": "IT-42:routes:routes-climbing:0064",
-              "nome": "Allor quando il Cavalier Giovanni del Carretto Conobbe Brigida, sua Futura Sposa",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nord-allor-quando-il-cavalier-giovanni-del-carretto-conobbe-brigida-sua-futura-sposa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19562066,
-          "lon": 8.314075469
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0065",
-              "nome": "Nonno Dino",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
+              "id": "IT-42:routes:routes-climbing:0073",
+              "nome": "Il Dente",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
               "spittatura": null,
               "tiri": null,
               "sviluppo": 120.0,
@@ -1933,49 +2035,95 @@
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nonno-dino/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaNonnoDino/7/",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-il-dente/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19535904,
-          "lon": 8.346225585
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
-              "id": "IT-42:routes:routes-climbing:0066",
-              "nome": "Flavia 2.0",
+              "id": "IT-42:routes:routes-climbing:0074",
+              "nome": "L’altra Faccia della Luna",
               "gradoObbligatorio": "6a+",
               "gradoMassimo": "6c",
               "spittatura": null,
               "tiri": null,
-              "sviluppo": 145.0,
+              "sviluppo": 125.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
               "quotaMassima": null,
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-flavia-2-0/",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-laltra-faccia-della-luna/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0079",
+              "nome": "Le Due Generazioni",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 85.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-le-due-generazioni/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0082",
+              "nome": "Osteria dei Matti",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-osteria-dei-matti/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0085",
+              "nome": "L’Ultimo Ringo",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-lultimo-ringo/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.19502066,
-          "lon": 8.311758041
+          "lat": 44.19368219,
+          "lon": 8.311843872
         },
         {
           "nome": "Rocca di Perti",
@@ -2001,68 +2149,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0077",
+              "nome": "Luisella",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-luisella/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.19263601616146,
           "lon": 8.311125040054321
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0068",
-              "nome": "Ambigua + Antica Osteria + Ciao Angelo",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 190.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-ambigua-antica-osteria-ciao-angelo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.194487781915534,
-          "lon": 8.309582055622498
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0069",
-              "nome": "Via dei Sabipodi",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-via-dei-sabipodi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19220514,
-          "lon": 8.311786022
         },
         {
           "nome": "Rocca di Perti",
@@ -2102,151 +2212,6 @@
         {
           "nome": "Rocca di Perti",
           "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0071",
-              "nome": "Attraverso il Fico",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-attraverso-il-fico/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19715907,
-          "lon": 8.310556411
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0072",
-              "nome": "Camino dei Purchin",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-camino-dei-purchin/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19475912,
-          "lon": 8.313217163
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0073",
-              "nome": "Il Dente",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-il-dente/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19510877182698,
-          "lon": 8.309251106031045
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0074",
-              "nome": "L’altra Faccia della Luna",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 125.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-laltra-faccia-della-luna/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19155904,
-          "lon": 8.310470581
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0075",
-              "nome": "Carmen Russo",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-carmen-russo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.194661862605976,
-          "lon": 8.308549620919647
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
           "esposizione": "nw",
           "itinerari": [
             {
@@ -2272,394 +2237,6 @@
           ],
           "lat": 44.19445143,
           "lon": 8.310899734
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0077",
-              "nome": "Luisella",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-luisella/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19333603,
-          "lon": 8.312326669
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0078",
-              "nome": "Muro del Pianto",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-dimuro-del-pianto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19272832,
-          "lon": 8.311071395
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0079",
-              "nome": "Le Due Generazioni",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 85.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-le-due-generazioni/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1689028,
-          "lon": 8.3416211
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0080",
-              "nome": "Nadia",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nadia/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-RoccaPerti-viaNadia/212/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19485143,
-          "lon": 8.309290409
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0081",
-              "nome": "Via di Tutti",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-divia-di-tutti/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19300525,
-          "lon": 8.311843872
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0082",
-              "nome": "Osteria dei Matti",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-osteria-dei-matti/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.18183464,
-          "lon": 8.317337036
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0083",
-              "nome": "Nord-End",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-dinord-end/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19337449,
-          "lon": 8.315191268
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0084",
-              "nome": "Nonno Dino + Vecchie Beline",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-nonno-dino-vecchie-beline/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19500528,
-          "lon": 8.317251205
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0085",
-              "nome": "L’Ultimo Ringo",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-lultimo-ringo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19445143,
-          "lon": 8.310813903
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0086",
-              "nome": "L’Altra Faccia della Luna, attacco Opus III",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-laltra-faccia-della-luna-attacco-su-opus-iii/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19371296,
-          "lon": 8.309912681
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0087",
-              "nome": "Flavia",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-flavia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19514374,
-          "lon": 8.309226036
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0088",
-              "nome": "Vecchie Beline",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-vecchie-beline/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1439746",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.1953822,
-          "lon": 8.31102848
-        },
-        {
-          "nome": "Rocca di Perti",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0089",
-              "nome": "Via Anna Pagnini",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 85.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/perti-rocca-di-via-anna-pagnini/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19746675,
-          "lon": 8.309869766
         },
         {
           "nome": "Rocca di Perti - Via con la Pioggia",
@@ -2719,16 +2296,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1984082316551,
-          "lon": 8.328940327342993
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0092",
               "nome": "Via Lunga con variante di dx",
@@ -2748,16 +2316,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19840477930762,
-          "lon": 8.32894528836059
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0093",
               "nome": "INPS",
@@ -2808,16 +2367,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19863592,
-          "lon": 8.328709602
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0095",
               "nome": "Mio Nome + Vaccari + Joe Falchetto + Pajer",
@@ -2837,16 +2387,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19946662,
-          "lon": 8.328666687
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0096",
               "nome": "Un Tempo Piccolo",
@@ -2866,16 +2407,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.20017191,
-          "lon": 8.32941203
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0097",
               "nome": "Grimonett",
@@ -2906,16 +2438,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19860278673093,
-          "lon": 8.32900682834178
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0098",
               "nome": "Super-Vaccari",
@@ -2935,16 +2458,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19989736,
-          "lon": 8.328795433
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0099",
               "nome": "Slash + Catarifrangente",
@@ -3057,16 +2571,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.197681966935306,
-          "lon": 8.32872569505633
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0104",
               "nome": "Calcagni",
@@ -3092,16 +2597,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.198558619880615,
-          "lon": 8.328974265061108
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0105",
               "nome": "Via Vaccari",
@@ -3126,45 +2622,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19918972,
-          "lon": 8.329224586
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0106",
-              "nome": "Line",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": 10,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-line/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19938962,
-          "lon": 8.328973617
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0107",
               "nome": "Catarifrangente",
@@ -3189,16 +2647,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19856139169972,
-          "lon": 8.328977849846337
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0108",
               "nome": "Zahnwehherrgott",
@@ -3224,16 +2673,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19894359,
-          "lon": 8.329353332
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0109",
               "nome": "Fivy",
@@ -3258,10 +2698,399 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0111",
+              "nome": "Via Lunga con variante di sinistra",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 16,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-lunga-originale-e-variante-diretta-di-uscita-di-sinistra/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0114",
+              "nome": "Via del Belenus + Attraverso Pianarella",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 14,
+              "sviluppo": 600.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-del-belenus-attraverso-pianarella/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0115",
+              "nome": "L’Impari Lotta del Conte di Montesordo e del Drago Sanguineo",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-limpari-lotta-del-conte-di-montesordo-e-del-drago-sanguineo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0117",
+              "nome": "Fivy + Catarifrangente",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-fivy-catarifrangente/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0119",
+              "nome": "L’Antro Vergognoso",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarellabric-lantro-vergognoso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0120",
+              "nome": "GNI",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gni/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaGni/679/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/281547",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0121",
+              "nome": "Paperino",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-paperino/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0123",
+              "nome": "Fivy con uscita su Amico con l’Ombrello",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 2,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-fivy-con-uscita-su-amico-con-lombrello/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0124",
+              "nome": "Impedimento Sterico",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": 11,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-impedimento-sterico/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaImpedimentoSterico/611/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0126",
+              "nome": "Via Oliva",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-oliva/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0127",
+              "nome": "Joe Falchetto luma le pupe",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-joe-falchetto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0128",
+              "nome": "Gibbo",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gibbo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0131",
+              "nome": "Mio Nome + Joe Falchetto + Vaccari",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome-joe-falchetto-vaccari/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.19958969,
-          "lon": 8.329010009
+          "lat": 44.1984082316551,
+          "lon": 8.328940327342993
+        },
+        {
+          "nome": "Bric Pianarella",
+          "disciplina": "climbing",
+          "esposizione": "sw",
+          "itinerari": [
+            {
+              "id": "IT-42:routes:routes-climbing:0106",
+              "nome": "Line",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": 10,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-line/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0112",
+              "nome": "Mio Nome",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaMioNome/582/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0118",
+              "nome": "Via Gianni Pajer",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gianni-pajer/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0122",
+              "nome": "L’impero dei Sensi",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 260.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-limpero-dei-sensi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0125",
+              "nome": "Mio Nome + Calcagni",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome-calcagni/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 44.19938962,
+          "lon": 8.328973617
         },
         {
           "nome": "Bric Pianarella",
@@ -3305,69 +3134,6 @@
         {
           "nome": "Bric Pianarella",
           "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0111",
-              "nome": "Via Lunga con variante di sinistra",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 16,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-lunga-originale-e-variante-diretta-di-uscita-di-sinistra/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19968199,
-          "lon": 8.329267501
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0112",
-              "nome": "Mio Nome",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaMioNome/582/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19839510312553,
-          "lon": 8.328939198884386
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
           "esposizione": "n",
           "itinerari": [
             {
@@ -3397,64 +3163,6 @@
         {
           "nome": "Bric Pianarella",
           "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0114",
-              "nome": "Via del Belenus + Attraverso Pianarella",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 14,
-              "sviluppo": 600.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-del-belenus-attraverso-pianarella/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.198869063654406,
-          "lon": 8.329018986754017
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0115",
-              "nome": "L’Impari Lotta del Conte di Montesordo e del Drago Sanguineo",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-limpari-lotta-del-conte-di-montesordo-e-del-drago-sanguineo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19995889,
-          "lon": 8.329524993
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
           "esposizione": "nw",
           "itinerari": [
             {
@@ -3476,379 +3184,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19838109079485,
-          "lon": 8.328981490489964
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0117",
-              "nome": "Fivy + Catarifrangente",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-fivy-catarifrangente/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19946662,
-          "lon": 8.329342603
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0118",
-              "nome": "Via Gianni Pajer",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gianni-pajer/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19925126,
-          "lon": 8.329010009
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0119",
-              "nome": "L’Antro Vergognoso",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarellabric-lantro-vergognoso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.198445068016014,
-          "lon": 8.328976063459939
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0120",
-              "nome": "GNI",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gni/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaGni/679/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/281547",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.198481700764745,
-          "lon": 8.329004644663023
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0121",
-              "nome": "Paperino",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-paperino/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1984589095416,
-          "lon": 8.328988551966567
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0122",
-              "nome": "L’impero dei Sensi",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 260.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-limpero-dei-sensi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19894359,
-          "lon": 8.329042196
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0123",
-              "nome": "Fivy con uscita su Amico con l’Ombrello",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 2,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-fivy-con-uscita-su-amico-con-lombrello/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19930144527054,
-          "lon": 8.328866385845828
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0124",
-              "nome": "Impedimento Sterico",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": 11,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-impedimento-sterico/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Finale-BricPianarella-viaImpedimentoSterico/611/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.198484409019386,
-          "lon": 8.32897967651859
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0125",
-              "nome": "Mio Nome + Calcagni",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome-calcagni/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19838978,
-          "lon": 8.328752517
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0126",
-              "nome": "Via Oliva",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-via-oliva/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1978205,
-          "lon": 8.327342834
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0127",
-              "nome": "Joe Falchetto luma le pupe",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-joe-falchetto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19875898,
-          "lon": 8.328924179
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0128",
-              "nome": "Gibbo",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-gibbo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19955892,
-          "lon": 8.328237533
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0129",
               "nome": "Slash + Catarifrangente + Pantera Rosa",
@@ -3868,16 +3204,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19835329933775,
-          "lon": 8.328924179015637
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0130",
               "nome": "Mio Nome + Joe Falchetto + Non ci Resta che Piangere",
@@ -3899,37 +3226,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.19857531436604,
-          "lon": 8.32898861752029
-        },
-        {
-          "nome": "Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0131",
-              "nome": "Mio Nome + Joe Falchetto + Vaccari",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pianarella-bric-mio-nome-joe-falchetto-vaccari/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19980506,
-          "lon": 8.32845211
+          "lat": 44.19838109079485,
+          "lon": 8.328981490489964
         },
         {
           "nome": "Bric Pianarella - Joe falchetto + Gianni Payer",
@@ -3984,16 +3282,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1958211,
-          "lon": 8.321034799999998
-        },
-        {
-          "nome": "Bric Scimarco",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0136",
               "nome": "Bauhaus",
@@ -4015,8 +3304,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.20306622016065,
-          "lon": 8.32901000945799
+          "lat": 44.1958211,
+          "lon": 8.321034799999998
         },
         {
           "nome": "Bric Scimarco",
@@ -4100,16 +3389,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.20271881712644,
-          "lon": 8.329158537756092
-        },
-        {
-          "nome": "Bric Spaventaggi",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0140",
               "nome": "Popolo Migratore",
@@ -4129,16 +3409,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.19956949950797,
-          "lon": 8.31332646850889
-        },
-        {
-          "nome": "Bric Spaventaggi",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0141",
               "nome": "Superpanza",
@@ -4163,16 +3434,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.20468564453338,
-          "lon": 8.328706700644926
-        },
-        {
-          "nome": "Bric Spaventaggi",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0142",
               "nome": "Emma",
@@ -4194,8 +3456,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.20398916,
-          "lon": 8.330168724
+          "lat": 44.20271881712644,
+          "lon": 8.329158537756092
         },
         {
           "nome": "Valle Pora, Rocce dell’Orera",
@@ -4328,16 +3590,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.197681966935306,
-          "lon": 8.32872569505633
-        },
-        {
-          "nome": "Finale Ligure, Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0148",
               "nome": "via dell'Amicizia",
@@ -4357,16 +3610,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.197681966935306,
-          "lon": 8.32872569505633
-        },
-        {
-          "nome": "Finale Ligure, Bric Pianarella",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0149",
               "nome": "via Impari lotta del Conte di Montesordo e del Drago Sanguineo",
@@ -4540,16 +3784,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.44646505,
-          "lon": 8.694805469
-        },
-        {
-          "nome": "bastione occidentale",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0154",
               "nome": "Dente del Folletto o Via del Civre",
@@ -4571,8 +3806,8 @@
               "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.44841049,
-          "lon": 8.694075908
+          "lat": 44.44646505,
+          "lon": 8.694805469
         }
       ],
       "lat": null,
@@ -4635,16 +3870,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.44896961,
-          "lon": 8.708774414
-        },
-        {
-          "nome": "Bric di Castelnegro - Cresta della Gava",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0157",
               "nome": "Lunghe Ombre",
@@ -4666,8 +3892,8 @@
               "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.44917641,
-          "lon": 8.708248701
+          "lat": 44.44896961,
+          "lon": 8.708774414
         },
         {
           "nome": "Bric di Castelnegro - Cresta della Gava",
@@ -4780,16 +4006,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.43856013,
-          "lon": 8.70950818
-        },
-        {
-          "nome": "Rocche du Prou Ballou",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0162",
               "nome": "Via Catte",
@@ -4811,8 +4028,8 @@
               "tipoRoccia": "quarzite"
             }
           ],
-          "lat": 44.43265644840827,
-          "lon": 8.723606324015627
+          "lat": 44.43856013,
+          "lon": 8.70950818
         }
       ],
       "lat": null,
@@ -4920,6 +4137,26 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0168",
+              "nome": "Via della Parete Est",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 800.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/aia-rocca-dell-via-della-parete-est/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
           "lat": 44.16679332,
@@ -4949,16 +4186,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.16706034,
-          "lon": 8.206014633
-        },
-        {
-          "nome": "Rocca dell’Aia",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0167",
               "nome": "Via Frangia",
@@ -4984,45 +4212,7 @@
               ],
               "tipoRoccia": "conglomerato",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.16827093,
-          "lon": 8.209182777
-        },
-        {
-          "nome": "Rocca dell’Aia",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0168",
-              "nome": "Via della Parete Est",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 800.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/aia-rocca-dell-via-della-parete-est/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 44.16661397,
-          "lon": 8.204727172
-        },
-        {
-          "nome": "Rocca dell’Aia",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0169",
               "nome": "Via Yetina",
@@ -5042,10 +4232,30 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0171",
+              "nome": "Via dei Camini",
+              "gradoObbligatorio": "3",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/aia-rocca-dell-via-dei-camini/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "conglomerato"
             }
           ],
-          "lat": 44.16634108,
-          "lon": 8.206017211
+          "lat": 44.16706034,
+          "lon": 8.206014633
         },
         {
           "nome": "Rocca dell’Aia",
@@ -5075,35 +4285,6 @@
           ],
           "lat": 44.16759241,
           "lon": 8.209297024
-        },
-        {
-          "nome": "Rocca dell’Aia",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0171",
-              "nome": "Via dei Camini",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/aia-rocca-dell-via-dei-camini/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.16890732,
-          "lon": 8.206272124
         },
         {
           "nome": "Scoglio dell’Avetta",
@@ -5282,6 +4463,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0179",
+              "nome": "Salto nel Blu",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/scogliera-di-moneglia-salto-nel-blu/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.238278,
@@ -5315,35 +4516,6 @@
           ],
           "lat": 44.2383172,
           "lon": 9.4912607
-        },
-        {
-          "nome": "Scogliera di Moneglia",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0179",
-              "nome": "Salto nel Blu",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/scogliera-di-moneglia-salto-nel-blu/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.238279,
-          "lon": 9.491221
         }
       ],
       "lat": null,
@@ -5383,16 +4555,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.19645215464815,
-          "lon": 8.425098928528806
-        },
-        {
-          "nome": "Capo Noli",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0181",
               "nome": "In Sciö Bolezùmme",
@@ -5412,16 +4575,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.1934265,
-          "lon": 8.4228307
-        },
-        {
-          "nome": "Capo Noli",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0182",
               "nome": "Cercando sul Mare",
@@ -5443,8 +4597,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.19342494,
-          "lon": 8.42313998
+          "lat": 44.19645215464815,
+          "lon": 8.425098928528806
         },
         {
           "nome": "Capo Noli (m.20)",
@@ -5593,6 +4747,26 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0213",
+              "nome": "diretta al Tetto con uscita sul Tetto",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monte-via-diretta-al-tetto-con-uscita-sul-tetto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "conglomerato"
             }
           ],
           "lat": 44.2184382,
@@ -5622,16 +4796,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.2136054070233,
-          "lon": 8.332372843260973
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0189",
               "nome": "Via del Tetto",
@@ -5651,16 +4816,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.216294,
-          "lon": 8.335061
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0190",
               "nome": "Grillomania",
@@ -5680,16 +4836,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.214093341488955,
-          "lon": 8.332656697258
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0198",
               "nome": "Il Gufo",
@@ -5709,16 +4856,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21252566,
-          "lon": 8.331938982
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0199",
               "nome": "Fessura Machetto",
@@ -5738,16 +4876,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.211638936331624,
-          "lon": 8.331565903612832
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0200",
               "nome": "Diedro Rosso",
@@ -5767,16 +4896,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21334079,
-          "lon": 8.333301544
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0201",
               "nome": "Spigolo della Meteora + Via Gabi",
@@ -5796,16 +4916,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.20828433,
-          "lon": 8.331133454
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0202",
               "nome": "Parete Ovest della Meteora",
@@ -5825,16 +4936,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.20858898,
-          "lon": 8.331134138
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0203",
               "nome": "Anthydral + Mai Più + Ottico + Diedro Rosso",
@@ -5854,16 +4956,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21248687435453,
-          "lon": 8.331659218062079
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0204",
               "nome": "Aspettando il Sole",
@@ -5883,10 +4976,110 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0209",
+              "nome": "Via di Lì + Via Separina e Matilde",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 1,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monte-via-di-li-via-separina-e-matilde/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0210",
+              "nome": "Traversata del Campanile, Spigolo sud + Fessura della Tarantola",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monte-traversata-del-campanile-spigolo-sud-fessura-della-tarantola/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "conglomerato"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0211",
+              "nome": "Zandoninik",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monte-zandoninik/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0212",
+              "nome": "Dottor Faust",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monte-dottor-faust/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0214",
+              "nome": "Per Colpa di Chi",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 90.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cucco-monteper-colpa-di-chi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "conglomerato"
             }
           ],
-          "lat": 44.21311394,
-          "lon": 8.332015848
+          "lat": 44.2136054070233,
+          "lon": 8.332372843260973
         },
         {
           "nome": "Monte Cucco",
@@ -5918,180 +5111,6 @@
           "lon": 8.331413269
         },
         {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0209",
-              "nome": "Via di Lì + Via Separina e Matilde",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 1,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monte-via-di-li-via-separina-e-matilde/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21529,
-          "lon": 8.331532000000001
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0210",
-              "nome": "Traversata del Campanile, Spigolo sud + Fessura della Tarantola",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monte-traversata-del-campanile-spigolo-sud-fessura-della-tarantola/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21197891,
-          "lon": 8.331724045
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0211",
-              "nome": "Zandoninik",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monte-zandoninik/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.21137327,
-          "lon": 8.349302171
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0212",
-              "nome": "Dottor Faust",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monte-dottor-faust/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.21130605,
-          "lon": 8.349341814
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0213",
-              "nome": "diretta al Tetto con uscita sul Tetto",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monte-via-diretta-al-tetto-con-uscita-sul-tetto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21403288,
-          "lon": 8.331735134
-        },
-        {
-          "nome": "Monte Cucco",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0214",
-              "nome": "Per Colpa di Chi",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 90.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cucco-monteper-colpa-di-chi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.21467873,
-          "lon": 8.332321014
-        },
-        {
           "nome": "Bric del Frate",
           "disciplina": "climbing",
           "esposizione": "e",
@@ -6115,16 +5134,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.20735141,
-          "lon": 8.319903237
-        },
-        {
-          "nome": "Bric del Frate",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0216",
               "nome": "Vita d’Artista",
@@ -6146,8 +5156,8 @@
               "tipoRoccia": "conglomerato"
             }
           ],
-          "lat": 44.20712628,
-          "lon": 8.319322251
+          "lat": 44.20735141,
+          "lon": 8.319903237
         }
       ],
       "lat": null,
@@ -6334,6 +5344,166 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0225",
+              "nome": "Chi Vuol Essere Lieto…… Sia",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 1,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-chi-vuol-essere-lieto-sia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0227",
+              "nome": "Kimera",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-kimera/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0228",
+              "nome": "Mas y Mas",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-mas-y-mas/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0230",
+              "nome": "Angina Pectoris",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 7,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-angina-pectoris/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0231",
+              "nome": "Tempi Duri",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/parete-striata-muzzerone-tempi-duri/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0233",
+              "nome": "Tramontana",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-via-tramontana/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0234",
+              "nome": "Ultimo Volo per Miami",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-ultimo-volo-per-miami/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0235",
+              "nome": "Powa",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-powa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.05309709568171,
@@ -6363,45 +5533,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05259203876877,
-          "lon": 9.829031984069836
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0225",
-              "nome": "Chi Vuol Essere Lieto…… Sia",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 1,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-chi-vuol-essere-lieto-sia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05308167016592,
-          "lon": 9.828257559786614
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0226",
               "nome": "Siddharta",
@@ -6421,74 +5553,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.053228795251975,
-          "lon": 9.828327164687737
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0227",
-              "nome": "Kimera",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-kimera/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.0530045663788,
-          "lon": 9.828515052489974
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0228",
-              "nome": "Mas y Mas",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-mas-y-mas/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05340435291377,
-          "lon": 9.828318052284226
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0229",
               "nome": "Sincronicità",
@@ -6508,74 +5573,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.053158698174244,
-          "lon": 9.828382100163585
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0230",
-              "nome": "Angina Pectoris",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-angina-pectoris/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.053066252660564,
-          "lon": 9.828450679424575
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0231",
-              "nome": "Tempi Duri",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/parete-striata-muzzerone-tempi-duri/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.053432925174135,
-          "lon": 9.82847379895019
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0232",
               "nome": "Supernova",
@@ -6597,95 +5595,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.05305083142982,
-          "lon": 9.828407763884014
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0233",
-              "nome": "Tramontana",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-via-tramontana/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05311251721709,
-          "lon": 9.828515052752444
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0234",
-              "nome": "Ultimo Volo per Miami",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-ultimo-volo-per-miami/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.052973723315056,
-          "lon": 9.8284721369658
-        },
-        {
-          "nome": "Parete Striata",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0235",
-              "nome": "Powa",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/muzzerone-parete-striata-powa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05351308939016,
-          "lon": 9.828141026489243
+          "lat": 44.05259203876877,
+          "lon": 9.829031984069836
         },
         {
           "nome": "Parete delle Meraviglie",
@@ -6711,16 +5622,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.05765318527679,
-          "lon": 9.824761443130479
-        },
-        {
-          "nome": "Parete delle Meraviglie",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0237",
               "nome": "Excalibur",
@@ -6742,8 +5644,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.05771557709502,
-          "lon": 9.824830856246093
+          "lat": 44.05765318527679,
+          "lon": 9.824761443130479
         },
         {
           "nome": "Parete delle Meraviglie",
@@ -7054,6 +5956,46 @@
                 }
               ],
               "tipoRoccia": "basalto"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0249",
+              "nome": "Diedro Barbara + Doppio Rhum",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-diedro-barbara-doppio-rhum/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "basalto"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0253",
+              "nome": "Via di Paolo",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-via-di-paolo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 44.547958955442134,
@@ -7083,45 +6025,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.54096647,
-          "lon": 9.484934806
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0249",
-              "nome": "Diedro Barbara + Doppio Rhum",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-diedro-barbara-doppio-rhum/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54885761161615,
-          "lon": 9.48296070098877
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0250",
               "nome": "Il Ritorno di Lucifero",
@@ -7141,16 +6045,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54093588,
-          "lon": 9.490127563
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0251",
               "nome": "Via Giovanni Cordani",
@@ -7170,16 +6065,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54206456,
-          "lon": 9.489719867
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0252",
               "nome": "Indiana Giones",
@@ -7199,39 +6085,30 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54245761,
-          "lon": 9.488807916
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
-              "id": "IT-42:routes:routes-climbing:0253",
-              "nome": "Via di Paolo",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5a",
+              "id": "IT-42:routes:routes-climbing:0256",
+              "nome": "Plaisir Diabolique",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "7a",
               "spittatura": null,
               "tiri": null,
-              "sviluppo": 130.0,
+              "sviluppo": 175.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
               "quotaMassima": null,
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-via-di-paolo/",
+                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-plaisir-diabolique/",
                   "siteName": null
                 }
               ],
-              "tipoRoccia": "calcare"
+              "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.55316975,
-          "lon": 9.470043182
+          "lat": 44.54096647,
+          "lon": 9.484934806
         },
         {
           "nome": "Rocca del Prete",
@@ -7257,16 +6134,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54592149,
-          "lon": 9.483416676
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0255",
               "nome": "Via Vali",
@@ -7288,37 +6156,8 @@
               "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.54594443,
-          "lon": 9.483304023
-        },
-        {
-          "nome": "Rocca del Prete",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0256",
-              "nome": "Plaisir Diabolique",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 175.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/prete-rocca-del-plaisir-diabolique/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.54220518,
-          "lon": 9.491957988
+          "lat": 44.54592149,
+          "lon": 9.483416676
         },
         {
           "nome": "Rocca del Prete - Spigolo Nord",
@@ -7543,16 +6382,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.144137,
-          "lon": 8.201144
-        },
-        {
-          "nome": "Toirano, Paretone",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0266",
               "nome": "Il Buon Samaritano",
@@ -7574,8 +6404,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.14333231275405,
-          "lon": 8.200676153442398
+          "lat": 44.144137,
+          "lon": 8.201144
         },
         {
           "nome": "Rocca dell’Ulivo",
@@ -7601,16 +6431,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 44.13540624,
-          "lon": 8.200263977
-        },
-        {
-          "nome": "Rocca dell’Ulivo",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0268",
               "nome": "Hotel Varatella",
@@ -7636,16 +6457,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 44.13599144,
-          "lon": 8.2000494
-        },
-        {
-          "nome": "Rocca dell’Ulivo",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0269",
               "nome": "La Panoramica",
@@ -7667,8 +6479,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 44.13586824,
-          "lon": 8.200092315
+          "lat": 44.13540624,
+          "lon": 8.200263977
         }
       ],
       "lat": null,
@@ -7731,16 +6543,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.9933943,
-          "lon": 7.739802999999999
-        },
-        {
-          "nome": "Paretone di Loreto",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0272",
               "nome": "Festival",
@@ -7766,16 +6569,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 43.99299974,
-          "lon": 7.739782333
-        },
-        {
-          "nome": "Paretone di Loreto",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0273",
               "nome": "Nonna Italia",
@@ -7795,16 +6589,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.993176,
-          "lon": 7.739728
-        },
-        {
-          "nome": "Paretone di Loreto",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0274",
               "nome": "Via delle Winx",
@@ -7830,16 +6615,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 43.9931761,
-          "lon": 7.7397279
-        },
-        {
-          "nome": "Paretone di Loreto",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0275",
               "nome": "Via delle Streghe",
@@ -7866,8 +6642,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 43.99485217,
-          "lon": 7.736692428
+          "lat": 43.9933943,
+          "lon": 7.739802999999999
         },
         {
           "nome": "Paretone di Loreto",
@@ -8178,6 +6954,26 @@
                 }
               ],
               "tipoRoccia": "basalto"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0293",
+              "nome": "Bulletproof",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": 3,
+              "sviluppo": 50.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/canaloni-rocca-dei-bulletproof/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "basalto"
             }
           ],
           "lat": 44.45556367,
@@ -8236,16 +7032,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.45527649,
-          "lon": 8.629922832
-        },
-        {
-          "nome": "Rocca dei Canaloni",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0289",
               "nome": "Bocca di Lupo",
@@ -8288,8 +7075,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 44.45523293,
-          "lon": 8.629872413
+          "lat": 44.45527649,
+          "lon": 8.629922832
         },
         {
           "nome": "Rocca dei Canaloni",
@@ -8315,16 +7102,7 @@
                 }
               ],
               "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.46186280267421,
-          "lon": 8.626674816828253
-        },
-        {
-          "nome": "Rocca dei Canaloni",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0292",
               "nome": "Scottish Style",
@@ -8346,37 +7124,8 @@
               "tipoRoccia": "basalto"
             }
           ],
-          "lat": 44.45637544,
-          "lon": 8.632470932
-        },
-        {
-          "nome": "Rocca dei Canaloni",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0293",
-              "nome": "Bulletproof",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": 3,
-              "sviluppo": 50.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/canaloni-rocca-dei-bulletproof/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "basalto"
-            }
-          ],
-          "lat": 44.46172564453677,
-          "lon": 8.626645101847576
+          "lat": 44.46186280267421,
+          "lon": 8.626674816828253
         },
         {
           "nome": "Dente del Faiallo",
@@ -8476,16 +7225,7 @@
                 }
               ],
               "tipoRoccia": "conglomerato"
-            }
-          ],
-          "lat": 44.22004598,
-          "lon": 8.364801406
-        },
-        {
-          "nome": "Rocca degli Uccelli",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0297",
               "nome": "Spigolo Nord",
@@ -8510,10 +7250,35 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-42:routes:routes-climbing:0299",
+              "nome": "Via Vaccari",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/uccelli-rocca-degli-via-vaccari/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/288332",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "andesite-e-riolite"
             }
           ],
-          "lat": 44.21235648,
-          "lon": 8.360424041
+          "lat": 44.22004598,
+          "lon": 8.364801406
         },
         {
           "nome": "Rocca degli Uccelli",
@@ -8543,40 +7308,6 @@
           ],
           "lat": 44.212418,
           "lon": 8.360552787
-        },
-        {
-          "nome": "Rocca degli Uccelli",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-42:routes:routes-climbing:0299",
-              "nome": "Via Vaccari",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/uccelli-rocca-degli-via-vaccari/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/288332",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "andesite-e-riolite"
-            }
-          ],
-          "lat": 44.2287465,
-          "lon": 8.3644899
         },
         {
           "nome": "Rocca degli Uccelli",
@@ -8894,16 +7625,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": null,
-          "lon": null
-        },
-        {
-          "nome": "Pilastro della Discordia, parete Ovest",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-climbing:0325",
               "nome": "via Quattro passi nel fantastico",

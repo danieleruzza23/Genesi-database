@@ -8,13 +8,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - Dachstein Normalweg von der Simonyhütte",
           "disciplina": "mountaineering",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0006",
-              "nome": "Dachstein Normalweg von der Simonyhütte",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -44,7 +44,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schneebergwand : 8. Turm",
+          "nome": "Schneebergwand - 8. Turm - SO-Pfeiler (Pilier Sud-Est)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.479883,
@@ -52,7 +52,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0001",
-              "nome": "SO-Pfeiler (Pilier Sud-Est)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": "P1+",
@@ -80,7 +80,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Adamekhütte",
+          "nome": "Adamekhütte - Lilipfeiler",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.492234,
@@ -88,7 +88,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0002",
-              "nome": "Lilipfeiler",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": "P1+",
@@ -116,7 +116,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Niedere Schreiberwand",
+          "nome": "Niedere Schreiberwand - Diagonale",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.494279,
@@ -124,7 +124,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0003",
-              "nome": "Diagonale",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D-",
               "spittatura": "P1+",
@@ -152,7 +152,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Torstein",
+          "nome": "Torstein - Arête SE (Voie Normale)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.4735,
@@ -160,7 +160,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0004",
-              "nome": "Arête SE (Voie Normale)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": "P4",
@@ -178,6 +178,34 @@
               ]
             }
           ]
+        },
+        {
+          "nome": "Torstein - Eisrinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.475643,
+          "lon": 13.587728,
+          "itinerari": [
+            {
+              "id": "AT-4:routes:routes-mountaineering:0007",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "AD-",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2948,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1100156",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ],
       "lat": null,
@@ -188,7 +216,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Grosser Priel",
+          "nome": "Grosser Priel - Traversée depuis le Kleiner Priel (Priel Überschreitung)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.735196,
@@ -196,7 +224,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-mountaineering:0005",
-              "nome": "traversée depuis le Kleiner Priel (Priel Überschreitung)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -214,6 +242,106 @@
               ]
             }
           ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Hinterstoder",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Temlberg Ostrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "AT-4:routes:routes-mountaineering:0008",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2331.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/temlberg-ostrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.691876,
+          "lon": 14.138821
+        },
+        {
+          "nome": "Feuertalberg SO - Rinne und Meisenbergrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "AT-4:routes:routes-mountaineering:0009",
+              "nome": "Sud-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2376.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/feuertalberg-so-rinne-und-meisenbergrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.691862,
+          "lon": 14.138941
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Spital am Pyhrn",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Großer Pyhrgas - SW-Flanke u. Hasenbergrinne",
+          "disciplina": "mountaineering",
+          "esposizione": "sw",
+          "itinerari": [
+            {
+              "id": "AT-4:routes:routes-mountaineering:0010",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2244.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/grosser-pyhrgas-sw-flanke-u-hasenbergrinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.639382,
+          "lon": 14.365961
         }
       ],
       "lat": null,

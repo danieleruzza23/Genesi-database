@@ -8,13 +8,13 @@
       "paese": "SE",
       "pareti": [
         {
-          "nome": "Kungsleden - voie royale: Abisko > Saltoluokta",
+          "nome": "Kungsleden - Voie royale - Abisko > Saltoluokta",
           "disciplina": "skialp",
           "esposizione": "N",
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0001",
-              "nome": "Kungsleden - voie royale: Abisko > Saltoluokta",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -36,13 +36,13 @@
           "lon": 18.828945
         },
         {
-          "nome": "Tuolpagorni en traversée : montée face W - descente par le cratère",
+          "nome": "Tuolpagorni en traversée - Montée face W - descente par le cratère",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0002",
-              "nome": "Tuolpagorni en traversée : montée face W - descente par le cratère",
+              "nome": "Ovest",
               "gradoObbligatorio": "4.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -70,7 +70,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0003",
-              "nome": "Nordkalottleden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -98,7 +98,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0004",
-              "nome": "Arête W",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -126,7 +126,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0005",
-              "nome": "depuis Nallö",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -154,7 +154,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0006",
-              "nome": "Last In Line",
+              "nome": "Est",
               "gradoObbligatorio": "5.4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -182,7 +182,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0007",
-              "nome": "Virran Ränni",
+              "nome": "Est",
               "gradoObbligatorio": "5.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -204,41 +204,13 @@
           "lon": 18.498837
         },
         {
-          "nome": "couloir Rullevarre",
-          "disciplina": "skialp",
-          "esposizione": "E",
-          "itinerari": [
-            {
-              "id": "SE-BD:routes:routes-skialp:0008",
-              "nome": "couloir Rullevarre",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1706.0,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1297346",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 67.882382,
-          "lon": 18.498837
-        },
-        {
           "nome": "versant N",
           "disciplina": "skialp",
           "esposizione": "N",
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0009",
-              "nome": "versant N",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -266,7 +238,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0010",
-              "nome": "Jojoleden",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -288,13 +260,13 @@
           "lon": 18.467921
         },
         {
-          "nome": "Kungsleden - voie royale : Abisko > Kebnekaise",
+          "nome": "Kungsleden - Voie royale - Abisko > Kebnekaise",
           "disciplina": "skialp",
           "esposizione": "N",
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0011",
-              "nome": "Kungsleden - voie royale : Abisko > Kebnekaise",
+              "nome": "Nord",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -322,7 +294,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0012",
-              "nome": "Nikkaluokta >> Vakkotavare",
+              "nome": "-",
               "gradoObbligatorio": "3.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -350,7 +322,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0013",
-              "nome": "Depuis le bivouac au S de Rahpattjarro",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -378,7 +350,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0014",
-              "nome": "Depuis le bivouac vallée de Kaitum",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -406,7 +378,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0015",
-              "nome": "Depuis Singi",
+              "nome": "Est",
               "gradoObbligatorio": "4.1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -434,7 +406,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0016",
-              "nome": "Depuis le refuge de Singi",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -462,7 +434,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0017",
-              "nome": "En boucle depuis la station de Kebnekaise",
+              "nome": "Ovest",
               "gradoObbligatorio": "3.3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -490,7 +462,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0018",
-              "nome": "Depuis le refuge de Kebnekaise",
+              "nome": "Sud",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -518,7 +490,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0019",
-              "nome": "Kungsleden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -546,7 +518,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0020",
-              "nome": "Rallarleden",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -574,7 +546,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0021",
-              "nome": "Rallarvägen",
+              "nome": "-",
               "gradoObbligatorio": "hiking",
               "gradoMassimo": null,
               "spittatura": null,
@@ -602,7 +574,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0022",
-              "nome": "Träskvägen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -630,7 +602,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0023",
-              "nome": "Ascent - Geargečorru",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -658,7 +630,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0024",
-              "nome": "Ascent",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -686,7 +658,7 @@
           "itinerari": [
             {
               "id": "SE-BD:routes:routes-skialp:0025",
-              "nome": "gult spår",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

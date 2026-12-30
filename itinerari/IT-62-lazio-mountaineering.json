@@ -126,6 +126,62 @@
           ],
           "lat": 42.46994435,
           "lon": 13.01012992
+        },
+        {
+          "nome": "Monte Terminillo - Canalone Nord",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0014",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 500.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2216.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/terminillo-monte-canalone-nord/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.461156,
+          "lon": 12.994664
+        },
+        {
+          "nome": "Monte Terminillo - Dal Rifugio Sebastiani per il canalone centrale",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0015",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 396.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2216.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/terminillo-montecanalone-centrale/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 42.46905799,
+          "lon": 13.00952911
         }
       ],
       "lat": null,
@@ -342,7 +398,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-mountaineering:0011",
-              "nome": "Monte Soratte - Percorso Passeggiando nel Verde",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -378,7 +434,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-mountaineering:0012",
-              "nome": "Monte Erdigheta - Cresta Sud-Ovest, Via delle Roccette",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": null,
@@ -434,6 +490,134 @@
           ],
           "lat": 41.69054005,
           "lon": 13.41722488
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Monte Terminillo",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte Terminillo - Traversée Terminilluccio-Terminilletto-Terminillo-Couloir nord",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 42.474703,
+          "lon": 12.997542,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0016",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2216,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/161864",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Terminillo - Canalone Nord",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 42.47281,
+          "lon": 13.004265,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0017",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2216,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/122350",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Monte Terminillo - Canalone Centrale",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 42.47281,
+          "lon": 13.004265,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0018",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 400,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2216,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/122346",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Monte la Meta",
+      "paese": "IT",
+      "pareti": [
+        {
+          "nome": "Monte la Meta - Couloir ENE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 41.6721,
+          "lon": 13.9674,
+          "itinerari": [
+            {
+              "id": "IT-62:routes:routes-mountaineering:0019",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1000,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2242,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/50565",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ],
       "lat": null,

@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0007",
-              "nome": "Schwarzeck über Wurzeralm Piste",
+              "nome": "-",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -50,7 +50,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0008",
-              "nome": "Hoher Dachstein",
+              "nome": "Nord-est",
               "gradoObbligatorio": "5",
               "gradoMassimo": null,
               "spittatura": null,
@@ -80,13 +80,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Steinerspitz",
+          "nome": "Steinerspitz über untere Buchebnerreit",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0009",
-              "nome": "Steinerspitz über untere Buchebnerreit",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -108,13 +108,13 @@
           "lon": 14.107236
         },
         {
-          "nome": "Grosser Priel",
+          "nome": "Grosser Priel Nordwand",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0010",
-              "nome": "Grosser Priel Nordwand",
+              "nome": "Nord",
               "gradoObbligatorio": "5",
               "gradoMassimo": null,
               "spittatura": null,
@@ -136,69 +136,13 @@
           "lon": 14.138857
         },
         {
-          "nome": "Temlberg",
-          "disciplina": "skialp",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "AT-4:routes:routes-skialp:0011",
-              "nome": "Temlberg Ostrinne",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 2200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2331.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/temlberg-ostrinne/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.691876,
-          "lon": 14.138821
-        },
-        {
-          "nome": "Feuertalberg",
-          "disciplina": "skialp",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "AT-4:routes:routes-skialp:0012",
-              "nome": "Feuertalberg SO- Rinne und Meisenbergrinne",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 2400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2376.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/feuertalberg-so-rinne-und-meisenbergrinne/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.691862,
-          "lon": 14.138941
-        },
-        {
           "nome": "Schrocken",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0013",
-              "nome": "Schrocken",
+              "nome": "Nord",
               "gradoObbligatorio": "3-4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -228,13 +172,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Almkogel",
+          "nome": "Almkogel von Kleinreifling",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0014",
-              "nome": "Almkogel von Kleinreifling",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -264,13 +208,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hunerkogel",
+          "nome": "Hunerkogel - Rumpler-Skitour (Gjaidstein-Umrundung) - Dachstein",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0015",
-              "nome": "Rumpler-Skitour (Gjaidstein-Umrundung) - Dachstein",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -292,13 +236,13 @@
           "lon": 13.69306116
         },
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - Rumpler Runde - Dachsteinwarte oder Dachstein Gipfel",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0016",
-              "nome": "Rumpler Runde - Dachsteinwarte oder Dachstein Gipfel",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -320,13 +264,13 @@
           "lon": 13.6740954
         },
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - Simonyhütte vom Krippenstein",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0017",
-              "nome": "Simonyhütte vom Krippenstein",
+              "nome": "Nord",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -356,13 +300,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schwazkogel",
+          "nome": "Schwazkogel - Schwarzkogel vom Hengstpass",
           "disciplina": "skialp",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0018",
-              "nome": "Schwarzkogel vom Hengstpass",
+              "nome": "Ovest",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -392,13 +336,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Pyhrner Kampl",
+          "nome": "Pyhrner Kampl und Loigistal von der Wurzeralm",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0019",
-              "nome": "Pyhrner Kampl und Loigistal von der Wurzeralm",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -426,7 +370,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0020",
-              "nome": "Stubwieswipfel",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -448,41 +392,13 @@
           "lon": 14.315588
         },
         {
-          "nome": "Großer Pyhrgas",
-          "disciplina": "skialp",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "AT-4:routes:routes-skialp:0021",
-              "nome": "Großer Pyhrgas - SW-Flanke u. Hasenbergrinne",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2244.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/grosser-pyhrgas-sw-flanke-u-hasenbergrinne/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.639382,
-          "lon": 14.365961
-        },
-        {
-          "nome": "Scheiblingstein",
+          "nome": "Scheiblingstein über Pyhrgasgatterl",
           "disciplina": "skialp",
           "esposizione": "sw",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0022",
-              "nome": "Scheiblingstein über Pyhrgasgatterl",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": "2-3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -504,13 +420,13 @@
           "lon": 14.363683
         },
         {
-          "nome": "Rote Wand",
+          "nome": "Rote Wand über Wurzeralm und Hals",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0023",
-              "nome": "Rote Wand über Wurzeralm und Hals",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -532,13 +448,13 @@
           "lon": 14.315905
         },
         {
-          "nome": "Karleck",
+          "nome": "Karleck von der Bosruckhütte",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0024",
-              "nome": "Karleck von der Bosruckhütte",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -560,13 +476,13 @@
           "lon": 14.365839
         },
         {
-          "nome": "Arlingsattel",
+          "nome": "Arlingsattel - Karleckrunde von der Bosruckhütte",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0025",
-              "nome": "Karleckrunde von der Bosruckhütte",
+              "nome": "Nord",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -588,13 +504,13 @@
           "lon": 14.365992
         },
         {
-          "nome": "Warscheneck",
+          "nome": "Warscheneck über Frauenkar und Skilehrerweg",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0026",
-              "nome": "Warscheneck über Frauenkar und Skilehrerweg",
+              "nome": "Nord-est",
               "gradoObbligatorio": "4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -616,13 +532,13 @@
           "lon": 14.31503534
         },
         {
-          "nome": "Kreuzbauernspitz",
+          "nome": "Kreuzbauernspitz über Piste - Wurzeralm",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0027",
-              "nome": "Kreuzbauernspitz über Piste - Wurzeralm",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -652,13 +568,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Kleiner Pyhrgas",
+          "nome": "Kleiner Pyhrgas durch das Eiskar",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0028",
-              "nome": "Kleiner Pyhrgas durch das Eiskar",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -680,13 +596,13 @@
           "lon": 14.390586
         },
         {
-          "nome": "Hocher Nock",
+          "nome": "Hocher Nock - Hoher Nock Südanstieg von Rettenbach",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0029",
-              "nome": "Hoher Nock Südanstieg von Rettenbach",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2-3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -706,42 +622,6 @@
           ],
           "lat": 47.746095,
           "lon": 14.296497
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nome": "Torstein",
-      "paese": "AT",
-      "pareti": [
-        {
-          "nome": "Torstein",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 47.475643,
-          "lon": 13.587728,
-          "itinerari": [
-            {
-              "id": "AT-4:routes:routes-skialp:0001",
-              "nome": "Eisrinne",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "AD-",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2948,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1100156",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
         }
       ],
       "lat": null,
@@ -788,7 +668,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hoher Dachstein",
+          "nome": "Hoher Dachstein - N, via Simonyhütte - Hallstätter Gletscher",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.494682,
@@ -796,7 +676,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0003",
-              "nome": "N, via Simonyhütte - Hallstätter Gletscher",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -812,10 +692,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Hoher Dachstein - Traversing via Schladminger Gletscher and Tiergarten-descent",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.494682,
+          "lon": 13.612917,
+          "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0006",
-              "nome": "Traversing via Schladminger Gletscher and Tiergarten-descent",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -843,7 +732,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Zwischenwändscharte",
+          "nome": "Zwischenwändscharte - Unteres Loigistal",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.682794,
@@ -851,7 +740,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0004",
-              "nome": "Unteres Loigistal",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -879,7 +768,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Warscheneck",
+          "nome": "Warscheneck - N, via Zellerhuette",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.679178,
@@ -887,7 +776,7 @@
           "itinerari": [
             {
               "id": "AT-4:routes:routes-skialp:0005",
-              "nome": "N, via Zellerhuette",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,

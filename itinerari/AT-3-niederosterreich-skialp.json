@@ -8,13 +8,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hohes Waxenegg",
+          "nome": "Hohes Waxenegg - Hoch Waxeneck - Kl. Waxenegg - Donnerwand",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0010",
-              "nome": "Hohes Waxenegg - Hoch Waxeneck - Kl. Waxenegg - Donnerwand",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -30,10 +30,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 47.749281,
+          "lon": 15.549514
+        },
+        {
+          "nome": "Hohes Waxenegg - Donnerwand über Waxenegg",
+          "disciplina": "skialp",
+          "esposizione": "n",
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0011",
-              "nome": "Donnerwand über Waxenegg",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -55,13 +64,13 @@
           "lon": 15.549514
         },
         {
-          "nome": "Windberg (Schneealpe)",
+          "nome": "Windberg (Schneealpe) - Schneealpe - Kleinbodengraben",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0012",
-              "nome": "Schneealpe - Kleinbodengraben",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -83,13 +92,13 @@
           "lon": 15.54839
         },
         {
-          "nome": "Steinerkogel",
+          "nome": "Steinerkogel über Mitterhoferalm",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0013",
-              "nome": "Steinerkogel über Mitterhoferalm",
+              "nome": "Sud",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -119,13 +128,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Ringkogel",
+          "nome": "Ringkogel von Norden",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0014",
-              "nome": "Ringkogel von Norden",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -155,13 +164,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Almkopf",
+          "nome": "Almkopf vom Stanglwirt",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0015",
-              "nome": "Almkopf vom Stanglwirt",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -183,13 +192,13 @@
           "lon": 14.918869
         },
         {
-          "nome": "Almkopf",
+          "nome": "Almkopf vom Kurzeck zum Stanglwirt",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0016",
-              "nome": "Almkopf vom Kurzeck zum Stanglwirt",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -219,13 +228,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Kirchenberg",
+          "nome": "Hainfelder Kirchenberg",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0017",
-              "nome": "Hainfelder Kirchenberg",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -261,7 +270,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0018",
-              "nome": "Großer Sonnleitstein",
+              "nome": "Sud",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -291,13 +300,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schneeberg",
+          "nome": "Frohnbachgraben - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "sw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0019",
-              "nome": "Frohnbachgraben - Schneeberg",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -319,13 +328,13 @@
           "lon": 15.748550999999999
         },
         {
-          "nome": "Rax Scheibwaldhöhe",
+          "nome": "Rax Scheibwaldhöhe - Grosser Kesselgraben - Rax",
           "disciplina": "skialp",
           "esposizione": "sw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0020",
-              "nome": "Grosser Kesselgraben - Rax",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -355,13 +364,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Stadelberg, Linsberg",
+          "nome": "Stadelberg, Linsberg - Hohenberger Gschwendt",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0021",
-              "nome": "Hohenberger Gschwendt",
+              "nome": "Est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -391,13 +400,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Gamsstein (Hochkogel)",
+          "nome": "Gamsstein (Hochkogel) von Norden",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0022",
-              "nome": "Gamsstein (Hochkogel) von Norden",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -427,13 +436,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Reisalpe",
+          "nome": "Reisalpe aus dem Dürntal",
           "disciplina": "skialp",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0023",
-              "nome": "Reisalpe aus dem Dürntal",
+              "nome": "Ovest",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -463,13 +472,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Göller",
+          "nome": "Göller - Göllergraben vom Gscheid",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0024",
-              "nome": "Göller - Göllergraben vom Gscheid",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -491,13 +500,13 @@
           "lon": 15.466988
         },
         {
-          "nome": "Schnalzstein",
+          "nome": "Schnalzstein - Hinterbichlertanne",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0025",
-              "nome": "Schnalzstein - Hinterbichlertanne",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -527,13 +536,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schöpfl",
+          "nome": "Schöpflgitter Aufstieg - Schöpfl",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0026",
-              "nome": "Schöpflgitter Aufstieg - Schöpfl",
+              "nome": "Est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -563,13 +572,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hochstaff",
+          "nome": "Hochstaff Ostanstieg",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0027",
-              "nome": "Hochstaff Ostanstieg",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -591,13 +600,13 @@
           "lon": 15.723015
         },
         {
-          "nome": "Reisalpe",
+          "nome": "Reisalpe Ebenwaldabfahrt",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0028",
-              "nome": "Reisalpe Ebenwaldabfahrt",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -619,13 +628,13 @@
           "lon": 15.693901
         },
         {
-          "nome": "Reisalpe",
+          "nome": "Reisalpe Almgraben",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0029",
-              "nome": "Reisalpe Almgraben",
+              "nome": "Est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -647,13 +656,13 @@
           "lon": 15.713081
         },
         {
-          "nome": "Reisalpe",
+          "nome": "Reisalpe Hirschgraben",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0030",
-              "nome": "Reisalpe Hirschgraben",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -683,13 +692,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Ötscher",
+          "nome": "Ötscher - Westrinnen - Fürstenplan - Kreuzplan - Juckfidelplan",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0031",
-              "nome": "Ötscher - Westrinnen - Fürstenplan - Kreuzplan -Juckfidelplan",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -711,13 +720,13 @@
           "lon": 15.163962
         },
         {
-          "nome": "Kleiner Ötscher",
+          "nome": "Kleiner Ötscher - Nordostabfahrten und Piste",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0032",
-              "nome": "Kleiner Ötscher - Nordostabfahrten und Piste",
+              "nome": "Nord",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -747,13 +756,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Göller",
+          "nome": "Göller - Saugraben",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0033",
-              "nome": "Göller - Saugraben",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -775,13 +784,13 @@
           "lon": 15.511484
         },
         {
-          "nome": "Göller",
+          "nome": "Göller - Lahnsattel",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0034",
-              "nome": "Göller - Lahnsattel",
+              "nome": "Sud",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -803,13 +812,13 @@
           "lon": 15.498314
         },
         {
-          "nome": "Wildalpe",
+          "nome": "Wildalpe Nordanstieg von Lahnsattel",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0035",
-              "nome": "Wildalpe Nordanstieg von Lahnsattel",
+              "nome": "Nord-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -839,13 +848,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hineralm",
+          "nome": "Hineralm - Hinteralm über den Muckenkogel",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0036",
-              "nome": "Hinteralm über den Muckenkogel",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -875,13 +884,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schneeberg",
+          "nome": "Adlerhorst - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0037",
-              "nome": "Adlerhorst - Schneeberg",
+              "nome": "Sud-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -917,7 +926,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0038",
-              "nome": "Dürrenstein von der Taglesbrücke über die Herrenalm",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -939,13 +948,13 @@
           "lon": 15.126222
         },
         {
-          "nome": "Dürrenstein",
+          "nome": "Dürrenstein vom Seetal",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0039",
-              "nome": "Dürrenstein vom Seetal",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -975,13 +984,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hochwechsel",
+          "nome": "Hochwechsel von Mariensee über Schindlsteig",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0040",
-              "nome": "Hochwechsel von Mariensee über Schindlsteig",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1017,7 +1026,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0041",
-              "nome": "Großer Zellerhut über Faltlhöhe",
+              "nome": "-",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1047,13 +1056,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Bauernboden",
+          "nome": "Bauernboden - Alpl",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0042",
-              "nome": "Alpl",
+              "nome": "Est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1083,13 +1092,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hohe Mandling",
+          "nome": "Hohe Mandling Nordabfahrt",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0043",
-              "nome": "Hohe Mandling Nordabfahrt",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1111,13 +1120,13 @@
           "lon": 15.987616
         },
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg über Blauboden",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0044",
-              "nome": "Unterberg über Blauboden",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1139,13 +1148,13 @@
           "lon": 15.85742
         },
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg über Bettelmannkreuz",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0045",
-              "nome": "Unterberg über Bettelmannkreuz",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1167,13 +1176,13 @@
           "lon": 15.872026
         },
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg - Kieneck über Bettelmannkreuz",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0046",
-              "nome": "Kieneck über Bettelmannkreuz",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1209,7 +1218,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0047",
-              "nome": "Hoyosgraben - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1231,13 +1240,13 @@
           "lon": 15.833378
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Schauerstein - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0048",
-              "nome": "Schauerstein - Schneeberg",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1253,10 +1262,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 47.791447,
+          "lon": 15.830791
+        },
+        {
+          "nome": "Wurzengraben Schneeberg",
+          "disciplina": "skialp",
+          "esposizione": "nw",
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0049",
-              "nome": "Wurzengraben Schneeberg",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1272,10 +1290,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 47.791447,
+          "lon": 15.830791
+        },
+        {
+          "nome": "Schneegraben - Schneeberg",
+          "disciplina": "skialp",
+          "esposizione": "nw",
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0050",
-              "nome": "Schneegraben - Schneeberg",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1297,13 +1324,13 @@
           "lon": 15.830791
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Breite Ries - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0051",
-              "nome": "Breite Ries - Schneeberg",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1325,13 +1352,13 @@
           "lon": 15.831779000000001
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Schneeberg - Rote Schütt Flanke",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0052",
-              "nome": "Rote Schütt Flanke",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1353,13 +1380,13 @@
           "lon": 15.832177
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Schneeberg - Lahning Ries",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0053",
-              "nome": "Lahning Ries",
+              "nome": "Nord",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1381,13 +1408,13 @@
           "lon": 15.833378
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Schneeberg - Rote Schütt",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0054",
-              "nome": "Rote Schütt",
+              "nome": "Nord",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1415,7 +1442,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0055",
-              "nome": "Bockgrube - Direkte Einfahrt - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1437,13 +1464,13 @@
           "lon": 15.830724
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Bockgrube - Normale Einfahrt - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0056",
-              "nome": "Bockgrube - Normale Einfahrt - Schneeberg",
+              "nome": "Sud",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1471,7 +1498,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0057",
-              "nome": "Privatries - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1493,41 +1520,13 @@
           "lon": 15.830724
         },
         {
-          "nome": "Quellensteig Rinne - Schneeberg",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-skialp:0058",
-              "nome": "Quellensteig Rinne - Schneeberg",
-              "gradoObbligatorio": "3",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/skitour/quellensteig-rinne/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 47.792246,
-          "lon": 15.833378
-        },
-        {
-          "nome": "Schneeberg",
+          "nome": "Schneidergraben - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0059",
-              "nome": "Schneidergraben - Schneeberg",
+              "nome": "Nord",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1549,13 +1548,13 @@
           "lon": 15.855611
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Westliche Hotelries - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0060",
-              "nome": "Westliche Hotelries - Schneeberg",
+              "nome": "Nord",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1577,13 +1576,13 @@
           "lon": 15.8321
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Tunnelries - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0061",
-              "nome": "Tunnelries - Schneeberg",
+              "nome": "Nord-est",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1605,13 +1604,13 @@
           "lon": 15.8351
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Hansengrat - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0062",
-              "nome": "Hansengrat - Schneeberg",
+              "nome": "Est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1633,13 +1632,13 @@
           "lon": 15.831844
         },
         {
-          "nome": "Schneeberg",
+          "nome": "Sparbacher Hütte - Schneeberg",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0063",
-              "nome": "Sparbacher Hütte - Schneeberg",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1669,13 +1668,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg vom Adamstal",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0064",
-              "nome": "Unterberg vom Adamstal",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1697,13 +1696,13 @@
           "lon": 15.8168183
         },
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg vom Annental",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0065",
-              "nome": "Unterberg vom Annental",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1739,7 +1738,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0066",
-              "nome": "Krumme Ries (Standard) - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1761,13 +1760,13 @@
           "lon": 15.8189
         },
         {
-          "nome": "Tunnelries- Flanke - Schneeberg",
+          "nome": "Tunnelries - Flanke - Schneeberg",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0067",
-              "nome": "Tunnelries- Flanke - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1795,7 +1794,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0068",
-              "nome": "Direkteinfahrt östl. Hotelries - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1823,7 +1822,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0069",
-              "nome": "Geheime Krumme Ries - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1851,7 +1850,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0070",
-              "nome": "\"Die Versteckte\" Krumme Ries - Schneeberg",
+              "nome": "-",
               "gradoObbligatorio": "3",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1881,13 +1880,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Johart",
+          "nome": "Johart - Jochart von Klausbach",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0071",
-              "nome": "Jochart von Klausbach",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1909,13 +1908,13 @@
           "lon": 15.739486
         },
         {
-          "nome": "Unterberg",
+          "nome": "Unterberg von Gries",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0072",
-              "nome": "Unterberg von Gries",
+              "nome": "Sud-est",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1945,13 +1944,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hoher Lindkogel",
+          "nome": "Hoher Lindkogel - Nordabfahrten",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0073",
-              "nome": "Hoher Lindkogel - Nordabfahrten",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -1973,13 +1972,13 @@
           "lon": 16.141785
         },
         {
-          "nome": "Hoher Lindkogel",
+          "nome": "Hoher Lindkogel über die Orchideenwiese",
           "disciplina": "skialp",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0074",
-              "nome": "Hoher Lindkogel über die Orchideenwiese",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2009,13 +2008,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Perschkogel",
+          "nome": "Perschkogel - Gippelgraben",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0075",
-              "nome": "Perschkogel - Gippelgraben",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2043,7 +2042,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0076",
-              "nome": "Bärenköpfl",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2073,13 +2072,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Obersberg",
+          "nome": "Obersberg - Ostkar",
           "disciplina": "skialp",
           "esposizione": "se",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0077",
-              "nome": "Obersberg - Ostkar",
+              "nome": "Sud-est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2107,7 +2106,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0078",
-              "nome": "Handlesberg",
+              "nome": "Sud",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2129,13 +2128,13 @@
           "lon": 15.750805
         },
         {
-          "nome": "Lahnberg",
+          "nome": "Lahnberg - Lahngraben",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0079",
-              "nome": "Lahnberg - Lahngraben",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2157,13 +2156,13 @@
           "lon": 15.645956
         },
         {
-          "nome": "Donnerkogel (11617 m)",
+          "nome": "Donnerkogel (11617 m) - Donnerkogel - Lahnberg - Lahngraben",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0080",
-              "nome": "Donnerkogel - Lahnberg - Lahngraben",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2193,13 +2192,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Geißenberg",
+          "nome": "Geißenberg - Schneeries",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0081",
-              "nome": "Geißenberg - Schneeries",
+              "nome": "Est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2229,13 +2228,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Sengenebenberg",
+          "nome": "Sengenebenkogel - Sengenebenberg",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0082",
-              "nome": "Sengenebenkogel - Sengenebenberg",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2257,13 +2256,13 @@
           "lon": 15.697248
         },
         {
-          "nome": "Sengenebenberg",
+          "nome": "Sengenebenberg von Außerhalbach",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0083",
-              "nome": "Sengenebenberg von Außerhalbach",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2285,13 +2284,13 @@
           "lon": 15.721592
         },
         {
-          "nome": "Sengenebenberg",
+          "nome": "Sengenebenberg Nordhang",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0084",
-              "nome": "Sengenebenberg Nordhang",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2321,13 +2320,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Stuhleck",
+          "nome": "Stuhleck aus dem Fröschnitzgraben",
           "disciplina": "skialp",
           "esposizione": "ne",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0085",
-              "nome": "Stuhleck aus dem Fröschnitzgraben",
+              "nome": "Nord-est",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2363,7 +2362,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0086",
-              "nome": "Hocheck",
+              "nome": "Nord",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2393,13 +2392,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Ötscher",
+          "nome": "Ötscher Reibn",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0087",
-              "nome": "Ötscher Reibn",
+              "nome": "Nord",
               "gradoObbligatorio": "3-4",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2429,13 +2428,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Eisenstein",
+          "nome": "Eisenstein-Südabfahrt",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0088",
-              "nome": "Eisenstein-Südabfahrt",
+              "nome": "Sud",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2457,13 +2456,13 @@
           "lon": 15.453955
         },
         {
-          "nome": "Schwarzenberg",
+          "nome": "Schwarzenberg - Torstall Abfahrt",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0089",
-              "nome": "Schwarzenberg - Torstall Abfahrt",
+              "nome": "Est",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2491,7 +2490,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0090",
-              "nome": "Eibl",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2513,13 +2512,13 @@
           "lon": 15.47364
         },
         {
-          "nome": "Tirolerkogel",
+          "nome": "Tirolerkogel über das Sterngassl",
           "disciplina": "skialp",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0091",
-              "nome": "Tirolerkogel über das Sterngassl",
+              "nome": "Est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2535,10 +2534,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 47.895222,
+          "lon": 15.470083
+        },
+        {
+          "nome": "Tirolerkogel über die Kalte Kuchl",
+          "disciplina": "skialp",
+          "esposizione": "e",
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0092",
-              "nome": "Tirolerkogel über die Kalte Kuchl",
+              "nome": "Est",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2560,13 +2568,13 @@
           "lon": 15.470083
         },
         {
-          "nome": "Tirolerkogel",
+          "nome": "Tirolerkogel von Annaberg",
           "disciplina": "skialp",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0093",
-              "nome": "Tirolerkogel von Annaberg",
+              "nome": "Ovest",
               "gradoObbligatorio": "1-2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2596,13 +2604,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Großer Sulzberg",
+          "nome": "Großer Sulzberg über Lärchentrog",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0094",
-              "nome": "Großer Sulzberg über Lärchentrog",
+              "nome": "Sud",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2624,13 +2632,13 @@
           "lon": 15.375606
         },
         {
-          "nome": "Bichleralpe",
+          "nome": "Bichleralpe aus dem Fadental",
           "disciplina": "skialp",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0095",
-              "nome": "Bichleralpe aus dem Fadental",
+              "nome": "Sud",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2652,13 +2660,13 @@
           "lon": 15.36356
         },
         {
-          "nome": "Großer Sulzberg",
+          "nome": "Großer Sulzberg Nordhänge",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0096",
-              "nome": "Großer Sulzberg Nordhänge",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2688,13 +2696,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Schneeberg",
+          "nome": "Schneeberg Kaltwassergraben über Trenkwiese",
           "disciplina": "skialp",
           "esposizione": "n",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0097",
-              "nome": "Schneeberg Kaltwassergraben über Trenkwiese",
+              "nome": "Nord",
               "gradoObbligatorio": "2",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2730,7 +2738,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0098",
-              "nome": "Staff",
+              "nome": "Nord",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2760,13 +2768,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Prochenberg",
+          "nome": "Prochenberg von der Ungermühle",
           "disciplina": "skialp",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0099",
-              "nome": "Prochenberg von der Ungermühle",
+              "nome": "Ovest",
               "gradoObbligatorio": "1",
               "gradoMassimo": null,
               "spittatura": null,
@@ -2796,7 +2804,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Göller",
+          "nome": "Göller - Épaule N",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.806036,
@@ -2804,7 +2812,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0001",
-              "nome": "Épaule N",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2832,7 +2840,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Hochwechsel",
+          "nome": "Hochwechsel - Depuis Mariensee",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.538926,
@@ -2840,7 +2848,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0002",
-              "nome": "depuis Mariensee",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2868,7 +2876,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Kaiserstein",
+          "nome": "Kaiserstein - Schneeberg - Hoyosgraben",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.773206,
@@ -2876,7 +2884,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0003",
-              "nome": "Schneeberg - Hoyosgraben",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2892,10 +2900,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Kaiserstein - Wurzengraben",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.773206,
+          "lon": 15.808829,
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0008",
-              "nome": "Wurzengraben",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2923,7 +2940,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Klosterwappen (Schneeberg)",
+          "nome": "Klosterwappen (Schneeberg) - Kaiserstein - Breite Reis",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.777371,
@@ -2931,7 +2948,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0004",
-              "nome": "Kaiserstein- Breite Reis",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2947,10 +2964,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Klosterwappen (Schneeberg) - Schneegraben",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.777371,
+          "lon": 15.815333,
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0006",
-              "nome": "Schneegraben",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2966,10 +2992,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Klosterwappen (Schneeberg) - Lahning Ries",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 47.777371,
+          "lon": 15.815333,
+          "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0009",
-              "nome": "Lahning Ries",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -2997,7 +3032,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Heukuppe",
+          "nome": "Heukuppe - E, Karlgraben",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 47.681523,
@@ -3005,7 +3040,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-skialp:0005",
-              "nome": "E, Karlgraben",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -3018,42 +3053,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/600760",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nome": "Predigtstuhl",
-      "paese": "AT",
-      "pareti": [
-        {
-          "nome": "Rax Predigtstuhl",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 47.686201,
-          "lon": 15.72176,
-          "itinerari": [
-            {
-              "id": "AT-3:routes:routes-skialp:0007",
-              "nome": "Langermann Rinne",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": null,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 1902,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/509920",
                   "siteName": null
                 }
               ]

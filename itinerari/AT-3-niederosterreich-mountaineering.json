@@ -8,7 +8,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Stadelwand",
+          "nome": "Stadelwand - Stadelwandgrat",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 47.749992,
@@ -16,7 +16,7 @@
           "itinerari": [
             {
               "id": "AT-3:routes:routes-mountaineering:0001",
-              "nome": "Stadelwandgrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD-",
               "spittatura": "P2",
@@ -29,6 +29,78 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/1905838",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Puchberg am Schneeberg",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Quellensteig Rinne - Schneeberg",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "AT-3:routes:routes-mountaineering:0002",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/quellensteig-rinne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.792246,
+          "lon": 15.833378
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Predigtstuhl",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Rax Predigtstuhl - Langermann Rinne",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 47.686201,
+          "lon": 15.72176,
+          "itinerari": [
+            {
+              "id": "AT-3:routes:routes-mountaineering:0003",
+              "nome": "-",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": null,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1902,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/509920",
                   "siteName": null
                 }
               ]

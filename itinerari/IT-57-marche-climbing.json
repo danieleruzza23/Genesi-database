@@ -68,16 +68,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.59753347,
-          "lon": 12.54677947
-        },
-        {
-          "nome": "Balza della Penna",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-57:routes:routes-climbing:0003",
               "nome": "Grande Traverso",
@@ -97,10 +88,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-57:routes:routes-climbing:0005",
+              "nome": "Fantaghirò",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/montiego-monte-balza-della-penna-fantaghiro/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-57:routes:routes-climbing:0008",
+              "nome": "Via Castellani-Vampa",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 215.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/montiego-monte-balza-della-penna-via-castellani-vampa/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 43.59700521,
-          "lon": 12.54477739
+          "lat": 43.59753347,
+          "lon": 12.54677947
         },
         {
           "nome": "Balza della Penna",
@@ -126,45 +157,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.59758018,
-          "lon": 12.54565715
-        },
-        {
-          "nome": "Balza della Penna",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-57:routes:routes-climbing:0005",
-              "nome": "Fantaghirò",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/montiego-monte-balza-della-penna-fantaghiro/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.601944,
-          "lon": 12.523889
-        },
-        {
-          "nome": "Balza della Penna",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-57:routes:routes-climbing:0006",
               "nome": "Segui l’Onda",
@@ -186,8 +179,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 43.60413797,
-          "lon": 12.5861174
+          "lat": 43.59758018,
+          "lon": 12.54565715
         },
         {
           "nome": "Balza della Penna",
@@ -217,35 +210,6 @@
           ],
           "lat": 43.601944,
           "lon": 12.523889
-        },
-        {
-          "nome": "Balza della Penna",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-57:routes:routes-climbing:0008",
-              "nome": "Via Castellani-Vampa",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 215.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/montiego-monte-balza-della-penna-via-castellani-vampa/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 43.59504841257303,
-          "lon": 12.547703658752448
         }
       ],
       "lat": null,

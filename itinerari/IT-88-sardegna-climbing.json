@@ -73,16 +73,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.57168993,
-          "lon": 8.158181276
-        },
-        {
-          "nome": "Capo Caccia",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0004",
               "nome": "Placche Nord Trilogia Qatsi",
@@ -187,8 +178,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.57315285,
-          "lon": 8.158550262
+          "lat": 40.57168993,
+          "lon": 8.158181276
         }
       ],
       "lat": null,
@@ -325,16 +316,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.1070196860549,
-          "lon": 9.690316915512085
-        },
-        {
-          "nome": "Aguglia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0013",
               "nome": "Sole Incantatore",
@@ -375,10 +357,30 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0016",
+              "nome": "Itu Damagoni (Il mio Veleno)",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 105.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/aguglia-itu-damagoni-il-mio-veleno/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.10724944490053,
-          "lon": 9.690252541857038
+          "lat": 40.1070196860549,
+          "lon": 9.690316915512085
         },
         {
           "nome": "Aguglia",
@@ -408,35 +410,6 @@
           ],
           "lat": 40.107184311283056,
           "lon": 9.690174757549523
-        },
-        {
-          "nome": "Aguglia",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0016",
-              "nome": "Itu Damagoni (Il mio Veleno)",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 105.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/aguglia-itu-damagoni-il-mio-veleno/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.0317514,
-          "lon": 9.663272099
         },
         {
           "nome": "Punta Argennas",
@@ -520,16 +493,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.26721638446067,
-          "lon": 9.470070403906593
-        },
-        {
-          "nome": "Bruncu Nieddu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0020",
               "nome": "No Potho Reposare",
@@ -551,8 +515,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.267309571445765,
-          "lon": 9.470055340631367
+          "lat": 40.26721638446067,
+          "lon": 9.470070403906593
         },
         {
           "nome": "Codula Fuili",
@@ -686,6 +650,36 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0033",
+              "nome": "Wolfgang Gullich",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 13,
+              "sviluppo": 390.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/giradili-punta-wolfgang-gullich/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/524801",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Sardegna-Giradili-viaGullich/413/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 40.04357989,
@@ -721,16 +715,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.04196532443438,
-          "lon": 9.705573267736831
-        },
-        {
-          "nome": "Punta Giradili",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0027",
               "nome": "Parthenia",
@@ -750,16 +735,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.04570071,
-          "lon": 9.698777427
-        },
-        {
-          "nome": "Punta Giradili",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0028",
               "nome": "Poi si Vedrà",
@@ -781,8 +757,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.04261738913422,
-          "lon": 9.706690576166608
+          "lat": 40.04196532443438,
+          "lon": 9.705573267736831
         },
         {
           "nome": "Punta Giradili",
@@ -881,45 +857,6 @@
           "lon": 9.703713083434037
         },
         {
-          "nome": "Punta Giradili",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0033",
-              "nome": "Wolfgang Gullich",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 13,
-              "sviluppo": 390.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/giradili-punta-wolfgang-gullich/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/524801",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Sardegna-Giradili-viaGullich/413/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.04226571,
-          "lon": 9.704728321
-        },
-        {
           "nome": "Gorroppeddu",
           "disciplina": "climbing",
           "esposizione": "sw",
@@ -1001,16 +938,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.09865712593236,
-          "lon": 9.663925632156438
-        },
-        {
-          "nome": "Oronnoro",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0037",
               "nome": "L’Atomica",
@@ -1032,8 +960,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.15289963,
-          "lon": 9.645395278
+          "lat": 40.09865712593236,
+          "lon": 9.663925632156438
         },
         {
           "nome": "Pedra Longa",
@@ -1135,16 +1063,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.027002377943866,
-          "lon": 9.70734894193459
-        },
-        {
-          "nome": "Pedra Longa",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0042",
               "nome": "Il Richiamo del Mare",
@@ -1170,10 +1089,56 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0044",
+              "nome": "Giai Amus a Obiare",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 155.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pedra-longa-giai-amus-a-obiare/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0045",
+              "nome": "Tre per Tre",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pedralonga-tre-per-tre/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1762012",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
             }
           ],
-          "lat": 40.02699481362281,
-          "lon": 9.707555783954941
+          "lat": 40.027002377943866,
+          "lon": 9.70734894193459
         },
         {
           "nome": "Pedra Longa",
@@ -1211,70 +1176,6 @@
           "lon": 9.707209467631044
         },
         {
-          "nome": "Pedra Longa",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0044",
-              "nome": "Giai Amus a Obiare",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 155.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pedra-longa-giai-amus-a-obiare/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.02705506110086,
-          "lon": 9.707169395179607
-        },
-        {
-          "nome": "Pedra Longa",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0045",
-              "nome": "Tre per Tre",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pedralonga-tre-per-tre/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1762012",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.029064652567754,
-          "lon": 9.701327830220054
-        },
-        {
           "nome": "Sa Costa e S’Aidu",
           "disciplina": "climbing",
           "esposizione": "e",
@@ -1298,45 +1199,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.030798198664016,
-          "lon": 9.703728934081072
-        },
-        {
-          "nome": "Sa Costa e S’Aidu",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0047",
-              "nome": "Atlantide",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 12,
-              "sviluppo": 400.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/sa-costa-e-saidu-pedra-longaatlantide/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.03024038397354,
-          "lon": 9.70405545496876
-        },
-        {
-          "nome": "Sa Costa e S’Aidu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0048",
               "nome": "Corvalis",
@@ -1379,8 +1242,37 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 40.03010090579057,
-          "lon": 9.703899259837891
+          "lat": 40.030798198664016,
+          "lon": 9.703728934081072
+        },
+        {
+          "nome": "Sa Costa e S’Aidu",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "IT-88:routes:routes-climbing:0047",
+              "nome": "Atlantide",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 12,
+              "sviluppo": 400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/sa-costa-e-saidu-pedra-longaatlantide/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 40.03024038397354,
+          "lon": 9.70405545496876
         },
         {
           "nome": "Serra Oseli",
@@ -1431,6 +1323,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/su-mulone-punta-mullah-omar/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0055",
+              "nome": "Freaky and Mysterious",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 420.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pedra-longa-punta-su-mulone-freaky-and-mysterious/",
                   "siteName": null
                 }
               ],
@@ -1526,35 +1438,6 @@
           ],
           "lat": 40.03247780488374,
           "lon": 9.703288078308105
-        },
-        {
-          "nome": "Punta Su Mulone",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0055",
-              "nome": "Freaky and Mysterious",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 420.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pedra-longa-punta-su-mulone-freaky-and-mysterious/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.03109769532138,
-          "lon": 9.70341682434082
         }
       ],
       "lat": null,
@@ -1615,16 +1498,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 39.391281666579395,
-          "lon": 8.385555815547562
-        },
-        {
-          "nome": "Scogliera di Pranu Sartu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0058",
               "nome": "La Signora delle Cappelle",
@@ -1757,8 +1631,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 39.38982320639643,
-          "lon": 8.38595253132655
+          "lat": 39.391281666579395,
+          "lon": 8.385555815547562
         },
         {
           "nome": "Scogliera di Pranu Sartu",
@@ -1937,6 +1811,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0071",
+              "nome": "Innocenti Deviazioni",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 105.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/biddiriscottai-innocenti-deviazioni/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 40.29757123,
@@ -1966,45 +1860,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.30145153909051,
-          "lon": 9.654425830468183
-        },
-        {
-          "nome": "Biddiriscottai",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0071",
-              "nome": "Innocenti Deviazioni",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 105.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/biddiriscottai-innocenti-deviazioni/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.2957001306422,
-          "lon": 9.648458604671854
-        },
-        {
-          "nome": "Biddiriscottai",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0072",
               "nome": "Oceano Mare",
@@ -2026,8 +1882,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.29056761152491,
-          "lon": 9.640822579467784
+          "lat": 40.30145153909051,
+          "lon": 9.654425830468183
         },
         {
           "nome": "Biddiriscottai",
@@ -2140,16 +1996,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.28322519,
-          "lon": 9.612779617
-        },
-        {
-          "nome": "Cala Gonone, la Poltrona",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0077",
               "nome": "Il mio Amico Enzo",
@@ -2171,8 +2018,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.283205295987294,
-          "lon": 9.612299203626655
+          "lat": 40.28322519,
+          "lon": 9.612779617
         },
         {
           "nome": "Punta Cocuttos - Schiavi senza padrone",
@@ -2343,6 +2190,66 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0086",
+              "nome": "Take Five",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 115.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-vii-pilastro-take-five/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0087",
+              "nome": "Piazza del Cervo (Hirsche Platz)",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 165.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-vii-pilastro-piazza-del-cervo-hirsche-platz/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0089",
+              "nome": "Naufraghi della Notte",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/surtana-dolovere-di-vii-pilastro-naufraghi-della-notte/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 40.23672082,
@@ -2368,6 +2275,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-vii-pilastro-the-sound-of-silence/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0088",
+              "nome": "Alpinisti Efficienti",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-alpinisti-efficienti/",
                   "siteName": null
                 }
               ],
@@ -2407,122 +2334,6 @@
           "lon": 9.508907274230962
         },
         {
-          "nome": "Doloverre di Surtana, VII pilastro",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0086",
-              "nome": "Take Five",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 115.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-vii-pilastro-take-five/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.23578061,
-          "lon": 9.503245307
-        },
-        {
-          "nome": "Doloverre di Surtana, VII pilastro",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0087",
-              "nome": "Piazza del Cervo (Hirsche Platz)",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 165.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-vii-pilastro-piazza-del-cervo-hirsche-platz/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.23642598,
-          "lon": 9.502658843
-        },
-        {
-          "nome": "Doloverre di Surtana, VII pilastro",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0088",
-              "nome": "Alpinisti Efficienti",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/surtana-doloverre-di-alpinisti-efficienti/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.23511553,
-          "lon": 9.504117965
-        },
-        {
-          "nome": "Doloverre di Surtana, VII pilastro",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0089",
-              "nome": "Naufraghi della Notte",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/surtana-dolovere-di-vii-pilastro-naufraghi-della-notte/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.23541857,
-          "lon": 9.503562748
-        },
-        {
           "nome": "Doloverre di Surtana, VIII pilastro",
           "disciplina": "climbing",
           "esposizione": "sw",
@@ -2546,16 +2357,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.23580343,
-          "lon": 9.502761926
-        },
-        {
-          "nome": "Doloverre di Surtana, VIII pilastro",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0091",
               "nome": "Semper Onestu",
@@ -2577,8 +2379,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.23686816,
-          "lon": 9.501849975
+          "lat": 40.23580343,
+          "lon": 9.502761926
         },
         {
           "nome": "Doloverre di Surtana, X pilastro",
@@ -2625,16 +2427,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.2250119,
-          "lon": 9.5162553
-        },
-        {
-          "nome": "Doloverre di Surtana, X pilastro",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0094",
               "nome": "Coup d’Epée",
@@ -2656,8 +2449,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.23778554,
-          "lon": 9.500169754
+          "lat": 40.2250119,
+          "lon": 9.5162553
         },
         {
           "nome": "Doloverre di Surtana, XI pilastro",
@@ -3161,16 +2954,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.227448513261635,
-          "lon": 9.5125104516171
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0114",
               "nome": "Madame Bovary",
@@ -3195,16 +2979,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22652106688569,
-          "lon": 9.512207507575447
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0115",
               "nome": "Bang Boom Bang",
@@ -3224,16 +2999,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.21960827189742,
-          "lon": 9.510788173302656
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0116",
               "nome": "Tre Tazze di Tè",
@@ -3253,80 +3019,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.225266852643074,
-          "lon": 9.51182798770196
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0117",
-              "nome": "Klettern Musik",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 250.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-klettern-musik/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22599861919694,
-          "lon": 9.511604307622541
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0118",
-              "nome": "Alfredo Alfredo",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-alfredo-alfredo/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/469153",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.226627859482754,
-          "lon": 9.512263925672121
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0119",
               "nome": "Compagni di Viaggio",
@@ -3352,45 +3045,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.22834833682827,
-          "lon": 9.51271423926154
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0120",
-              "nome": "Mala Tempora Currunt",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-mala-tempora-currunt/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22835416801845,
-          "lon": 9.512946668397996
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0121",
               "nome": "La Feroce Umbra",
@@ -3410,115 +3065,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.20662094772312,
-          "lon": 9.507724761962896
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0122",
-              "nome": "Codina di Topo",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-codina-di-topo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22904349636881,
-          "lon": 9.513182785743473
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0123",
-              "nome": "Por el Pueblo Oprimido",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 8,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-por-el-pueblo-oprimido/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/675694",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.227813390293676,
-          "lon": 9.5121163123195
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0124",
-              "nome": "La Nostra Svizzera",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-la-nostra-svizzera/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/624558",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.22281571,
-          "lon": 9.510392189
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0125",
               "nome": "Margarites",
@@ -3544,16 +3091,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.21740557252415,
-          "lon": 9.508066176529315
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0126",
               "nome": "La Mia Sardegna",
@@ -3573,16 +3111,214 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0129",
+              "nome": "Sale Grosso",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-sale-grosso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0130",
+              "nome": "Se Vedi Grigio Sposta l’Elefante",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-se-vedi-grigio-sposta-lelefante/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0131",
+              "nome": "Cannanau",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/monte-oddeu-cannanau/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.22572868600918,
-          "lon": 9.51192855834961
+          "lat": 40.227448513261635,
+          "lon": 9.5125104516171
         },
         {
           "nome": "Monte Oddeu",
           "disciplina": "climbing",
           "esposizione": "se",
           "itinerari": [
+            {
+              "id": "IT-88:routes:routes-climbing:0117",
+              "nome": "Klettern Musik",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-klettern-musik/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0118",
+              "nome": "Alfredo Alfredo",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-alfredo-alfredo/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/469153",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0120",
+              "nome": "Mala Tempora Currunt",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-mala-tempora-currunt/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0122",
+              "nome": "Codina di Topo",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-codina-di-topo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0123",
+              "nome": "Por el Pueblo Oprimido",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 8,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-por-el-pueblo-oprimido/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/675694",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0124",
+              "nome": "La Nostra Svizzera",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-la-nostra-svizzera/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/624558",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
+            },
             {
               "id": "IT-88:routes:routes-climbing:0127",
               "nome": "La Mia Africa",
@@ -3615,8 +3351,8 @@
               "profiloParete": "verticale"
             }
           ],
-          "lat": 40.225734008555506,
-          "lon": 9.511971473350082
+          "lat": 40.22599861919694,
+          "lon": 9.511604307622541
         },
         {
           "nome": "Monte Oddeu",
@@ -3646,93 +3382,6 @@
           ],
           "lat": 40.22951251071288,
           "lon": 9.511825851844709
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0129",
-              "nome": "Sale Grosso",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-sale-grosso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22190703595925,
-          "lon": 9.51047089045506
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0130",
-              "nome": "Se Vedi Grigio Sposta l’Elefante",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/oddeu-monte-se-vedi-grigio-sposta-lelefante/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22633166455822,
-          "lon": 9.512145585528797
-        },
-        {
-          "nome": "Monte Oddeu",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0131",
-              "nome": "Cannanau",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/monte-oddeu-cannanau/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.22419739437662,
-          "lon": 9.511574749199072
         },
         {
           "nome": "Punta Plumare",
@@ -3925,79 +3574,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 39.33403188,
-          "lon": 8.437005132
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0138",
-              "nome": "Italia Liberata",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5c",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-italia-liberata/",
-                  "siteName": null
-                },
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1829802",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 39.33071245,
-          "lon": 8.430891036
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0139",
-              "nome": "Le Grand Mammut",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-le-grand-mammut/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 39.33998976,
-          "lon": 8.429996337
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0140",
               "nome": "Arancia Meccanica",
@@ -4064,16 +3641,81 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0149",
+              "nome": "Acciughe e Bottarga",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-acciughe-e-bottarga/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 39.3370603,
-          "lon": 8.413041999999999
+          "lat": 39.33403188,
+          "lon": 8.437005132
         },
         {
           "nome": "Scogliera di Masua",
           "disciplina": "climbing",
           "esposizione": "se",
           "itinerari": [
+            {
+              "id": "IT-88:routes:routes-climbing:0138",
+              "nome": "Italia Liberata",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5c",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-italia-liberata/",
+                  "siteName": null
+                },
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1829802",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0139",
+              "nome": "Le Grand Mammut",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-le-grand-mammut/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
             {
               "id": "IT-88:routes:routes-climbing:0143",
               "nome": "Kill Bill",
@@ -4135,16 +3777,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 39.33801498,
-          "lon": 8.409599661
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0147",
               "nome": "Diedro delle mie Brame",
@@ -4164,16 +3797,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 39.33695284,
-          "lon": 8.408746719
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0148",
               "nome": "Gabriella",
@@ -4195,37 +3819,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 39.33721838,
-          "lon": 8.407070338
-        },
-        {
-          "nome": "Scogliera di Masua",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0149",
-              "nome": "Acciughe e Bottarga",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/masua-scogliera-di-acciughe-e-bottarga/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 39.33682266,
-          "lon": 8.409771516
+          "lat": 39.33071245,
+          "lon": 8.430891036
         },
         {
           "nome": "Pan di Zucchero",
@@ -4701,6 +4296,47 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0167",
+              "nome": "Nieddu Ghinavu",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/bruncu-nieddu-ghinavu/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-88:routes:routes-climbing:0168",
+              "nome": "Master of Puppets",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "TD+",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 830,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1813967",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
             }
           ],
           "lat": 40.26734753809312,
@@ -4768,56 +4404,6 @@
           ],
           "lat": 40.26724701286129,
           "lon": 9.469914435730939
-        },
-        {
-          "nome": "Bruncu Nieddu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-88:routes:routes-climbing:0167",
-              "nome": "Nieddu Ghinavu",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/bruncu-nieddu-ghinavu/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            },
-            {
-              "id": "IT-88:routes:routes-climbing:0168",
-              "nome": "Master of Puppets",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "TD+",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 830,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1813967",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
-            }
-          ],
-          "lat": 40.26724335021411,
-          "lon": 9.470109836090153
         },
         {
           "nome": "Punta Carabidda",
@@ -5019,16 +4605,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.26518398,
-          "lon": 9.460387229
-        },
-        {
-          "nome": "Punta Cusidore",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0177",
               "nome": "Passavamo sulla Terra Leggeri",
@@ -5055,8 +4632,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 39.972384339698046,
-          "lon": 9.37408447265625
+          "lat": 40.26518398,
+          "lon": 9.460387229
         },
         {
           "nome": "Monte Gutturgios Fruncu Mannu",
@@ -5831,16 +5408,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 40.98795939560431,
-          "lon": 9.113486012937644
-        },
-        {
-          "nome": "Monte Pulchiana",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0204",
               "nome": "Berkana",
@@ -5862,8 +5430,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 40.991430926257976,
-          "lon": 9.112987518310547
+          "lat": 40.98795939560431,
+          "lon": 9.113486012937644
         },
         {
           "nome": "Monte Pulchianotto",
@@ -5968,16 +5536,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.17313531081566,
-          "lon": 9.568786052656296
-        },
-        {
-          "nome": "Donneneittu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0208",
               "nome": "HLF (Hard Long Free)",
@@ -6017,16 +5576,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 40.172712823870334,
-          "lon": 9.56884255173707
-        },
-        {
-          "nome": "Donneneittu",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-88:routes:routes-climbing:0210",
               "nome": "Porceddu Incantatore",
@@ -6048,8 +5598,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 40.17147308859648,
-          "lon": 9.56589804521978
+          "lat": 40.17313531081566,
+          "lon": 9.568786052656296
         },
         {
           "nome": "Gorropeddu",

@@ -31,6 +31,26 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0008",
+              "nome": "Via Soldà",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/masenade-pala-delle-via-solda/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
           "lat": 46.32405306891622,
@@ -56,6 +76,46 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/moiazza-cima-scalet-de-le-masenade-per-luigi-e-ricardo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0005",
+              "nome": "Totip",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/totip/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0007",
+              "nome": "El Bombo",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/scalet-delle-mesenade-el-bombo/",
                   "siteName": null
                 }
               ],
@@ -89,16 +149,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.33068979992265,
-          "lon": 12.057002011889665
-        },
-        {
-          "nome": "Scalet de le Masenade",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0004",
               "nome": "Settimina",
@@ -120,46 +171,17 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.32748505069888,
-          "lon": 12.057504728641891
+          "lat": 46.33068979992265,
+          "lon": 12.057002011889665
         },
         {
-          "nome": "Scalet de le Masenade",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0005",
-              "nome": "Totip",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/totip/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.32869092554786,
-          "lon": 12.061752829776156
-        },
-        {
-          "nome": "Scalet de le Masenade- Tempi Moderni",
+          "nome": "Scalet de le Masenade - Tempi Moderni",
           "disciplina": "climbing",
           "esposizione": "s",
           "itinerari": [
             {
               "id": "IT-34:routes:routes-climbing:0006",
-              "nome": "Cima Moiazza - Scalet de le Masenade- Tempi Moderni",
+              "nome": "Cima Moiazza - Scalet de le Masenade - Tempi Moderni",
               "gradoObbligatorio": "6a",
               "gradoMassimo": "6b",
               "spittatura": null,
@@ -180,64 +202,6 @@
           ],
           "lat": 46.328125395538294,
           "lon": 12.06898288101562
-        },
-        {
-          "nome": "Scalet de le Masenade",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0007",
-              "nome": "El Bombo",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/scalet-delle-mesenade-el-bombo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.32322324,
-          "lon": 12.09500312
-        },
-        {
-          "nome": "Pala de le Masenade",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0008",
-              "nome": "Via Soldà",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/masenade-pala-delle-via-solda/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.32508191452724,
-          "lon": 12.096459241800574
         },
         {
           "nome": "Torre Jolanda",
@@ -312,7 +276,7 @@
           "itinerari": [
             {
               "id": "IT-34:routes:routes-climbing:0011",
-              "nome": "Via Cassin -Ratti",
+              "nome": "Via Cassin - Ratti",
               "gradoObbligatorio": "6a",
               "gradoMassimo": "6b+",
               "spittatura": null,
@@ -682,13 +646,13 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "anticima sperone est -Via Mazzorana",
+          "nome": "anticima sperone est - Via Mazzorana",
           "disciplina": "climbing",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "IT-34:routes:routes-climbing:0022",
-              "nome": "Croda del Rifugio, anticima sperone est -Via Mazzorana",
+              "nome": "Croda del Rifugio, anticima sperone est - Via Mazzorana",
               "gradoObbligatorio": "4",
               "gradoMassimo": "4",
               "spittatura": null,
@@ -858,16 +822,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.58313,
-          "lon": 12.252204
-        },
-        {
-          "nome": "Cima Grande di Lavaredo",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0028",
               "nome": "Via Hasse-Brandler",
@@ -887,10 +842,30 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0030",
+              "nome": "Nord",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 570.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/lavaredo-cima-grande-di-nord/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.6177965,
-          "lon": 12.2936927
+          "lat": 46.58313,
+          "lon": 12.252204
         },
         {
           "nome": "Cima Grande di Lavaredo",
@@ -920,35 +895,6 @@
           ],
           "lat": 46.583129,
           "lon": 12.252203
-        },
-        {
-          "nome": "Cima Grande di Lavaredo",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0030",
-              "nome": "Nord",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 570.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/lavaredo-cima-grande-di-nord/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.58199041,
-          "lon": 12.25318908
         },
         {
           "nome": "Cima Ovest di Lavaredo",
@@ -1293,6 +1239,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0072",
+              "nome": "L’Ignota",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/laste-pala-delle-lignota/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 45.638500098990775,
@@ -1322,16 +1288,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0043",
               "nome": "via I tre re di Affi",
@@ -1380,16 +1337,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0045",
               "nome": "via Il giorno della merla",
@@ -1438,16 +1386,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0047",
               "nome": "via Girl",
@@ -1525,16 +1464,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Pale Basse, Settore Mamma Olga",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0050",
               "nome": "via Mamma Olga",
@@ -1583,16 +1513,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0052",
               "nome": "via del Babo",
@@ -1612,16 +1533,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0053",
               "nome": "via Il ladro di Baghdad",
@@ -1641,16 +1553,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0054",
               "nome": "via Nicola Simoncelli",
@@ -1670,16 +1573,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6348554,
-          "lon": 10.8623361
-        },
-        {
-          "nome": "Brentino, Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0055",
               "nome": "via Te lo do io il Verdon",
@@ -1815,16 +1709,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.632391,
-          "lon": 10.859501
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0060",
               "nome": "Cuore di Pietra",
@@ -1844,16 +1729,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.633025,
-          "lon": 10.860276
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0061",
               "nome": "Via Nicola Simoncelli",
@@ -1879,45 +1755,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 45.632563,
-          "lon": 10.85962
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0062",
-              "nome": "Girl",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-girl/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.633793,
-          "lon": 10.861591
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0063",
               "nome": "Spigolo del IV Sole",
@@ -1937,74 +1775,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.633164,
-          "lon": 10.86095
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0064",
-              "nome": "Traverso Sublime",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 185.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-traverso-sublime/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.633612,
-          "lon": 10.861382
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0065",
-              "nome": "Super Jolly",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-super-jolly/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.633097,
-          "lon": 10.860749
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0066",
               "nome": "Pandemenza",
@@ -2124,39 +1895,99 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.63383,
-          "lon": 10.86161
-        },
-        {
-          "nome": "Pala delle Laste",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
-              "id": "IT-34:routes:routes-climbing:0072",
-              "nome": "L’Ignota",
+              "id": "IT-34:routes:routes-climbing:0108",
+              "nome": "La Storia Infinita",
               "gradoObbligatorio": "6b",
               "gradoMassimo": "7a",
               "spittatura": null,
               "tiri": null,
-              "sviluppo": 120.0,
+              "sviluppo": 185.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
               "quotaMassima": null,
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/laste-pala-delle-lignota/",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boreal-la-storia-infinita/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.64236,
-          "lon": 10.8727972
+          "lat": 45.632391,
+          "lon": 10.859501
+        },
+        {
+          "nome": "Pala del Boral",
+          "disciplina": "climbing",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-climbing:0062",
+              "nome": "Girl",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-girl/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0064",
+              "nome": "Traverso Sublime",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 185.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-traverso-sublime/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0065",
+              "nome": "Super Jolly",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boral-super-jolly/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 45.633793,
+          "lon": 10.861591
         },
         {
           "nome": "Pale Basse",
@@ -2178,6 +2009,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/cimo-monte-pale-basse-via-aurin/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0077",
+              "nome": "TransGEMica",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 175.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pale-basse-transgemica/",
                   "siteName": null
                 }
               ],
@@ -2211,16 +2062,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.64198065011271,
-          "lon": 10.869096577869684
-        },
-        {
-          "nome": "Pale Basse",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0075",
               "nome": "L’Aldilà può Attendere",
@@ -2240,16 +2082,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62827619999999,
-          "lon": 10.8649158
-        },
-        {
-          "nome": "Pale Basse",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0076",
               "nome": "Annette",
@@ -2271,37 +2104,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.630254,
-          "lon": 10.860914
-        },
-        {
-          "nome": "Pale Basse",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0077",
-              "nome": "TransGEMica",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 175.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pale-basse-transgemica/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.636556,
-          "lon": 10.865833
+          "lat": 45.64198065011271,
+          "lon": 10.869096577869684
         },
         {
           "nome": "Pale Bassse",
@@ -2356,6 +2160,226 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0081",
+              "nome": "Pilastro Bianco",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-pilastro-bianco/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0082",
+              "nome": "31 Agosto",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 7,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-31-agosto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0083",
+              "nome": "Babilonia",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-babilonia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0084",
+              "nome": "Quela de l’Orso",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b+",
+              "spittatura": null,
+              "tiri": 9,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/quela-de-lorso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0085",
+              "nome": "Papaveri e Coca",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-papaveri-e-coca/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0086",
+              "nome": "La mia rabbia",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-la-mia-rabbia/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0087",
+              "nome": "El Mal de la Piera",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 8,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-el-mal-de-la-piera/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0088",
+              "nome": "Parassiti della Pietra",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-boomerang-parassiti-della-pietra/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0089",
+              "nome": "Foglie nel vento",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-foglie-nel-vento/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0090",
+              "nome": "Occhio Pinocchio",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-occhio-pinocchio/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0091",
+              "nome": "Compagno Roditore",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": 2,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-compagno-roditore/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 45.61186092,
@@ -2389,325 +2413,6 @@
           ],
           "lat": 45.61458803768225,
           "lon": 10.85088381852906
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0081",
-              "nome": "Pilastro Bianco",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-pilastro-bianco/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61424650961601,
-          "lon": 10.851738309443165
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0082",
-              "nome": "31 Agosto",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-31-agosto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.618459,
-          "lon": 10.850349
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0083",
-              "nome": "Babilonia",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-babilonia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61184012,
-          "lon": 10.85013871
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0084",
-              "nome": "Quela de l’Orso",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b+",
-              "spittatura": null,
-              "tiri": 9,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/quela-de-lorso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6175,
-          "lon": 10.8498
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0085",
-              "nome": "Papaveri e Coca",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-papaveri-e-coca/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61245263,
-          "lon": 10.85003124
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0086",
-              "nome": "La mia rabbia",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-la-mia-rabbia/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6126114,
-          "lon": 10.85031445
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0087",
-              "nome": "El Mal de la Piera",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 8,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-el-mal-de-la-piera/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61207105,
-          "lon": 10.84977801
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0088",
-              "nome": "Parassiti della Pietra",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-boomerang-parassiti-della-pietra/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61334951,
-          "lon": 10.85019838
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0089",
-              "nome": "Foglie nel vento",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-foglie-nel-vento/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6158783,
-          "lon": 10.85111316
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0090",
-              "nome": "Occhio Pinocchio",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-occhio-pinocchio/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.618532,
-          "lon": 10.850413
-        },
-        {
-          "nome": "Parete del Boomerang",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0091",
-              "nome": "Compagno Roditore",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": 2,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-parete-del-boomerang-compagno-roditore/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.61379307,
-          "lon": 10.85051093
         },
         {
           "nome": "Parete del Turan",
@@ -2820,6 +2525,86 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0097",
+              "nome": "Desiderio Sofferto",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 140.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-sass-de-mesdi-desiderio-sofferto/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0100",
+              "nome": "Via del Babo",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 4,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-via-del-babo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0101",
+              "nome": "Arrivederci Jerzy",
+              "gradoObbligatorio": "6b+",
+              "gradoMassimo": "7b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 155.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-arrivederci-jerzy/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0102",
+              "nome": "Te lo do’ io il Verdon",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "7a",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-sas-de-mesdi-te-lo-do-io-il-verdon/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 45.63169987739406,
@@ -2853,35 +2638,6 @@
           ],
           "lat": 45.63105,
           "lon": 10.859263
-        },
-        {
-          "nome": "Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0097",
-              "nome": "Desiderio Sofferto",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 140.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-sass-de-mesdi-desiderio-sofferto/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.630141,
-          "lon": 10.858893
         },
         {
           "nome": "Sass de Mesdì",
@@ -2942,93 +2698,6 @@
           "lon": 10.859046
         },
         {
-          "nome": "Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0100",
-              "nome": "Via del Babo",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 4,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-via-del-babo/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.630973,
-          "lon": 10.859336
-        },
-        {
-          "nome": "Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0101",
-              "nome": "Arrivederci Jerzy",
-              "gradoObbligatorio": "6b+",
-              "gradoMassimo": "7b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 155.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-arrivederci-jerzy/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.64068775,
-          "lon": 10.86474895
-        },
-        {
-          "nome": "Sass de Mesdì",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0102",
-              "nome": "Te lo do’ io il Verdon",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-sas-de-mesdi-te-lo-do-io-il-verdon/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.629041,
-          "lon": 10.85786
-        },
-        {
           "nome": "Scoglio dei Ciclopi",
           "disciplina": "climbing",
           "esposizione": "e",
@@ -3048,6 +2717,46 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/cimo-monte-scoglio-dei-ciclopi-polifemo/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0105",
+              "nome": "Via dei Koala",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cimo-monte-scoglio-dei-ciclopi-via-dei-koala/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0107",
+              "nome": "Il Ruggito del Coniglio",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/scoglio-dei-ciclopi-il-ruggito-del-coniglio/",
                   "siteName": null
                 }
               ],
@@ -3081,45 +2790,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62589182977885,
-          "lon": 10.85547115901821
-        },
-        {
-          "nome": "Scoglio dei Ciclopi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0105",
-              "nome": "Via dei Koala",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-scoglio-dei-ciclopi-via-dei-koala/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.626156,
-          "lon": 10.855332
-        },
-        {
-          "nome": "Scoglio dei Ciclopi",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0106",
               "nome": "Odissea dei Due Paperi",
@@ -3141,66 +2812,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.626171,
-          "lon": 10.855215
-        },
-        {
-          "nome": "Scoglio dei Ciclopi",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0107",
-              "nome": "Il Ruggito del Coniglio",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/scoglio-dei-ciclopi-il-ruggito-del-coniglio/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62568,
-          "lon": 10.854759
-        },
-        {
-          "nome": "Pala del Boral",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0108",
-              "nome": "La Storia Infinita",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "7a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 185.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cimo-monte-pala-del-boreal-la-storia-infinita/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.64170789,
-          "lon": 10.86427688
+          "lat": 45.62589182977885,
+          "lon": 10.85547115901821
         },
         {
           "nome": "Pala delle Laste",
@@ -3358,16 +2971,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623474,
-          "lon": 10.849612
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0114",
               "nome": "Brivido Rosso",
@@ -3387,16 +2991,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623852,
-          "lon": 10.850062
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0115",
               "nome": "La Regina del Bosco",
@@ -3416,16 +3011,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62427299999999,
-          "lon": 10.851058830688464
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0116",
               "nome": "Quel che Passa il Convento",
@@ -3450,45 +3036,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624156,
-          "lon": 10.850904
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0117",
-              "nome": "Senza Chiedere il Permesso",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 160.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/castel-presina-senza-chiedere-il-permesso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624488,
-          "lon": 10.851446
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0118",
               "nome": "Stanza 237",
@@ -3508,16 +3056,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62398779999999,
-          "lon": 10.8507056
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0119",
               "nome": "Non so Niente",
@@ -3537,16 +3076,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623477621955786,
-          "lon": 10.85102
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0120",
               "nome": "Me Compare Giacometo",
@@ -3566,16 +3096,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623263,
-          "lon": 10.849235
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0121",
               "nome": "Sturm und Drang",
@@ -3595,16 +3116,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.62387612036407,
-          "lon": 10.850569940100092
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0122",
               "nome": "Instabilità Emotive",
@@ -3629,16 +3141,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624318,
-          "lon": 10.85102
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0123",
               "nome": "Quattro Passi su Marte",
@@ -3663,16 +3166,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624578,
-          "lon": 10.851446
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0124",
               "nome": "La Passione",
@@ -3692,16 +3186,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623474,
-          "lon": 10.849612
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0125",
               "nome": "Mestieri all’Aria Aperta",
@@ -3721,84 +3206,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623474,
-          "lon": 10.849612
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0126",
-              "nome": "Piove Governo Ladro",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/catelpresina-parete-rossa-piove-governo-ladro/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCimo-Castelpresina-viaPioveGovernoLadro/876/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624505,
-          "lon": 10.851481
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0127",
-              "nome": "Sognando una Bionda",
-              "gradoObbligatorio": "5c",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/castel-presina-parete-rossa-sognando-una-bionda/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCimo-viaSognandoUnaBionda/855/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624221,
-          "lon": 10.851392
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0128",
               "nome": "La Chiave del Castello",
@@ -3818,16 +3226,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623263,
-          "lon": 10.849235
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0129",
               "nome": "Evitando el Frìo",
@@ -3852,16 +3251,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624578,
-          "lon": 10.851446
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0130",
               "nome": "A Cesare quel che è di Cesare",
@@ -3906,16 +3296,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623918,
-          "lon": 10.850457
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0132",
               "nome": "Baby DOC",
@@ -3940,16 +3321,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623852,
-          "lon": 10.850062
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0133",
               "nome": "Prosciutto Cotto di Parma",
@@ -3969,16 +3341,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.624764,
-          "lon": 10.85172
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0134",
               "nome": "Fandango",
@@ -3998,50 +3361,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623856,
-          "lon": 10.850338
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0135",
-              "nome": "Ciao Sic",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/castel-presina-parete-rossa-ciao-sic/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCima-CastelPresina-viaCiaoSic/774/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.623917,
-          "lon": 10.850631
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0136",
               "nome": "Saluto al Sole",
@@ -4086,16 +3406,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.622169,
-          "lon": 10.848697
-        },
-        {
-          "nome": "Parete Rossa",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0138",
               "nome": "Scusate il Ritardo",
@@ -4117,8 +3428,121 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.626009,
-          "lon": 10.852815
+          "lat": 45.623474,
+          "lon": 10.849612
+        },
+        {
+          "nome": "Parete Rossa",
+          "disciplina": "climbing",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-climbing:0117",
+              "nome": "Senza Chiedere il Permesso",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 160.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/castel-presina-senza-chiedere-il-permesso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0135",
+              "nome": "Ciao Sic",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/castel-presina-parete-rossa-ciao-sic/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCima-CastelPresina-viaCiaoSic/774/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 45.624488,
+          "lon": 10.851446
+        },
+        {
+          "nome": "Parete Rossa",
+          "disciplina": "climbing",
+          "esposizione": "s",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-climbing:0126",
+              "nome": "Piove Governo Ladro",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/catelpresina-parete-rossa-piove-governo-ladro/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCimo-Castelpresina-viaPioveGovernoLadro/876/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0127",
+              "nome": "Sognando una Bionda",
+              "gradoObbligatorio": "5c",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/castel-presina-parete-rossa-sognando-una-bionda/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/MonteCimo-viaSognandoUnaBionda/855/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 45.624505,
+          "lon": 10.851481
         }
       ],
       "lat": null,
@@ -4238,16 +3662,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6257347,
-          "lon": 10.8467584
-        },
-        {
-          "nome": "Pale Alte della Sgrenza",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0143",
               "nome": "Endurance",
@@ -4269,8 +3684,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.62577599135834,
-          "lon": 10.847296662094926
+          "lat": 45.6257347,
+          "lon": 10.8467584
         },
         {
           "nome": "Pale Alte della Sgrenza",
@@ -4462,6 +3877,46 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0151",
+              "nome": "Goodbye 1999",
+              "gradoObbligatorio": "7+/8-",
+              "gradoMassimo": "8+/9-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 310.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3225.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/goodbye-1999-tofana/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0152",
+              "nome": "Il Veccio Leone e la Giovane Fifona",
+              "gradoObbligatorio": "7+/8-",
+              "gradoMassimo": "8",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 270.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3225.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/il-veccio-leone-e-la-giovane-fifona-tofana/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
           "lat": 46.536,
@@ -4495,64 +3950,6 @@
           ],
           "lat": 46.524566,
           "lon": 12.024535
-        },
-        {
-          "nome": "Tofana",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0151",
-              "nome": "Goodbye 1999",
-              "gradoObbligatorio": "7+/8-",
-              "gradoMassimo": "8+/9-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 310.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3225.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/goodbye-1999-tofana/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.53573,
-          "lon": 12.058513
-        },
-        {
-          "nome": "Tofana",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0152",
-              "nome": "Il Veccio Leone e la Giovane Fifona",
-              "gradoObbligatorio": "7+/8-",
-              "gradoMassimo": "8",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3225.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/il-veccio-leone-e-la-giovane-fifona-tofana/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.537148,
-          "lon": 12.060843
         }
       ],
       "lat": null,
@@ -4647,6 +4044,26 @@
               ],
               "tipoRoccia": "dolomia",
               "profiloParete": "verticale"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0164",
+              "nome": "Mai Molar",
+              "gradoObbligatorio": "6c",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 380.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/tofana-di-rozes-pilastro-ovest-il-castelletto-mai-molar/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
           "lat": 46.53701,
@@ -4705,16 +4122,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.537382,
-          "lon": 12.138921
-        },
-        {
-          "nome": "1° pilastro",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0159",
               "nome": "Spigolo Zero",
@@ -4736,8 +4144,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.53681435374008,
-          "lon": 12.051653059258841
+          "lat": 46.537382,
+          "lon": 12.138921
         },
         {
           "nome": "1° spigolo",
@@ -4763,16 +4171,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.537383,
-          "lon": 12.138922
-        },
-        {
-          "nome": "1° spigolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0161",
               "nome": "Il Vecchio Leone e la Giovane Fifona",
@@ -4794,8 +4193,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.54221468,
-          "lon": 12.0837593
+          "lat": 46.537383,
+          "lon": 12.138922
         },
         {
           "nome": "1° spigolo",
@@ -4854,35 +4253,6 @@
           ],
           "lat": 46.53731447,
           "lon": 12.13869094
-        },
-        {
-          "nome": "pilastro ovest",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0164",
-              "nome": "Mai Molar",
-              "gradoObbligatorio": "6c",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 380.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/tofana-di-rozes-pilastro-ovest-il-castelletto-mai-molar/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.53701,
-          "lon": 12.05105
         },
         {
           "nome": "Parete Sud",
@@ -5045,16 +4415,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.50878877232957,
-          "lon": 12.050710119328064
-        },
-        {
-          "nome": "Torre Grande",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0168",
               "nome": "Via delle Guide",
@@ -5096,8 +4457,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.50986749999999,
-          "lon": 12.0515668
+          "lat": 46.50878877232957,
+          "lon": 12.050710119328064
         },
         {
           "nome": "Torre Grande",
@@ -5252,16 +4613,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5086573,
-          "lon": 12.0556689
-        },
-        {
-          "nome": "Torre Grande cima sud",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0176",
               "nome": "Fessura Dimai",
@@ -5283,8 +4635,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.51688231,
-          "lon": 12.07646369
+          "lat": 46.5086573,
+          "lon": 12.0556689
         },
         {
           "nome": "Torre Latina",
@@ -5630,13 +4982,13 @@
           "lon": 12.0057976
         },
         {
-          "nome": "trapezio- Via Giordano",
+          "nome": "trapezio - Via Giordano",
           "disciplina": "climbing",
           "esposizione": "w",
           "itinerari": [
             {
               "id": "IT-34:routes:routes-climbing:0184",
-              "nome": "Lagazuoi Piccolo, trapezio- Via Giordano",
+              "nome": "Lagazuoi Piccolo, trapezio - Via Giordano",
               "gradoObbligatorio": "4",
               "gradoMassimo": "4",
               "spittatura": null,
@@ -6076,16 +5428,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.5373829,
-          "lon": 12.1389217
-        },
-        {
-          "nome": "Torre Grande di Falzarego",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0198",
               "nome": "Via Dibona",
@@ -6152,8 +5495,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.51918574,
-          "lon": 12.01148986
+          "lat": 46.5373829,
+          "lon": 12.1389217
         },
         {
           "nome": "Torre Grande di Falzarego",
@@ -6423,108 +5766,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.527589066210204,
-          "lon": 12.008985819204039
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0212",
-              "nome": "Via Maurizio Speciale",
-              "gradoObbligatorio": "5b",
-              "gradoMassimo": "5c",
-              "spittatura": null,
-              "tiri": 10,
-              "sviluppo": 360.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-m-speciale/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.53099667,
-          "lon": 11.99870109
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0213",
-              "nome": "Odio la Guerra",
-              "gradoObbligatorio": "6a",
-              "gradoMassimo": "6c",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-odio-la-guerra/",
-                  "siteName": null
-                },
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/dolomiti-orientali-gruppo-di-fanis-piccolo-lagazuoi-m-2778-via-odio-la-guerra/970/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.52521630661142,
-          "lon": 12.008659517018886
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0214",
-              "nome": "Eureka",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "7a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-eureka/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.525230590925204,
-          "lon": 12.008632452709213
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0215",
               "nome": "Via del Buco",
@@ -6655,16 +5897,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5293961,
-          "lon": 12.0057976
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0221",
               "nome": "Von Bank",
@@ -6684,16 +5917,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.52962396487779,
-          "lon": 12.002731309054203
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0222",
               "nome": "Bio Rock",
@@ -6719,16 +5943,7 @@
               ],
               "tipoRoccia": "dolomia",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.5297085,
-          "lon": 12.0030426
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0223",
               "nome": "Via Dei Proiettili",
@@ -6753,16 +5968,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5268653752037,
-          "lon": 12.011551810447125
-        },
-        {
-          "nome": "Lagazuoi Piccolo",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0224",
               "nome": "Via Dibona-Fabbri",
@@ -6784,8 +5990,82 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.5296966,
-          "lon": 12.0030647
+          "lat": 46.527589066210204,
+          "lon": 12.008985819204039
+        },
+        {
+          "nome": "Lagazuoi Piccolo",
+          "disciplina": "climbing",
+          "esposizione": "sw",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-climbing:0212",
+              "nome": "Via Maurizio Speciale",
+              "gradoObbligatorio": "5b",
+              "gradoMassimo": "5c",
+              "spittatura": null,
+              "tiri": 10,
+              "sviluppo": 360.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-m-speciale/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0213",
+              "nome": "Odio la Guerra",
+              "gradoObbligatorio": "6a",
+              "gradoMassimo": "6c",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-odio-la-guerra/",
+                  "siteName": null
+                },
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/dolomiti-orientali-gruppo-di-fanis-piccolo-lagazuoi-m-2778-via-odio-la-guerra/970/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0214",
+              "nome": "Eureka",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "7a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/lagazuoi-piccolo-eureka/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            }
+          ],
+          "lat": 46.53099667,
+          "lon": 11.99870109
         },
         {
           "nome": "Lastoi de Formin",
@@ -6962,16 +6242,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 46.52263529096805,
-          "lon": 11.999591911362314
-        },
-        {
-          "nome": "Sass de Stria",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0231",
               "nome": "Berge in Flamme",
@@ -6993,8 +6264,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.52139616215158,
-          "lon": 11.997629036134118
+          "lat": 46.52263529096805,
+          "lon": 11.999591911362314
         },
         {
           "nome": "Cima Scotoni",
@@ -7016,6 +6287,26 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/scotoni-cima-via-lacedelli-ghedina-via-degli-scoiattoli/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0239",
+              "nome": "via Lacedelli (via degli Scoiattoli)",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "VI/VI+, A0/A1",
+              "spittatura": null,
+              "tiri": 14,
+              "sviluppo": 550.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2874.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/CimaScotoni-viaLacedelli/338/",
                   "siteName": null
                 }
               ],
@@ -7049,16 +6340,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.537382,
-          "lon": 12.138921
-        },
-        {
-          "nome": "Tofana di Rozes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0234",
               "nome": "Via Leviti",
@@ -7098,16 +6380,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5404711,
-          "lon": 12.1356524
-        },
-        {
-          "nome": "Tofana di Rozes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0236",
               "nome": "Spigolo Sam, secondo spigolo",
@@ -7127,10 +6400,30 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0242",
+              "nome": "Parete Sud est del Pilastro - via Costantini-Apollonio",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "VI+ e A1",
+              "spittatura": null,
+              "tiri": 22,
+              "sviluppo": 770.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3225.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/TofanaRozes-viaCostantiniApollonio/106/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.532573635718485,
-          "lon": 12.070256020901494
+          "lat": 46.537382,
+          "lon": 12.138921
         },
         {
           "nome": "Tofana",
@@ -7191,35 +6484,6 @@
           "lon": 12.056916
         },
         {
-          "nome": "Cima Scotoni",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0239",
-              "nome": "via Lacedelli (via degli Scoiattoli)",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "VI/VI+, A0/A1",
-              "spittatura": null,
-              "tiri": 14,
-              "sviluppo": 550.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2874.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/CimaScotoni-viaLacedelli/338/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.5373829,
-          "lon": 12.1389217
-        },
-        {
           "nome": "Dolomiti Orientali, Gruppo di Fanis, Lagazuoi Piccolo",
           "disciplina": "climbing",
           "esposizione": "s",
@@ -7276,35 +6540,6 @@
           ],
           "lat": 46.505734,
           "lon": 12.078243
-        },
-        {
-          "nome": "Tofana di Rozes",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0242",
-              "nome": "Parete Sud est del Pilastro- via Costantini-Apollonio",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "VI+ e A1",
-              "spittatura": null,
-              "tiri": 22,
-              "sviluppo": 770.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 3225.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/TofanaRozes-viaCostantiniApollonio/106/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5404711,
-          "lon": 12.1356524
         }
       ],
       "lat": null,
@@ -7375,16 +6610,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.572448710922984,
-          "lon": 10.833746866210943
-        },
-        {
-          "nome": "Forte di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0245",
               "nome": "Occhi di Cesare",
@@ -7406,8 +6632,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.5713071400403,
-          "lon": 10.837094263061529
+          "lat": 45.572448710922984,
+          "lon": 10.833746866210943
         },
         {
           "nome": "Chiusa di Ceraino",
@@ -7433,16 +6659,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.564507,
-          "lon": 10.824458
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0247",
               "nome": "La Tigre del Ribaltabile",
@@ -7462,16 +6679,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.56616706206206,
-          "lon": 10.824236869812012
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0248",
               "nome": "Dedicata a Narcisa",
@@ -7491,16 +6699,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.56675033,
-          "lon": 10.82387444
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0249",
               "nome": "Carmina Burana",
@@ -7520,16 +6719,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.564138,
-          "lon": 10.824485
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0250",
               "nome": "Expo 87",
@@ -7549,10 +6739,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0252",
+              "nome": "Ormonauti",
+              "gradoObbligatorio": "6b",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ceraino-classica-via-ormonauti/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0253",
+              "nome": "Magico Bettio (variante alta)",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 2,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/ceraino-classica-magico-bettio-variante-alta/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.56646749,
-          "lon": 10.82316398
+          "lat": 45.564507,
+          "lon": 10.824458
         },
         {
           "nome": "Chiusa di Ceraino",
@@ -7578,74 +6808,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.565398,
-          "lon": 10.82445
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0252",
-              "nome": "Ormonauti",
-              "gradoObbligatorio": "6b",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ceraino-classica-via-ormonauti/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.564167,
-          "lon": 10.824543
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0253",
-              "nome": "Magico Bettio (variante alta)",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 2,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/ceraino-classica-magico-bettio-variante-alta/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.564359,
-          "lon": 10.824521
-        },
-        {
-          "nome": "Chiusa di Ceraino",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0254",
               "nome": "Ceraino ambience + variante pikachu",
@@ -7667,8 +6830,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.564666,
-          "lon": 10.824501
+          "lat": 45.565398,
+          "lon": 10.82445
         },
         {
           "nome": "Chiusa di Ceraino, La Prua",
@@ -7723,16 +6886,7 @@
                 }
               ],
               "tipoRoccia": "granito"
-            }
-          ],
-          "lat": 45.56628723,
-          "lon": 10.82711218
-        },
-        {
-          "nome": "Chiusa di Ceraino, settore Eldorado",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0257",
               "nome": "Le Petit Homme e la Grande Femme",
@@ -7754,8 +6908,8 @@
               "tipoRoccia": "granito"
             }
           ],
-          "lat": 45.5657314,
-          "lon": 10.82636251
+          "lat": 45.56628723,
+          "lon": 10.82711218
         },
         {
           "nome": "Monte Cimo - Sas de mesdi Piastrine selvagge",
@@ -7992,16 +7146,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59000222954203,
-          "lon": 10.865521430969238
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0265",
               "nome": "Giochi Estivi",
@@ -8021,16 +7166,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59086127813494,
-          "lon": 10.86591781975819
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0266",
               "nome": "Via delle 40 Galee",
@@ -8055,16 +7191,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59030587606134,
-          "lon": 10.865579622133804
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0267",
               "nome": "Comete",
@@ -8084,16 +7211,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59060818279567,
-          "lon": 10.86576287829589
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0268",
               "nome": "Basta Crederci",
@@ -8113,16 +7231,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.590638214106356,
-          "lon": 10.865805793640128
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0269",
               "nome": "Pastello Crack",
@@ -8142,16 +7251,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5903466737908,
-          "lon": 10.86575798378865
-        },
-        {
-          "nome": "Monte Pastello",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0270",
               "nome": "Pilastro Centrale",
@@ -8173,8 +7273,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.590005651177975,
-          "lon": 10.865591984904292
+          "lat": 45.59000222954203,
+          "lon": 10.865521430969238
         }
       ],
       "lat": null,
@@ -8435,16 +7535,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.328195,
-          "lon": 12.074794
-        },
-        {
-          "nome": "Pala delle Masenade",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0279",
               "nome": "via Soldà",
@@ -8493,16 +7584,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.326291,
-          "lon": 12.071821
-        },
-        {
-          "nome": "Prima torre del Camp",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0281",
               "nome": "via Tocca il cosmo",
@@ -9042,16 +8124,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 45.72913114,
-          "lon": 11.16846084
-        },
-        {
-          "nome": "Monte Baffelan",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0296",
               "nome": "Super Baffelan",
@@ -9073,8 +8146,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 45.72883157,
-          "lon": 11.16897583
+          "lat": 45.72913114,
+          "lon": 11.16846084
         },
         {
           "nome": "Monte Baffelan",
@@ -9100,16 +8173,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 45.73673254,
-          "lon": 11.17979717
-        },
-        {
-          "nome": "Monte Baffelan",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0298",
               "nome": "Tranquillo e Placido",
@@ -9131,8 +8195,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 45.7287840206253,
-          "lon": 11.172949819018564
+          "lat": 45.73673254,
+          "lon": 11.17979717
         },
         {
           "nome": "Monte Baffelan",
@@ -9158,16 +8222,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 45.7355416,
-          "lon": 11.1806488
-        },
-        {
-          "nome": "Monte Baffelan",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0300",
               "nome": "Ceneri nel Vento + Carugati",
@@ -9189,8 +8244,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 45.73655299,
-          "lon": 11.18090423
+          "lat": 45.7355416,
+          "lon": 11.1806488
         },
         {
           "nome": "Ferro da Stiro",
@@ -9398,16 +8453,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.601672,
-          "lon": 10.838327
-        },
-        {
-          "nome": "Bastionate di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0308",
               "nome": "Pace Senza Confini",
@@ -9427,16 +8473,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.601548,
-          "lon": 10.836467
-        },
-        {
-          "nome": "Bastionate di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0309",
               "nome": "Le nebbie di Avalon",
@@ -9456,16 +8493,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.603199,
-          "lon": 10.839257
-        },
-        {
-          "nome": "Bastionate di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0310",
               "nome": "Winter blues",
@@ -9485,16 +8513,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59982923908356,
-          "lon": 10.837006291510004
-        },
-        {
-          "nome": "Bastionate di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0311",
               "nome": "Morgana",
@@ -9514,16 +8533,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.60307199489676,
-          "lon": 10.839173516394037
-        },
-        {
-          "nome": "Bastionate di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0312",
               "nome": "Danza celtica",
@@ -9545,8 +8555,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.60275,
-          "lon": 10.838743
+          "lat": 45.601672,
+          "lon": 10.838327
         },
         {
           "nome": "Cristo della Strada",
@@ -9601,16 +8611,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.603905,
-          "lon": 10.84475
-        },
-        {
-          "nome": "Cà di Sopra",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0315",
               "nome": "Aquarius",
@@ -9637,8 +8638,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.604057,
-          "lon": 10.845051
+          "lat": 45.603905,
+          "lon": 10.84475
         },
         {
           "nome": "Il Trapezio",
@@ -9698,16 +8699,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.602876,
-          "lon": 10.841241
-        },
-        {
-          "nome": "Parete Rigata",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0318",
               "nome": "Lacrime di Madonna",
@@ -9734,8 +8726,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.6028471,
-          "lon": 10.841194
+          "lat": 45.602876,
+          "lon": 10.841241
         },
         {
           "nome": "Parete Rossa di Canale",
@@ -9819,16 +8811,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.594837,
-          "lon": 10.836918
-        },
-        {
-          "nome": "Roda del Canal",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0322",
               "nome": "Via del Bafo",
@@ -9853,16 +8836,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.593934,
-          "lon": 10.836488
-        },
-        {
-          "nome": "Roda del Canal",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0323",
               "nome": "Linea Grigia",
@@ -9882,16 +8856,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.594071,
-          "lon": 10.836596
-        },
-        {
-          "nome": "Roda del Canal",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0324",
               "nome": "Occhi di falco",
@@ -9913,8 +8878,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.594341,
-          "lon": 10.836747
+          "lat": 45.594837,
+          "lon": 10.836918
         },
         {
           "nome": "Salto del faraone",
@@ -9940,16 +8905,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5988834,
-          "lon": 10.8402464
-        },
-        {
-          "nome": "Salto del faraone",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0326",
               "nome": "Via dell’onda lunga",
@@ -9971,8 +8927,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.605886,
-          "lon": 10.844
+          "lat": 45.5988834,
+          "lon": 10.8402464
         },
         {
           "nome": "Spalti di Tessari",
@@ -9998,16 +8954,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59917886688267,
-          "lon": 10.839755014404302
-        },
-        {
-          "nome": "Spalti di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0328",
               "nome": "Rosso Kora",
@@ -10032,16 +8979,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.601668,
-          "lon": 10.837712
-        },
-        {
-          "nome": "Spalti di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0329",
               "nome": "Il Leone di Nemea",
@@ -10066,16 +9004,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.60066399,
-          "lon": 10.83625698
-        },
-        {
-          "nome": "Spalti di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0330",
               "nome": "I Tre Pilastri",
@@ -10095,16 +9024,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.601536,
-          "lon": 10.837285
-        },
-        {
-          "nome": "Spalti di Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0331",
               "nome": "Dolce fragilità",
@@ -10126,8 +9046,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.601698,
-          "lon": 10.836961
+          "lat": 45.59917886688267,
+          "lon": 10.839755014404302
         },
         {
           "nome": "Trapezio",
@@ -10182,16 +9102,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5988834,
-          "lon": 10.8402464
-        },
-        {
-          "nome": "il Trapezio",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0334",
               "nome": "Cappuccio del Fungo",
@@ -10211,16 +9122,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.59973165324905,
-          "lon": 10.839420279623408
-        },
-        {
-          "nome": "il Trapezio",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0335",
               "nome": "Via Pinamonti",
@@ -10240,10 +9142,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0339",
+              "nome": "Marmitta Gemella/Cenerentolina",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/cordespino-monte-il-trapezio-marmitta-gemella-cenerentolina/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.60008446277121,
-          "lon": 10.839302262426752
+          "lat": 45.5988834,
+          "lon": 10.8402464
         },
         {
           "nome": "Parete Rossa di Canale",
@@ -10331,35 +9253,6 @@
           ],
           "lat": 45.606712,
           "lon": 10.844793
-        },
-        {
-          "nome": "il Trapezio",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0339",
-              "nome": "Marmitta Gemella/Cenerentolina",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/cordespino-monte-il-trapezio-marmitta-gemella-cenerentolina/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.599709133417,
-          "lon": 10.839388093115229
         }
       ],
       "lat": null,
@@ -10612,16 +9505,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.4309951,
-          "lon": 11.85148265
-        },
-        {
-          "nome": "Punta Rocca",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0348",
               "nome": "Attraverso il Pesce",
@@ -10641,16 +9525,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.430944642969564,
-          "lon": 11.860132784633608
-        },
-        {
-          "nome": "Punta Rocca",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0349",
               "nome": "Olimpo",
@@ -10672,8 +9547,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.43476118931624,
-          "lon": 11.862756000000013
+          "lat": 46.4309951,
+          "lon": 11.85148265
         },
         {
           "nome": "Punta d’Ombretta",
@@ -10699,16 +9574,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.42957534,
-          "lon": 11.86617851
-        },
-        {
-          "nome": "Punta d’Ombretta",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0351",
               "nome": "Via Gogna o del Cinquantenario Fisi",
@@ -10730,8 +9596,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.43211908,
-          "lon": 11.85261725
+          "lat": 46.42957534,
+          "lon": 11.86617851
         },
         {
           "nome": "parete Sud",
@@ -10939,16 +9805,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.4830556,
-          "lon": 12.0541667
-        },
-        {
-          "nome": "Lastoi de Formin",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0359",
               "nome": "Via Priolo",
@@ -10968,16 +9825,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.49523087274505,
-          "lon": 12.075262338623034
-        },
-        {
-          "nome": "Lastoi de Formin",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0360",
               "nome": "Nikibi",
@@ -10999,8 +9847,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.4855379,
-          "lon": 12.0499639
+          "lat": 46.4830556,
+          "lon": 12.0541667
         },
         {
           "nome": "Monte Mondeval",
@@ -11026,16 +9874,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.4841667,
-          "lon": 12.085
-        },
-        {
-          "nome": "Monte Mondeval",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0362",
               "nome": "Love my Dogs",
@@ -11057,8 +9896,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.48397392,
-          "lon": 12.04916381
+          "lat": 46.4841667,
+          "lon": 12.085
         },
         {
           "nome": "Croda Negra",
@@ -11113,16 +9952,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.48822891,
-          "lon": 12.23173141
-        },
-        {
-          "nome": "Torre dei Sabbioni",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0365",
               "nome": "via Livanos",
@@ -11683,16 +10513,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.348528,
-          "lon": 11.672293
-        },
-        {
-          "nome": "Rocca Pendice",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0384",
               "nome": "Via Carugati",
@@ -11714,8 +10535,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.3489181,
-          "lon": 11.67245239
+          "lat": 45.348528,
+          "lon": 11.672293
         },
         {
           "nome": "Rocca Pendice",
@@ -11778,16 +10599,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6059689,
-          "lon": 10.8441411
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0387",
               "nome": "L Attimo Fuggente",
@@ -11807,16 +10619,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.597039,
-          "lon": 10.8345675
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0388",
               "nome": "I Tre Pilastri",
@@ -11836,16 +10639,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5981286,
-          "lon": 10.8349915
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0389",
               "nome": "Cai 100-30",
@@ -11865,16 +10659,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5961269,
-          "lon": 10.8345518
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0390",
               "nome": "Sperone Raccordo del Forte",
@@ -11894,16 +10679,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.5959306,
-          "lon": 10.8339479
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0391",
               "nome": "Bella Gioia",
@@ -11923,16 +10699,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6027009,
-          "lon": 10.8409705
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0392",
               "nome": "Roccolo in Fiore",
@@ -11952,16 +10719,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6078588,
-          "lon": 10.8455299
-        },
-        {
-          "nome": "Tessari",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0393",
               "nome": "New Age",
@@ -11983,8 +10741,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.6019949,
-          "lon": 10.8384533
+          "lat": 45.6059689,
+          "lon": 10.8441411
         },
         {
           "nome": "Val d'Adige, Tessari, Monte Cordespino, Ca' di Sopra",
@@ -12010,16 +10768,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.6059689,
-          "lon": 10.8441411
-        },
-        {
-          "nome": "Val d'Adige, Tessari, Monte Cordespino, Ca' di Sopra",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0395",
               "nome": "via Profumo di quinto",
@@ -12105,16 +10854,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.85173657,
-          "lon": 11.32711886
-        },
-        {
-          "nome": "Sojo dei Corvi",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0398",
               "nome": "Rampega coi corvi",
@@ -12136,8 +10876,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.85060966,
-          "lon": 11.32611036
+          "lat": 45.85173657,
+          "lon": 11.32711886
         },
         {
           "nome": "Val della Sola, Sojo dei corvi",
@@ -12200,16 +10940,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.325287038568106,
-          "lon": 12.10692049785787
-        },
-        {
-          "nome": "parete ovest",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0401",
               "nome": "Via Di Toro-Reale",
@@ -12229,16 +10960,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.325414111563276,
-          "lon": 12.107574827625957
-        },
-        {
-          "nome": "parete ovest",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0402",
               "nome": "Via Che Compare",
@@ -12260,8 +10982,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.325601435028744,
-          "lon": 12.107681564667562
+          "lat": 46.325287038568106,
+          "lon": 12.10692049785787
         }
       ],
       "lat": null,
@@ -12329,16 +11051,7 @@
                 }
               ],
               "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.34985361,
-          "lon": 12.18265129
-        },
-        {
-          "nome": "Rocchetta Alta di Bosconero",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0405",
               "nome": "KCF",
@@ -12360,8 +11073,8 @@
               "tipoRoccia": "dolomia"
             }
           ],
-          "lat": 46.36256686,
-          "lon": 12.13929176
+          "lat": 46.34985361,
+          "lon": 12.18265129
         },
         {
           "nome": "Pala della Gigia",
@@ -12461,16 +11174,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 45.86754449,
-          "lon": 11.37602206
-        },
-        {
-          "nome": "Bastionata Obergrubele",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0409",
               "nome": "Spigolo degli Ignoti",
@@ -12492,8 +11196,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 45.86809919,
-          "lon": 11.37622323
+          "lat": 45.86754449,
+          "lon": 11.37602206
         },
         {
           "nome": "Spitz di Tonezza",
@@ -13340,6 +12044,86 @@
                 }
               ],
               "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0521",
+              "nome": "Orizzonti di Gloria",
+              "gradoObbligatorio": "5/5+",
+              "gradoMassimo": "6+/7-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 285.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2778.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/orizzonti-di-gloria-lagazuoi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0524",
+              "nome": "M Speciale",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "6-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 440.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2778.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/m-speciale-lagazuoi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0525",
+              "nome": "Vonbank",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "5",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 260.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2778.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/vonbank-lagazuoi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0526",
+              "nome": "Bio Rock",
+              "gradoObbligatorio": "7-",
+              "gradoMassimo": "7+/8-",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 235.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2778.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=Tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25478&cHash=71b7562b23e9d5e9237af04444fbb3eb",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "dolomia"
             }
           ],
           "lat": 46.5195581,
@@ -13583,6 +12367,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0522",
+              "nome": "Via Ada Plus",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "5+",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 435.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2559.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/via-ada-plus-col-dei-bos/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 46.5251,
@@ -13647,64 +12451,6 @@
           "lon": 12.0192266
         },
         {
-          "nome": "Lagazuoi",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0521",
-              "nome": "Orizzonti di Gloria",
-              "gradoObbligatorio": "5/5+",
-              "gradoMassimo": "6+/7-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 285.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2778.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/orizzonti-di-gloria-lagazuoi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5259,
-          "lon": 12.0058
-        },
-        {
-          "nome": "Col dei Bos",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0522",
-              "nome": "Via Ada Plus",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "5+",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 435.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2559.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/via-ada-plus-col-dei-bos/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.5201258,
-          "lon": 12.0192164
-        },
-        {
           "nome": "Torre Anna",
           "disciplina": "climbing",
           "esposizione": "n",
@@ -13732,84 +12478,6 @@
           ],
           "lat": 46.4919,
           "lon": 12.0475
-        },
-        {
-          "nome": "Lagazuoi",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0524",
-              "nome": "M Speciale",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "6-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 440.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2778.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/m-speciale-lagazuoi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.528449,
-          "lon": 11.9995192
-        },
-        {
-          "nome": "Lagazuoi",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0525",
-              "nome": "Vonbank",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "5",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 260.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2778.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/vonbank-lagazuoi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            },
-            {
-              "id": "IT-34:routes:routes-climbing:0526",
-              "nome": "Bio Rock",
-              "gradoObbligatorio": "7-",
-              "gradoMassimo": "7+/8-",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 235.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2778.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/?tx_webxbergsteigen_bergsteigen%5Baction%5D=show&tx_webxbergsteigen_bergsteigen%5Bcontroller%5D=Tour&tx_webxbergsteigen_bergsteigen%5Btour%5D=25478&cHash=71b7562b23e9d5e9237af04444fbb3eb",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "dolomia"
-            }
-          ],
-          "lat": 46.5260407,
-          "lon": 12.0048914
         },
         {
           "nome": "Punta Dallago",
@@ -14054,6 +12722,66 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0539",
+              "nome": "Riflessi Turchini (Il Gatto Nero)",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2225.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/il-gatto-nero-monte-popena-basso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0541",
+              "nome": "La prima volta di Martina",
+              "gradoObbligatorio": "6",
+              "gradoMassimo": "6+",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 110.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2225.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/la-prima-volta-di-martina-monte-popena-basso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0545",
+              "nome": "Via Finja",
+              "gradoObbligatorio": "5-",
+              "gradoMassimo": "5-",
+              "spittatura": "P1",
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2225.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/via-finja-monte-popena-basso/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 46.5854,
@@ -14083,45 +12811,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.5771,
-          "lon": 12.2733
-        },
-        {
-          "nome": "Preußturm Südostwand",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0535",
-              "nome": "Cassin",
-              "gradoObbligatorio": "6-",
-              "gradoMassimo": "7-",
-              "spittatura": "P3",
-              "tiri": null,
-              "sviluppo": 350.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2700.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/cassin-preussturm-suedostwand/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.61289382,
-          "lon": 12.29357243
-        },
-        {
-          "nome": "Pilastro di Misurina",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "IT-34:routes:routes-climbing:0536",
               "nome": "Wolkenreise - Florian Thamer Gedächtnisweg",
@@ -14161,10 +12851,59 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-34:routes:routes-climbing:0543",
+              "nome": "Westriss",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "4+",
+              "spittatura": "P3",
+              "tiri": 6,
+              "sviluppo": 210.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2525.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/kopie-aramsamsanna-pilastro-di-misurina/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 46.5773,
-          "lon": 12.2732
+          "lat": 46.5771,
+          "lon": 12.2733
+        },
+        {
+          "nome": "Preußturm Südostwand",
+          "disciplina": "climbing",
+          "esposizione": "se",
+          "itinerari": [
+            {
+              "id": "IT-34:routes:routes-climbing:0535",
+              "nome": "Cassin",
+              "gradoObbligatorio": "6-",
+              "gradoMassimo": "7-",
+              "spittatura": "P3",
+              "tiri": null,
+              "sviluppo": 350.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2700.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/klettern/cassin-preussturm-suedostwand/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            }
+          ],
+          "lat": 46.61289382,
+          "lon": 12.29357243
         },
         {
           "nome": "Paraccaro",
@@ -14198,35 +12937,6 @@
         {
           "nome": "Monte Popena Basso",
           "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0539",
-              "nome": "Riflessi Turchini (Il Gatto Nero)",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2225.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/il-gatto-nero-monte-popena-basso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.585661,
-          "lon": 12.245078
-        },
-        {
-          "nome": "Monte Popena Basso",
-          "disciplina": "climbing",
           "esposizione": "e",
           "itinerari": [
             {
@@ -14252,35 +12962,6 @@
           ],
           "lat": 46.5869268,
           "lon": 12.2454541
-        },
-        {
-          "nome": "Monte Popena Basso",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0541",
-              "nome": "La prima volta di Martina",
-              "gradoObbligatorio": "6",
-              "gradoMassimo": "6+",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 110.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2225.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/la-prima-volta-di-martina-monte-popena-basso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.58698,
-          "lon": 12.2454564
         },
         {
           "nome": "Mazzorana",
@@ -14312,35 +12993,6 @@
           "lon": 12.2867083
         },
         {
-          "nome": "Pilastro di Misurina",
-          "disciplina": "climbing",
-          "esposizione": "w",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0543",
-              "nome": "Westriss",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "4+",
-              "spittatura": "P3",
-              "tiri": 6,
-              "sviluppo": 210.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2525.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/kopie-aramsamsanna-pilastro-di-misurina/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.577987,
-          "lon": 12.273183
-        },
-        {
           "nome": "Punta Ellie NW-Schulter",
           "disciplina": "climbing",
           "esposizione": "ne",
@@ -14368,35 +13020,6 @@
           ],
           "lat": 46.582849,
           "lon": 12.279705
-        },
-        {
-          "nome": "Monte Popena Basso",
-          "disciplina": "climbing",
-          "esposizione": "se",
-          "itinerari": [
-            {
-              "id": "IT-34:routes:routes-climbing:0545",
-              "nome": "Via Finja",
-              "gradoObbligatorio": "5-",
-              "gradoMassimo": "5-",
-              "spittatura": "P1",
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2225.0,
-              "links": [
-                {
-                  "provider": "bergsteigen",
-                  "url": "https://www.bergsteigen.com/touren/klettern/via-finja-monte-popena-basso/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 46.5855465,
-          "lon": 12.24504339
         }
       ],
       "lat": null,

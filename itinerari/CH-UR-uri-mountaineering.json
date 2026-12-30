@@ -8,7 +8,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Salbitschijen – Cresta Ovest",
+          "nome": "Salbitschijen - Cresta Ovest",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -36,13 +36,13 @@
           "lon": 8.557775135369953
         },
         {
-          "nome": "Salbitschijen",
+          "nome": "Salbitschijen - Cresta Sud",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0002",
-              "nome": "Cresta Sud",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "TD-",
               "spittatura": null,
@@ -69,7 +69,7 @@
           "lon": 8.557724536218124
         },
         {
-          "nome": "Salbitschijen – Via Normale da Goschenen Tal",
+          "nome": "Salbitschijen - Via Normale da Goschenen Tal",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -111,7 +111,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0004",
-              "nome": "Galenstock Cresta Sud Est",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": null,
@@ -131,6 +131,34 @@
           ],
           "lat": 46.59292508879018,
           "lon": 8.4612858289015
+        },
+        {
+          "nome": "Witenwasserenstock - Da Realp, traversata per il canale est del Passo dei Sabbioni",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0067",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1709.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3025.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/witenwasserenstock-passo-traversata-per-il-canale-est-del-passo-dei-sabbioni/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.59617370764221,
+          "lon": 8.502193606676473
         }
       ],
       "lat": null,
@@ -141,13 +169,13 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Clariden e Schärhorn dallo Klausenpass",
+          "nome": "Clariden e Schärhorn - Dallo Klausenpass",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0005",
-              "nome": "Clariden e Schärhorn dallo Klausenpass",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD+",
               "spittatura": null,
@@ -169,7 +197,7 @@
           "lon": 8.855581299999999
         },
         {
-          "nome": "Todi o Piz Russein dalla Planurahutte per la parete Sud Ovest",
+          "nome": "Todi o Piz Russein - Dalla Planurahutte per la parete Sud Ovest",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -205,13 +233,13 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Miesplanggenstock e Spitzplanggenstock da Gorezmettlen",
+          "nome": "Miesplanggenstock e Spitzplanggenstock - Da Gorezmettlen",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0007",
-              "nome": "Miesplanggenstock e Spitzplanggenstock da Gorezmettlen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -241,7 +269,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chammliberg – S-N ridge (Überschreitung Südwesten)",
+          "nome": "Chammliberg - S-N ridge (Überschreitung Südwesten)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.836801,
@@ -277,7 +305,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Lochberg – Arête E",
+          "nome": "Lochberg - Arête E",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.625321,
@@ -313,7 +341,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Göschenenalpsee",
+          "nome": "Göschenenalpsee - Hinter Feldschijen - éperon S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.649551,
@@ -321,7 +349,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0010",
-              "nome": "Hinter Feldschijen: éperon S",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -341,7 +369,7 @@
           ]
         },
         {
-          "nome": "Sewenhütte – Hoch Seewen Arete S",
+          "nome": "Sewenhütte - Hoch Seewen Arete S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.763182,
@@ -377,7 +405,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0023",
-              "nome": "Morgesunnä",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": null,
@@ -405,7 +433,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sewenstock – Pilier SE",
+          "nome": "Sewenstock - Pilier SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.761128,
@@ -441,7 +469,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chelenalphorn – Arête S",
+          "nome": "Chelenalphorn - Arête S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.677068,
@@ -477,7 +505,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Vorder Feldschijen - Tour III",
+          "nome": "Vorder Feldschijen - Tour III - Arête W",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.629686,
@@ -485,7 +513,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0014",
-              "nome": "Arête W",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D+",
               "spittatura": null,
@@ -513,7 +541,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Clariden – Versant ENE",
+          "nome": "Clariden - Versant ENE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.842011,
@@ -549,7 +577,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Ruchen – Arête E par Ruchenchälen et le Ruchenfirn",
+          "nome": "Gross Ruchen - Arête E par Ruchenchälen et le Ruchenfirn",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.810876,
@@ -585,7 +613,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Laged Windgallen",
+          "nome": "Laged Windgallen - Schächentaler Windgällen",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.88348,
@@ -593,7 +621,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0017",
-              "nome": "Schächentaler Windgällen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -621,7 +649,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Kanzelgrat / Chanzelgrat – Traversée W → E",
+          "nome": "Kanzelgrat / Chanzelgrat - Traversée W → E",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.754245,
@@ -657,7 +685,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Krönten",
+          "nome": "Arête E en traversée par le Chli Krönten et descente flanc SW, en boucle depuis Leutschachhütte",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.78208,
@@ -665,7 +693,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0019",
-              "nome": "Arête E en traversée par le Chli Krönten et descente flanc SW, en boucle depuis Leutschachhütte",
+              "nome": "Sud-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD+",
               "spittatura": null,
@@ -685,7 +713,7 @@
           ]
         },
         {
-          "nome": "Krönten – Tour S",
+          "nome": "Krönten - Tour S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.781132,
@@ -721,7 +749,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Schärhorn",
+          "nome": "Gross Schärhorn - Südgrat",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.826498,
@@ -729,7 +757,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0020",
-              "nome": "Südgrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD-",
               "spittatura": null,
@@ -749,7 +777,7 @@
           ]
         },
         {
-          "nome": "Gross Schärhorn – Flanc NE",
+          "nome": "Gross Schärhorn - Flanc NE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.835891,
@@ -785,7 +813,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Moosstock",
+          "nome": "Moosstock - SE ridge",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.648666,
@@ -793,7 +821,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0021",
-              "nome": "SE ridge",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -821,7 +849,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Bristen – Arête S",
+          "nome": "Bristen - Arête S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.727524,
@@ -857,7 +885,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Leckihorn – Traversée Klein → Gross Leckihorn",
+          "nome": "Gross Leckihorn - Traversée Klein → Gross Leckihorn",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.538117,
@@ -893,7 +921,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chli Sustenhorn",
+          "nome": "Chli Sustenhorn - Arête NE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.713624,
@@ -901,7 +929,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0025",
-              "nome": "Arête NE",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD",
               "spittatura": null,
@@ -929,7 +957,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Zwillingsturm – Salbitissima",
+          "nome": "Zwillingsturm - Salbitissima",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.673622,
@@ -957,7 +985,7 @@
           ]
         },
         {
-          "nome": "Zwillingsturm – Licht und Schatten",
+          "nome": "Zwillingsturm - Licht und Schatten",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.673622,
@@ -985,7 +1013,7 @@
           ]
         },
         {
-          "nome": "Zwillingsturm – Pilier Villiger",
+          "nome": "Zwillingsturm - Pilier Villiger",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.673622,
@@ -1013,7 +1041,7 @@
           ]
         },
         {
-          "nome": "Zwillingsturm – Via Niedermann alla Zwillingsturm",
+          "nome": "Zwillingsturm - Via Niedermann alla Zwillingsturm",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.673622,
@@ -1049,7 +1077,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Hochschijen – Arête S",
+          "nome": "Hochschijen - Arête S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.656796,
@@ -1077,7 +1105,7 @@
           ]
         },
         {
-          "nome": "Hochschijen – Cresta S",
+          "nome": "Hochschijen - Cresta S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.656796,
@@ -1113,7 +1141,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Klein Furkahorn",
+          "nome": "Klein Furkahorn - Arête W",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.579242,
@@ -1121,7 +1149,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0029",
-              "nome": "Arête W",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D-",
               "spittatura": null,
@@ -1149,7 +1177,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Wendenhorn – Arête SE",
+          "nome": "Wendenhorn - Arête SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.752398,
@@ -1185,7 +1213,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Fleckistock (Rot Stock) – Arête S",
+          "nome": "Fleckistock (Rot Stock) - Arête S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.686463,
@@ -1211,6 +1239,62 @@
               ]
             }
           ]
+        },
+        {
+          "nome": "Fleckistock (Rot Stock) - Dalla Meiental per il versante Est ed il Couloir Sickinelli",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.71558,
+          "lon": 8.527172,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0068",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2200,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3416,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/869601",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Fleckistock (Rot Stock) - Canalone SW",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.701828,
+          "lon": 8.493048,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0069",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2250,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3416,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/621998",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
         }
       ],
       "lat": null,
@@ -1221,7 +1305,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Galenstock",
+          "nome": "Galenstock - Galengrat-Verschneidung",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.600006,
@@ -1229,7 +1313,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0032",
-              "nome": "Galengrat-Verschneidung",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "D",
               "spittatura": null,
@@ -1249,7 +1333,7 @@
           ]
         },
         {
-          "nome": "Galenstock – Éperon SE",
+          "nome": "Galenstock - Éperon SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.612125,
@@ -1277,7 +1361,7 @@
           ]
         },
         {
-          "nome": "Galenstock – Cresta S",
+          "nome": "Galenstock - Cresta S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.59812,
@@ -1313,7 +1397,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gemsplanggenstock – Hüttengrat",
+          "nome": "Gemsplanggenstock - Hüttengrat",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.674553,
@@ -1349,7 +1433,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Furkahorn – Eperon E (Via Evalyn)",
+          "nome": "Gross Furkahorn - Eperon E (Via Evalyn)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.588934,
@@ -1377,7 +1461,7 @@
           ]
         },
         {
-          "nome": "Gross Furkahorn – Cresta ESE",
+          "nome": "Gross Furkahorn - Cresta ESE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.588934,
@@ -1413,7 +1497,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Wichelhorn – Vom Arnisee durch das Leutschachtal",
+          "nome": "Wichelhorn - Vom Arnisee durch das Leutschachtal",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.775557,
@@ -1449,7 +1533,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Jakobiger",
+          "nome": "Jakobiger - En traversée E > S par l'arête du Ruchalpstöckli",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.791304,
@@ -1457,7 +1541,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0039",
-              "nome": "En traversée E > S par l'arête du Ruchalpstöckli",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -1485,7 +1569,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Salbitschijen",
+          "nome": "Salbitschijen - Arête W",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.670699,
@@ -1493,7 +1577,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0040",
-              "nome": "Arête W",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "TD",
               "spittatura": null,
@@ -1513,7 +1597,7 @@
           ]
         },
         {
-          "nome": "Salbitschijen – Cresta S",
+          "nome": "Salbitschijen - Cresta S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.68029,
@@ -1541,7 +1625,7 @@
           ]
         },
         {
-          "nome": "Salbitschijen – Clog and Stock",
+          "nome": "Salbitschijen - Clog and Stock",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.673747,
@@ -1577,7 +1661,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Trotzigplanggstock – Arête SE",
+          "nome": "Trotzigplanggstock - Arête SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.763836,
@@ -1613,7 +1697,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Schinstock / Shijenstock – Arête S",
+          "nome": "Schinstock / Shijenstock - Arête S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.658776,
@@ -1641,7 +1725,7 @@
           ]
         },
         {
-          "nome": "Schinstock / Shijenstock – Sperone SE - Via Diretta",
+          "nome": "Schinstock / Shijenstock - Sperone SE - Via Diretta",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.658776,
@@ -1677,7 +1761,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Windgällen",
+          "nome": "Gross Windgällen - Westgrat",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.788689,
@@ -1685,7 +1769,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0044",
-              "nome": "Westgrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "4c",
               "spittatura": null,
@@ -1701,10 +1785,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Gross Windgällen - Versant SE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.788689,
+          "lon": 8.73386,
+          "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0045",
-              "nome": "Versant SE",
+              "nome": "Sud-est",
               "gradoObbligatorio": null,
               "gradoMassimo": "4c",
               "spittatura": null,
@@ -1732,7 +1825,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Mäntliser",
+          "nome": "Mäntliser - Zimmerzwerg",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.782762,
@@ -1740,7 +1833,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0047",
-              "nome": "Zimmerzwerg",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "5c",
               "spittatura": null,
@@ -1760,7 +1853,7 @@
           ]
         },
         {
-          "nome": "Mäntliser – Sonnenkönig",
+          "nome": "Mäntliser - Sonnenkönig",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.782762,
@@ -1788,7 +1881,7 @@
           ]
         },
         {
-          "nome": "Mäntliser – Arête SE",
+          "nome": "Mäntliser - Arête SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.782762,
@@ -1824,7 +1917,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Bielenhorn – Cresta SE",
+          "nome": "Gross Bielenhorn - Cresta SE",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.602611,
@@ -1860,7 +1953,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Sustenhorn – Arête E",
+          "nome": "Sustenhorn - Arête E",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.683644,
@@ -1896,7 +1989,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Dammazwillinge",
+          "nome": "Dammazwillinge - Pilier SW",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.608119,
@@ -1904,7 +1997,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0054",
-              "nome": "Pilier SW",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "TD-",
               "spittatura": null,
@@ -1932,7 +2025,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Winterhorn – Cresta SSE e discesa per il Pizzo d'Orsirora",
+          "nome": "Winterhorn - Cresta SSE e discesa per il Pizzo d'Orsirora",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.586755,
@@ -1968,7 +2061,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Chli Bielenhorn – via normale dalla Sidelenhutte",
+          "nome": "Chli Bielenhorn - Via normale dalla Sidelenhutte",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.589667,
@@ -1996,7 +2089,7 @@
           ]
         },
         {
-          "nome": "Chli Bielenhorn",
+          "nome": "Chli Bielenhorn - Schildkrötengrat",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.599045,
@@ -2004,7 +2097,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0062",
-              "nome": "Schildkrötengrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "AD+",
               "spittatura": null,
@@ -2032,7 +2125,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gross Schijen",
+          "nome": "Gross Schijen - Par le Klein Schijen",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.653383,
@@ -2040,7 +2133,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0057",
-              "nome": "Par le Klein Schijen",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD+",
               "spittatura": null,
@@ -2068,7 +2161,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Gletschhorn – Cresta S",
+          "nome": "Gletschhorn - Cresta S",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.607156,
@@ -2104,7 +2197,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Pizzo Centrale",
+          "nome": "Pizzo Centrale - Cresta NW (per la Gamsspitz)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.5782,
@@ -2112,7 +2205,7 @@
           "itinerari": [
             {
               "id": "CH-UR:routes:routes-mountaineering:0059",
-              "nome": "cresta NW (per la Gamsspitz)",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD-",
               "spittatura": null,
@@ -2140,7 +2233,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Strahlengrat – Arête E",
+          "nome": "Strahlengrat - Arête E",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.6031,
@@ -2176,7 +2269,7 @@
       "paese": "CH",
       "pareti": [
         {
-          "nome": "Signalstock – Herkules",
+          "nome": "Signalstock - Herkules",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 46.898694,
@@ -2197,6 +2290,458 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/54710",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Müeterlishorn",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Müeterlishorn - Canale N del Müeterlishorn",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.626145,
+          "lon": 8.507241,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0070",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1540,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3040,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1615885",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Chli Mutsch",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Chli Mutsch - Couloir NE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.711241,
+          "lon": 8.719477,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0071",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 600,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2572,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1285821",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Stotzig Muttenhorn",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Stotzig Muttenhorn - Couloir NE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.547751,
+          "lon": 8.489407,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0072",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1500,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3000,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1084648",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Nidwaldo / Uri",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Bannalp (Bergstation Chrüzhütte) - Hasenstöck en boucle depuis Bannalpsee descente couloir E",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.85969,
+          "lon": 8.475604,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0073",
+              "nome": "Est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1100,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2719,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/857532",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Bärengruebenschöpfli",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Bärengruebenschöpfli - Canale SSE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.757027,
+          "lon": 8.50567,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0074",
+              "nome": "Sud-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1373,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2887,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/707296",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Chli Ruchen",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Chli Ruchen - Canale NW",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.821477,
+          "lon": 8.797088,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0075",
+              "nome": "Nord-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2000,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2944,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/703886",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Zwächten",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Zwächten - Per la Meiental ed il canale diretto SSW",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.755658,
+          "lon": 8.53124,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0076",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1580,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3080,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/612487",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Rot Stock",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Rot Stock - Per lo Steinchelen ed il canalino S",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.800165,
+          "lon": 8.587617,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0077",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2050,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2718,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/336720",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Gross Griessenhorn",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Gross Griessenhorn - Da Farnigen per il Griessenfirn (canalone settentrionale di destra) e il Tschingelfirn",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.72831,
+          "lon": 8.506765,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0078",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2020,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3202,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/335901",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gross Griessenhorn - Per Il Canalone Centrale",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.72831,
+          "lon": 8.506765,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0079",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1600,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3202,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/53570",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Stucklistock",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Stucklistock - Cresta sud est, dal canale nord del Driestock",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.726055,
+          "lon": 8.50653,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0080",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1763,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3313,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/128984",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Stucklistock - Per il canale N del Gross Griessenhorn, la paretina NE e la cresta N",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.726055,
+          "lon": 8.50653,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0081",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1813,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3313,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/125225",
+                  "siteName": null
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Grassengrat",
+      "paese": "CH",
+      "pareti": [
+        {
+          "nome": "Grassengrat - Canale SE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "lat": 46.75132,
+          "lon": 8.499434,
+          "itinerari": [
+            {
+              "id": "CH-UR:routes:routes-mountaineering:0082",
+              "nome": "Sud-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1426,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2906,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/49204",
                   "siteName": null
                 }
               ]

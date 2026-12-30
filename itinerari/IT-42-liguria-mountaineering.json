@@ -362,10 +362,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ],
+          "lat": 44.42054008,
+          "lon": 8.623065948
+        },
+        {
+          "nome": "Bric Camulà - Via Diretta Crestone di destra - Via Fly",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
             {
               "id": "IT-42:routes:routes-mountaineering:0013",
-              "nome": "Via Fly",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -409,16 +418,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 44.43114439,
-          "lon": 8.617572784
-        },
-        {
-          "nome": "Monte Rama - Canale Nord",
-          "disciplina": "mountaineering",
-          "esposizione": null,
-          "itinerari": [
+            },
             {
               "id": "IT-42:routes:routes-mountaineering:0015",
               "nome": "Nord",
@@ -439,8 +439,8 @@
               ]
             }
           ],
-          "lat": 44.4264107,
-          "lon": 8.6193315
+          "lat": 44.43114439,
+          "lon": 8.617572784
         },
         {
           "nome": "Monte Rama - Cresta delle Torri Pendenti",
@@ -583,7 +583,7 @@
           "lon": 8.647683499
         },
         {
-          "nome": "Monte Rama - Contrafforte Est – Crestone di destra",
+          "nome": "Monte Rama - Contrafforte Est - Crestone di destra",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -611,7 +611,7 @@
           "lon": 8.645687
         },
         {
-          "nome": "Rio Lerca – Rian Carbunea Via Varsua – Nonno Vittorio",
+          "nome": "Rio Lerca - Rian Carbunea Via Varsua - Nonno Vittorio",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -759,7 +759,7 @@
           "lon": 8.784620761
         },
         {
-          "nome": "Camaldoli (Cave di) – Via Brolo",
+          "nome": "Camaldoli (Cave di) - Via Brolo",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -787,7 +787,7 @@
           "lon": 8.996372272788577
         },
         {
-          "nome": "Rocca dei Gatti - Avancorpo nord – Via della Resilienza",
+          "nome": "Rocca dei Gatti - Avancorpo nord - Via della Resilienza",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -843,7 +843,7 @@
           "lon": 8.7071859
         },
         {
-          "nome": "Punta Martin - Contrafforte sud – Cresta Federici",
+          "nome": "Punta Martin - Contrafforte sud - Cresta Federici",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -899,7 +899,7 @@
           "lon": 8.7321499
         },
         {
-          "nome": "Punta Pietralunga - Cresta Ovest – Via Whymper",
+          "nome": "Punta Pietralunga - Cresta Ovest - Via Whymper",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -983,7 +983,7 @@
           "lon": 8.696451187
         },
         {
-          "nome": "Monte Tardia - Pilastri del Tardia – Canto del Martello",
+          "nome": "Monte Tardia - Pilastri del Tardia - Canto del Martello",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1011,7 +1011,7 @@
           "lon": 8.799731210693365
         },
         {
-          "nome": "Monte Tardia - Pilastri del Tardia – Cerro Tardia",
+          "nome": "Monte Tardia - Pilastri del Tardia - Cerro Tardia",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1039,7 +1039,7 @@
           "lon": 8.690468424149364
         },
         {
-          "nome": "Monte Tardia - Pilastri del Tardia – Guidati dalle Stelle (o Via del Nuraghe)",
+          "nome": "Monte Tardia - Pilastri del Tardia - Guidati dalle Stelle (o Via del Nuraghe)",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1067,7 +1067,7 @@
           "lon": 8.692809008570922
         },
         {
-          "nome": "Monte Tardia - Pilastri del Tardia – I Cancelli del Tardia",
+          "nome": "Monte Tardia - Pilastri del Tardia - I Cancelli del Tardia",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1095,7 +1095,7 @@
           "lon": 8.695648
         },
         {
-          "nome": "Monte Tardia - Torrione del Tardia – Ombre del Nord",
+          "nome": "Monte Tardia - Torrione del Tardia - Ombre del Nord",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1707,7 +1707,7 @@
           "lon": 9.486469
         },
         {
-          "nome": "Monte Penna - Parete Nord – Canale Gambalunga",
+          "nome": "Monte Penna - Parete Nord - Canale Gambalunga",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1733,6 +1733,62 @@
           ],
           "lat": 44.5149847,
           "lon": 9.4566225
+        },
+        {
+          "nome": "Monte Aiona - Canalone NE",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-42:routes:routes-mountaineering:0070",
+              "nome": "Nord-est",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 309.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1701.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/aiona-monte-canalone-ne/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 44.547386,
+          "lon": 9.450447
+        },
+        {
+          "nome": "Monte Maggiorasca - Da Rocca d’Aveto per il Canale Martincano",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-42:routes:routes-mountaineering:0071",
+              "nome": "Sud-ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 549.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1799.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/maggiorasca-monte-da-rocca-daveto-per-il-canale-martincano/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 44.5526185,
+          "lon": 9.4707405
         }
       ],
       "lat": null,
@@ -1743,7 +1799,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "San Pietro ai Monti (Abbazia) da Toirano per la Via dei Daini e anello per il Monte Ravinet",
+          "nome": "San Pietro ai Monti (Abbazia) - Da Toirano per la Via dei Daini e anello per il Monte Ravinet",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -1897,6 +1953,34 @@
           ],
           "lat": 44.46809119,
           "lon": 8.670959472
+        },
+        {
+          "nome": "Rocca Crocetta - Dal Passo del Faiallo per il Canale Sud",
+          "disciplina": "mountaineering",
+          "esposizione": null,
+          "itinerari": [
+            {
+              "id": "IT-42:routes:routes-mountaineering:0072",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 250.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1100.0,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/crocetta-rocca-dal-passo-del-faiallo-per-il-canale-sud/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 44.4615617,
+          "lon": 8.667445799
         }
       ],
       "lat": null,
@@ -2071,7 +2155,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Monte Rama – Via Guastavino",
+          "nome": "Monte Rama - Via Guastavino",
           "disciplina": "mountaineering",
           "esposizione": null,
           "lat": 44.438555,

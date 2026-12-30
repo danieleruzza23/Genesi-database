@@ -134,6 +134,26 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0007",
+              "nome": "Controcorrente",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 240.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-grande-vetta-occidentale-controcorrente/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
           "lat": 42.47279803146551,
@@ -192,45 +212,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.47307082125432,
-          "lon": 13.57072206872758
-        },
-        {
-          "nome": "Vetta Occidentale",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0007",
-              "nome": "Controcorrente",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 240.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-grande-vetta-occidentale-controcorrente/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.47298101147609,
-          "lon": 13.570762178261715
-        },
-        {
-          "nome": "Vetta Occidentale",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0008",
               "nome": "Via Sucai",
@@ -252,8 +234,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.473012039965404,
-          "lon": 13.57072848283119
+          "lat": 42.47307082125432,
+          "lon": 13.57072206872758
         },
         {
           "nome": "Parete Est",
@@ -374,6 +356,47 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0018",
+              "nome": "Via Stefano Tribioli",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": 6,
+              "sviluppo": 215.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-i-spalla-stefano-tribioli/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0019",
+              "nome": "II Spalla - via Splendido Splendente ",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "TD",
+              "spittatura": "P2",
+              "tiri": null,
+              "sviluppo": 230.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2400,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1242630",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare",
+              "profiloParete": "verticale"
             }
           ],
           "lat": 42.482040838556735,
@@ -403,16 +426,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48185522693241,
-          "lon": 13.554930827033397
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0014",
               "nome": "Concetto di Bistecca",
@@ -432,10 +446,50 @@
                 }
               ],
               "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0023",
+              "nome": "Icosaedro",
+              "gradoObbligatorio": "6a+",
+              "gradoMassimo": "6b",
+              "spittatura": null,
+              "tiri": 7,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-i-spalla-icosaedro/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0026",
+              "nome": "Via Fantoni-Modena+Virgola",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": 8,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gran-sasso-corno-piccolo-prima-spalla-parete-n-via-fantoni-modenavirgola/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.48220045734298,
-          "lon": 13.557393345260609
+          "lat": 42.48185522693241,
+          "lon": 13.554930827033397
         },
         {
           "nome": "1a spalla",
@@ -501,60 +555,30 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.482,
-          "lon": 13.5577
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "s",
-          "itinerari": [
+            },
             {
-              "id": "IT-65:routes:routes-climbing:0018",
-              "nome": "Via Stefano Tribioli",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6a+",
+              "id": "IT-65:routes:routes-climbing:0024",
+              "nome": "Fallo per Scelta",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5a",
               "spittatura": null,
-              "tiri": 6,
-              "sviluppo": 215.0,
+              "tiri": null,
+              "sviluppo": 270.0,
               "lunghezzaKm": null,
               "pendioMassimo": null,
               "quotaMassima": null,
               "links": [
                 {
                   "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-i-spalla-stefano-tribioli/",
+                  "url": "https://www.gulliver.it/itinerari/gran-sasso-corno-piccolo-1a-spalla-parete-ne/",
                   "siteName": null
                 }
               ],
               "tipoRoccia": "calcare"
-            },
-            {
-              "id": "IT-65:routes:routes-climbing:0019",
-              "nome": "II Spalla - via Splendido Splendente ",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "TD",
-              "spittatura": "P2",
-              "tiri": null,
-              "sviluppo": 230.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2400,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/1242630",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare",
-              "profiloParete": "verticale"
             }
           ],
-          "lat": 42.480090134626316,
-          "lon": 13.555967164435971
+          "lat": 42.482,
+          "lon": 13.5577
         },
         {
           "nome": "1a spalla",
@@ -601,16 +625,7 @@
               ],
               "tipoRoccia": "calcare",
               "profiloParete": "verticale"
-            }
-          ],
-          "lat": 42.48148544385467,
-          "lon": 13.55493819789312
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0022",
               "nome": "Spigolo delle Guide",
@@ -632,66 +647,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.48177480292968,
-          "lon": 13.554926945184315
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0023",
-              "nome": "Icosaedro",
-              "gradoObbligatorio": "6a+",
-              "gradoMassimo": "6b",
-              "spittatura": null,
-              "tiri": 7,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-i-spalla-icosaedro/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48183621216942,
-          "lon": 13.55572985435962
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0024",
-              "nome": "Fallo per Scelta",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 270.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gran-sasso-corno-piccolo-1a-spalla-parete-ne/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48203468881724,
-          "lon": 13.55720419820527
+          "lat": 42.48148544385467,
+          "lon": 13.55493819789312
         },
         {
           "nome": "1a spalla",
@@ -721,35 +678,6 @@
           ],
           "lat": 42.48174244632217,
           "lon": 13.554562817183884
-        },
-        {
-          "nome": "1a spalla",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0026",
-              "nome": "Via Fantoni-Modena+Virgola",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": 8,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gran-sasso-corno-piccolo-prima-spalla-parete-n-via-fantoni-modenavirgola/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48186587913839,
-          "lon": 13.555390655371683
         },
         {
           "nome": "2a Spalla",
@@ -800,6 +728,46 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/corno-piccolo-2-spalla-spetacchio-cosmico-sorseggiando-una-china/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0037",
+              "nome": "Aquilotti 74",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "5b",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 230.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-2-spalla-aquilotti-74/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0038",
+              "nome": "Sua Mollosa Grossezza",
+              "gradoObbligatorio": "5a",
+              "gradoMassimo": "6a+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 200.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-2-spalla-sua-mollosa-grossezza/",
                   "siteName": null
                 }
               ],
@@ -981,64 +949,6 @@
         {
           "nome": "2a spalla",
           "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0037",
-              "nome": "Aquilotti 74",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "5b",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 230.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-2-spalla-aquilotti-74/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48172956220556,
-          "lon": 13.55394906745912
-        },
-        {
-          "nome": "2a spalla",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0038",
-              "nome": "Sua Mollosa Grossezza",
-              "gradoObbligatorio": "5a",
-              "gradoMassimo": "6a+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 200.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-2-spalla-sua-mollosa-grossezza/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48173747464367,
-          "lon": 13.55393833862306
-        },
-        {
-          "nome": "2a spalla",
-          "disciplina": "climbing",
           "esposizione": null,
           "itinerari": [
             {
@@ -1118,16 +1028,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.47906409460968,
-          "lon": 13.561369490737917
-        },
-        {
-          "nome": "Monolito",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0042",
               "nome": "Via del Monolito",
@@ -1147,16 +1048,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.47930147742982,
-          "lon": 13.560715031738283
-        },
-        {
-          "nome": "Monolito",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0043",
               "nome": "Di Federico-De Luca",
@@ -1181,16 +1073,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.476983,
-          "lon": 13.561745
-        },
-        {
-          "nome": "Monolito",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0044",
               "nome": "Mirka",
@@ -1212,8 +1095,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.478987051132044,
-          "lon": 13.561339756205761
+          "lat": 42.47906409460968,
+          "lon": 13.561369490737917
         },
         {
           "nome": "Monolito",
@@ -1289,16 +1172,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.47928113361717,
-          "lon": 13.561526764078188
-        },
-        {
-          "nome": "Parete Est",
-          "disciplina": "climbing",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0048",
               "nome": "Voci di Terra Lontana",
@@ -1320,8 +1194,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.47945220404487,
-          "lon": 13.561629647517996
+          "lat": 42.47928113361717,
+          "lon": 13.561526764078188
         },
         {
           "nome": "Parete Nord",
@@ -1343,6 +1217,46 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/corno-piccolo-parete-nord-iskra/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0056",
+              "nome": "Via Gigino Barbizzi",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 170.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-parete-nord-via-gigino-barbizzi/",
+                  "siteName": null
+                }
+              ],
+              "tipoRoccia": "calcare"
+            },
+            {
+              "id": "IT-65:routes:routes-climbing:0060",
+              "nome": "Via Bachetti-Fanesi",
+              "gradoObbligatorio": "4",
+              "gradoMassimo": "5a",
+              "spittatura": null,
+              "tiri": 5,
+              "sviluppo": 180.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-parete-nord-via-bachetti-fanesi-e-variante-carmela/",
                   "siteName": null
                 }
               ],
@@ -1376,16 +1290,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48275025781888,
-          "lon": 13.562160063600572
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0051",
               "nome": "Sotto I grandi tetti",
@@ -1405,16 +1310,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48332577600554,
-          "lon": 13.564786223371618
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0052",
               "nome": "La Compagnia Bella",
@@ -1434,16 +1330,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48134630273543,
-          "lon": 13.55948847688476
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0053",
               "nome": "Bachetti-Calibani",
@@ -1463,16 +1350,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48252358660711,
-          "lon": 13.5626464069309
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0054",
               "nome": "Marco Florio",
@@ -1492,16 +1370,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.483778678026916,
-          "lon": 13.564740095699216
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0055",
               "nome": "Via Saladini-Alesi",
@@ -1521,45 +1390,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.480573507777464,
-          "lon": 13.559603051766302
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0056",
-              "nome": "Via Gigino Barbizzi",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 170.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-parete-nord-via-gigino-barbizzi/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48283208038407,
-          "lon": 13.559691381932364
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0057",
               "nome": "Cip e Ciop Agenti Speciali",
@@ -1579,16 +1410,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.481835117300065,
-          "lon": 13.558639955998526
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0058",
               "nome": "Che Guevara",
@@ -1608,16 +1430,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48185699924615,
-          "lon": 13.561477002741418
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0059",
               "nome": "X",
@@ -1637,45 +1450,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.482454042361184,
-          "lon": 13.558737455606673
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-65:routes:routes-climbing:0060",
-              "nome": "Via Bachetti-Fanesi",
-              "gradoObbligatorio": "4",
-              "gradoMassimo": "5a",
-              "spittatura": null,
-              "tiri": 5,
-              "sviluppo": 180.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/corno-piccolo-parete-nord-via-bachetti-fanesi-e-variante-carmela/",
-                  "siteName": null
-                }
-              ],
-              "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": 42.48219909324338,
-          "lon": 13.559627011738268
-        },
-        {
-          "nome": "Parete Nord",
-          "disciplina": "climbing",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0061",
               "nome": "Via Saladini-Florio",
@@ -1697,8 +1472,8 @@
               "tipoRoccia": "calcare"
             }
           ],
-          "lat": 42.482151612472634,
-          "lon": 13.559863042000723
+          "lat": 42.48275025781888,
+          "lon": 13.562160063600572
         },
         {
           "nome": "Punta dei Due",
@@ -1811,16 +1586,7 @@
                 }
               ],
               "tipoRoccia": "calcare"
-            }
-          ],
-          "lat": null,
-          "lon": null
-        },
-        {
-          "nome": "IIa spalla, Parete Sud-Ovest",
-          "disciplina": "climbing",
-          "esposizione": "sw",
-          "itinerari": [
+            },
             {
               "id": "IT-65:routes:routes-climbing:0066",
               "nome": "via Il Vecchiaccio",

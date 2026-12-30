@@ -100,7 +100,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Fungara (Colle della) da Rocca di Fondi",
+          "nome": "Fungara (Colle della) - Da Rocca di Fondi",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -198,7 +198,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-skialp:0007",
-              "nome": "Monte Ginepro - Della Duchessa dalla V.Amara",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -248,7 +248,7 @@
           "lon": 13.2768436
         },
         {
-          "nome": "Murolungo da Cartore",
+          "nome": "Murolungo - Da Cartore",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -416,70 +416,6 @@
       "lon": null
     },
     {
-      "nome": "Micigliano",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Terminillo - Canalone Nord",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0014",
-              "nome": "Nord",
-              "gradoObbligatorio": "OS",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 500.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2216.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/terminillo-monte-canalone-nord/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 42.461156,
-          "lon": 12.994664
-        },
-        {
-          "nome": "Monte Terminillo - Dal Rifugio Sebastiani per il canalone centrale",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0015",
-              "nome": "Nord-est",
-              "gradoObbligatorio": "OSA",
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 396.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2216.0,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/terminillo-montecanalone-centrale/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 42.46905799,
-          "lon": 13.00952911
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
       "nome": "Morro Reatino",
       "paese": "IT",
       "pareti": [
@@ -490,7 +426,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-skialp:0016",
-              "nome": "Monte Tilia - Da Passo del Fuscello",
+              "nome": "-",
               "gradoObbligatorio": "MSA",
               "gradoMassimo": null,
               "spittatura": null,
@@ -520,7 +456,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Forcellone (Monte) o Frosilone da Prati di Mezzo",
+          "nome": "Forcellone (Monte) o Frosilone - Da Prati di Mezzo",
           "disciplina": "skialp",
           "esposizione": null,
           "itinerari": [
@@ -738,7 +674,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-skialp:0024",
-              "nome": "Monte Mare - Dal Sacrario di Collelungo",
+              "nome": "-",
               "gradoObbligatorio": "MS",
               "gradoMassimo": null,
               "spittatura": null,
@@ -804,7 +740,7 @@
       "paese": "IT",
       "pareti": [
         {
-          "nome": "Pizzo di Sevo Monti della Laga",
+          "nome": "Pizzo di Sevo Monti della Laga - Boucle Macchie Piane-Macchie Egidio depuis Cossito",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.669444,
@@ -812,7 +748,7 @@
           "itinerari": [
             {
               "id": "IT-62:routes:routes-skialp:0026",
-              "nome": "Boucle Macchie Piane-Macchie Egidio depuis Cossito",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -828,10 +764,19 @@
                   "siteName": null
                 }
               ]
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Pizzo di Sevo Monti della Laga - Boucle Costa Lepri - Arête SW, depuis San Angelo",
+          "disciplina": "skialp",
+          "esposizione": null,
+          "lat": 42.669444,
+          "lon": 13.346667,
+          "itinerari": [
             {
               "id": "IT-62:routes:routes-skialp:0027",
-              "nome": "Boucle Costa Lepri - Arête SW, depuis San Angelo",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": null,
               "spittatura": null,
@@ -851,7 +796,7 @@
           ]
         },
         {
-          "nome": "Pizzo di Sevo Monti della Laga – Costone SW dalle Macchie Piane (via normale)",
+          "nome": "Pizzo di Sevo Monti della Laga - Costone SW dalle Macchie Piane (via normale)",
           "disciplina": "skialp",
           "esposizione": null,
           "lat": 42.669444,
@@ -872,134 +817,6 @@
                 {
                   "provider": "camptocamp",
                   "url": "https://www.camptocamp.org/routes/48407",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nome": "Monte Terminillo",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte Terminillo – Traversée Terminilluccio-Terminilletto-Terminillo-Couloir nord",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 42.474703,
-          "lon": 12.997542,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0029",
-              "nome": "Sud",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1000,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2216,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/161864",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Monte Terminillo – Canalone Nord",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 42.47281,
-          "lon": 13.004265,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0030",
-              "nome": "Nord",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 400,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2216,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/122350",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Monte Terminillo – Canalone Centrale",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 42.47281,
-          "lon": 13.004265,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0031",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 400,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2216,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/122346",
-                  "siteName": null
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "lat": null,
-      "lon": null
-    },
-    {
-      "nome": "Monte la Meta",
-      "paese": "IT",
-      "pareti": [
-        {
-          "nome": "Monte la Meta – Couloir ENE",
-          "disciplina": "skialp",
-          "esposizione": null,
-          "lat": 41.6721,
-          "lon": 13.9674,
-          "itinerari": [
-            {
-              "id": "IT-62:routes:routes-skialp:0032",
-              "nome": "Nord-est",
-              "gradoObbligatorio": null,
-              "gradoMassimo": null,
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 1000,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 2242,
-              "links": [
-                {
-                  "provider": "camptocamp",
-                  "url": "https://www.camptocamp.org/routes/50565",
                   "siteName": null
                 }
               ]

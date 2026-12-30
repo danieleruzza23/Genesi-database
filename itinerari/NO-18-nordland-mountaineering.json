@@ -14,7 +14,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-mountaineering:0001",
-              "nome": "Voie normale",
+              "nome": "Ovest",
               "gradoObbligatorio": "PD+",
               "gradoMassimo": null,
               "spittatura": null,
@@ -42,7 +42,7 @@
           "itinerari": [
             {
               "id": "NO-18:routes:routes-mountaineering:0002",
-              "nome": "Arête N",
+              "nome": "Nord",
               "gradoObbligatorio": "D",
               "gradoMassimo": null,
               "spittatura": null,
@@ -62,6 +62,118 @@
           ],
           "lat": 68.18794,
           "lon": 14.260122
+        },
+        {
+          "nome": "Couloir S",
+          "disciplina": "mountaineering",
+          "esposizione": "S",
+          "itinerari": [
+            {
+              "id": "NO-18:routes:routes-mountaineering:0003",
+              "nome": "Sud",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1080.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1085.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1882152",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 68.342583,
+          "lon": 14.803995
+        },
+        {
+          "nome": "Couloir de la Camarandine",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "NO-18:routes:routes-mountaineering:0004",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 630.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 683.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/1781824",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 68.581032,
+          "lon": 15.389142
+        },
+        {
+          "nome": "Couloir W en boucle",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "NO-18:routes:routes-mountaineering:0005",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1633.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/212049",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 68.337483,
+          "lon": 17.671685
+        },
+        {
+          "nome": "Couloir SW en boucle",
+          "disciplina": "mountaineering",
+          "esposizione": "W",
+          "itinerari": [
+            {
+              "id": "NO-18:routes:routes-mountaineering:0006",
+              "nome": "Ovest",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1470.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 1412.0,
+              "links": [
+                {
+                  "provider": "camptocamp",
+                  "url": "https://www.camptocamp.org/routes/212037",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 68.341434,
+          "lon": 17.65906
         }
       ],
       "lat": null,

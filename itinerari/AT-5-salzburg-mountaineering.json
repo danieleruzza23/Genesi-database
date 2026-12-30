@@ -8,7 +8,7 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Pfannhorn Via Normale da Saint Jakob",
+          "nome": "Pfannhorn Via Normale - Da Saint Jakob",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
@@ -50,7 +50,7 @@
           "itinerari": [
             {
               "id": "AT-5:routes:routes-mountaineering:0002",
-              "nome": "Grosses Wiesbachhorn Kaindlgrat",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -72,13 +72,13 @@
           "lon": 12.72654335
         },
         {
-          "nome": "Großes Wiesbachhorn",
+          "nome": "Großes Wiesbachhorn - Kaindlgrat",
           "disciplina": "mountaineering",
           "esposizione": "nw",
           "itinerari": [
             {
               "id": "AT-5:routes:routes-mountaineering:0003",
-              "nome": "Großes Wiesbachhorn - Kaindlgrat",
+              "nome": "Nord-ovest",
               "gradoObbligatorio": null,
               "gradoMassimo": "PD",
               "spittatura": null,
@@ -106,7 +106,7 @@
           "itinerari": [
             {
               "id": "AT-5:routes:routes-mountaineering:0004",
-              "nome": "Großes Wiesbachhorn",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "3",
               "spittatura": null,
@@ -136,13 +136,13 @@
       "paese": "AT",
       "pareti": [
         {
-          "nome": "Gosleswand da Sankt Jakob",
+          "nome": "Gosleswand - Da Sankt Jakob",
           "disciplina": "mountaineering",
           "esposizione": null,
           "itinerari": [
             {
               "id": "AT-5:routes:routes-mountaineering:0005",
-              "nome": "Gosleswand da Sankt Jakob",
+              "nome": "-",
               "gradoObbligatorio": null,
               "gradoMassimo": "F",
               "spittatura": null,
@@ -226,6 +226,78 @@
           ],
           "lat": 47.17031511,
           "lon": 12.6241197
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Böckstein",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Vorderer Geißlkopf - Wallnerrinne von Sportgastein",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-5:routes:routes-mountaineering:0008",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 1400.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 2974.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/vorderer-geisslkopf-wallnerrinne-von-sportgastein/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.0611097,
+          "lon": 13.057453
+        }
+      ],
+      "lat": null,
+      "lon": null
+    },
+    {
+      "nome": "Malta",
+      "paese": "AT",
+      "pareti": [
+        {
+          "nome": "Hochalmspitze und Gössrinne vom Könlbreinspeicher",
+          "disciplina": "mountaineering",
+          "esposizione": "n",
+          "itinerari": [
+            {
+              "id": "AT-5:routes:routes-mountaineering:0009",
+              "nome": "Nord",
+              "gradoObbligatorio": null,
+              "gradoMassimo": null,
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 2100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 3360.0,
+              "links": [
+                {
+                  "provider": "bergsteigen",
+                  "url": "https://www.bergsteigen.com/touren/skitour/hochalmspitze-und-goessrinne-vom-koenlbreinspeicher/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 47.082867,
+          "lon": 13.346377
         }
       ],
       "lat": null,

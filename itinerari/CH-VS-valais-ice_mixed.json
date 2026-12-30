@@ -30,16 +30,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.10777016,
-          "lon": 7.631041374
-        },
-        {
-          "nome": "Zinal, Val d’Anniviers",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0002",
               "nome": "Cascade de La-Lé",
@@ -60,8 +51,8 @@
               ]
             }
           ],
-          "lat": 46.10803794,
-          "lon": 7.630912628
+          "lat": 46.10777016,
+          "lon": 7.631041374
         },
         {
           "nome": "Zinal, Val d’Anniviers",
@@ -92,13 +83,13 @@
           "lon": 7.636277046
         },
         {
-          "nome": "Zinal, Val d’Anniviers- Pont (Cascade du)",
+          "nome": "Zinal, Val d’Anniviers - Pont (Cascade du)",
           "disciplina": "ice_mixed",
           "esposizione": "e",
           "itinerari": [
             {
               "id": "CH-VS:routes:routes-ice_mixed:0004",
-              "nome": "Zinal, Val d’Anniviers- Pont (Cascade du)",
+              "nome": "Zinal, Val d’Anniviers - Pont (Cascade du)",
               "gradoObbligatorio": "III",
               "gradoMassimo": "4",
               "spittatura": null,
@@ -150,16 +141,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 45.99881421452096,
-          "lon": 7.360566868696079
-        },
-        {
-          "nome": "Val de Bagnes",
-          "disciplina": "ice_mixed",
-          "esposizione": "w",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0006",
               "nome": "Cascata Lui Dzaune",
@@ -180,8 +162,8 @@
               ]
             }
           ],
-          "lat": 46.01434973152596,
-          "lon": 7.35296494049507
+          "lat": 45.99881421452096,
+          "lon": 7.360566868696079
         },
         {
           "nome": "Val de Bagnes",
@@ -206,16 +188,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.01884013,
-          "lon": 7.325134277
-        },
-        {
-          "nome": "Val de Bagnes",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0008",
               "nome": "Cascata Brucholey",
@@ -236,8 +209,8 @@
               ]
             }
           ],
-          "lat": 46.02557483,
-          "lon": 7.313718795
+          "lat": 46.01884013,
+          "lon": 7.325134277
         }
       ],
       "lat": null,
@@ -519,6 +492,101 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0021",
+              "nome": "Cascata Stillicidio",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "4",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 80.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-stillicidio-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0022",
+              "nome": "Basta (non) Bucare (Cascata)",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 40.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-ossola-basta-non-bucare/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0023",
+              "nome": "Cascata Flash di Notte",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 130.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-flash-di-notte-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0024",
+              "nome": "Vibrisse de Papouge",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 30.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/vibrisse-de-papouge/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0025",
+              "nome": "Cascata Innominata",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "3+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/innominata-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.1846493,
@@ -572,146 +640,6 @@
           "lon": 8.073716
         },
         {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0021",
-              "nome": "Cascata Stillicidio",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "4",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 80.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-stillicidio-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.1830381,
-          "lon": 8.0747842
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0022",
-              "nome": "Basta (non) Bucare (Cascata)",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 40.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-ossola-basta-non-bucare/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.1865621,
-          "lon": 8.062062843
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0023",
-              "nome": "Cascata Flash di Notte",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 130.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-flash-di-notte-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19303605,
-          "lon": 8.114641791
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0024",
-              "nome": "Vibrisse de Papouge",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 30.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/vibrisse-de-papouge/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.1846702482772,
-          "lon": 8.074889527133887
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0025",
-              "nome": "Cascata Innominata",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "3+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/innominata-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.18482221,
-          "lon": 8.073148727
-        },
-        {
           "nome": "Laggintal",
           "disciplina": "ice_mixed",
           "esposizione": "w",
@@ -762,16 +690,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.17281734,
-          "lon": 8.064222335
-        },
-        {
-          "nome": "Laggintal",
-          "disciplina": "ice_mixed",
-          "esposizione": "se",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0028",
               "nome": "Cascata Meno Dieci",
@@ -792,8 +711,8 @@
               ]
             }
           ],
-          "lat": 46.15768867,
-          "lon": 8.054008483
+          "lat": 46.17281734,
+          "lon": 8.064222335
         },
         {
           "nome": "Sempione (Paso del)",
@@ -968,16 +887,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.19729305,
-          "lon": 8.025691874
-        },
-        {
-          "nome": "Simplon Dorf",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0036",
               "nome": "Cascata Antartide",
@@ -998,8 +908,8 @@
               ]
             }
           ],
-          "lat": 46.19255992,
-          "lon": 8.017120314
+          "lat": 46.19729305,
+          "lon": 8.025691874
         },
         {
           "nome": "Simplon Dorf",
@@ -1356,16 +1266,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.18161324,
-          "lon": 8.075551986
-        },
-        {
-          "nome": "Gabi",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0049",
               "nome": "Cascata Nessi",
@@ -1386,8 +1287,8 @@
               ]
             }
           ],
-          "lat": 46.19777501,
-          "lon": 8.131513595
+          "lat": 46.18161324,
+          "lon": 8.075551986
         },
         {
           "nome": "Goulotte di Gabi",
@@ -1468,16 +1369,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.19729973,
-          "lon": 8.124990463
-        },
-        {
-          "nome": "Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0053",
               "nome": "Cascata Lochness Gully",
@@ -1496,16 +1388,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.19216052,
-          "lon": 8.110914229
-        },
-        {
-          "nome": "Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0054",
               "nome": "Couloir della Scoperta",
@@ -1526,8 +1409,8 @@
               ]
             }
           ],
-          "lat": 46.19346765,
-          "lon": 8.1097126
+          "lat": 46.19729973,
+          "lon": 8.124990463
         },
         {
           "nome": "Gole di Gondo",
@@ -1552,16 +1435,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.195874,
-          "lon": 8.138294
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0056",
               "nome": "Cascata di Gabi",
@@ -1585,16 +1459,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.1830989,
-          "lon": 8.078727722
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0057",
               "nome": "Cascata Alice",
@@ -1613,10 +1478,105 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0060",
+              "nome": "Cascata Suspiria",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-suspiria-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0062",
+              "nome": "Cascata Diabolik",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "5+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/diabolik-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0063",
+              "nome": "Cascata Titanic",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "6",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-titanic/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0064",
+              "nome": "Cascata Edelweiss Ice",
+              "gradoObbligatorio": "II",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 100.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/edelweiss-ice/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0065",
+              "nome": "Cascata Buon Compleanno",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "6+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 120.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/buon-compleanno/",
+                  "siteName": null
+                }
+              ]
             }
           ],
-          "lat": 46.195682,
-          "lon": 8.140424
+          "lat": 46.195874,
+          "lon": 8.138294
         },
         {
           "nome": "Gole di Gondo",
@@ -1638,6 +1598,25 @@
                 {
                   "provider": "gulliver",
                   "url": "https://www.gulliver.it/itinerari/elo-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0061",
+              "nome": "Cascata Oltre Suspiria",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 70.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-oltresuspiria-cascata/",
                   "siteName": null
                 }
               ]
@@ -1673,174 +1652,6 @@
           ],
           "lat": 46.19672782,
           "lon": 8.151271905
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0060",
-              "nome": "Cascata Suspiria",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-suspiria-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19735914,
-          "lon": 8.126192092
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0061",
-              "nome": "Cascata Oltre Suspiria",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 70.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-oltresuspiria-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19752244,
-          "lon": 8.126413192
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0062",
-              "nome": "Cascata Diabolik",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "5+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/diabolik-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19830969,
-          "lon": 8.122286796
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0063",
-              "nome": "Cascata Titanic",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "6",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gondo-gole-di-titanic/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19334172,
-          "lon": 8.111093546
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0064",
-              "nome": "Cascata Edelweiss Ice",
-              "gradoObbligatorio": "II",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 100.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/edelweiss-ice/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.18303947,
-          "lon": 8.079586029
-        },
-        {
-          "nome": "Gole di Gondo",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0065",
-              "nome": "Cascata Buon Compleanno",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "6+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 120.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/buon-compleanno/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.19574,
-          "lon": 8.140550000000001
         },
         {
           "nome": "Laggintal",
@@ -1949,16 +1760,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.16018894,
-          "lon": 8.119544981
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0070",
               "nome": "Cascata Mezza Cartuccia",
@@ -1977,16 +1779,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.1621627,
-          "lon": 8.1145169
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0071",
               "nome": "Cascata Atlantide",
@@ -2005,72 +1798,7 @@
                   "siteName": null
                 }
               ]
-            }
-          ],
-          "lat": 46.15914525,
-          "lon": 8.121723532
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0072",
-              "nome": "Cascata Nirvana per un Ghiacciatore",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/nirvana-per-un-ghiacciatore-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.17422199950473,
-          "lon": 8.125673510609035
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0073",
-              "nome": "Cascata Viaggio attraverso Polifemo",
-              "gradoObbligatorio": "IV",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 300.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/zwischbergental-viaggio-attraverso-polifemo-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.139138951175035,
-          "lon": 8.096777872070318
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "nw",
-          "itinerari": [
+            },
             {
               "id": "CH-VS:routes:routes-ice_mixed:0074",
               "nome": "Cascata Il Sentiero dei Kayland",
@@ -2110,8 +1838,93 @@
               ]
             }
           ],
-          "lat": 46.1666667,
-          "lon": 8.1333333
+          "lat": 46.16018894,
+          "lon": 8.119544981
+        },
+        {
+          "nome": "Zwischbergental",
+          "disciplina": "ice_mixed",
+          "esposizione": "e",
+          "itinerari": [
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0072",
+              "nome": "Cascata Nirvana per un Ghiacciatore",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/nirvana-per-un-ghiacciatore-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0073",
+              "nome": "Cascata Viaggio attraverso Polifemo",
+              "gradoObbligatorio": "IV",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 300.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/zwischbergental-viaggio-attraverso-polifemo-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0078",
+              "nome": "Cascata Gross Saloppe",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 220.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/gross-saloppe-cascata/",
+                  "siteName": null
+                }
+              ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0079",
+              "nome": "Cascata Pinocchio",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "5",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 150.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/pinocchio-cascata/",
+                  "siteName": null
+                }
+              ]
+            }
+          ],
+          "lat": 46.17422199950473,
+          "lon": 8.125673510609035
         },
         {
           "nome": "Zwischbergental",
@@ -2164,66 +1977,29 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0082",
+              "nome": "Cascata Batticuore",
+              "gradoObbligatorio": "III",
+              "gradoMassimo": "4+",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 60.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": null,
+              "links": [
+                {
+                  "provider": "gulliver",
+                  "url": "https://www.gulliver.it/itinerari/batticuore-cascata/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.15379437,
           "lon": 8.112888336
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0078",
-              "nome": "Cascata Gross Saloppe",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 220.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/gross-saloppe-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.1956389,
-          "lon": 8.1404113
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "e",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0079",
-              "nome": "Cascata Pinocchio",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "5",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 150.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/pinocchio-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.15673742,
-          "lon": 8.111901283
         },
         {
           "nome": "Zwischbergental",
@@ -2280,34 +2056,6 @@
           ],
           "lat": 46.195682,
           "lon": 8.140424
-        },
-        {
-          "nome": "Zwischbergental",
-          "disciplina": "ice_mixed",
-          "esposizione": "n",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0082",
-              "nome": "Cascata Batticuore",
-              "gradoObbligatorio": "III",
-              "gradoMassimo": "4+",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 60.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": null,
-              "links": [
-                {
-                  "provider": "gulliver",
-                  "url": "https://www.gulliver.it/itinerari/batticuore-cascata/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.15691578,
-          "lon": 8.116064071
         },
         {
           "nome": "Zwischenbergental",
@@ -2512,6 +2260,25 @@
                   "siteName": null
                 }
               ]
+            },
+            {
+              "id": "CH-VS:routes:routes-ice_mixed:0594",
+              "nome": "parete Nord-Est (con traversata per la cresta nord-ovest al Nadelhorn)",
+              "gradoObbligatorio": null,
+              "gradoMassimo": "D, max 50",
+              "spittatura": null,
+              "tiri": null,
+              "sviluppo": 700.0,
+              "lunghezzaKm": null,
+              "pendioMassimo": null,
+              "quotaMassima": 4249.0,
+              "links": [
+                {
+                  "provider": "guidodellatorre",
+                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Lenzspitze-pareteNordEst/451/",
+                  "siteName": null
+                }
+              ]
             }
           ],
           "lat": 46.1077,
@@ -2544,34 +2311,6 @@
           ],
           "lat": 46.0516,
           "lon": 7.89678
-        },
-        {
-          "nome": "Lenzspitze",
-          "disciplina": "ice_mixed",
-          "esposizione": "ne",
-          "itinerari": [
-            {
-              "id": "CH-VS:routes:routes-ice_mixed:0594",
-              "nome": "parete Nord-Est (con traversata per la cresta nord-ovest al Nadelhorn)",
-              "gradoObbligatorio": null,
-              "gradoMassimo": "D, max 50",
-              "spittatura": null,
-              "tiri": null,
-              "sviluppo": 700.0,
-              "lunghezzaKm": null,
-              "pendioMassimo": null,
-              "quotaMassima": 4249.0,
-              "links": [
-                {
-                  "provider": "guidodellatorre",
-                  "url": "https://www.scuolaguidodellatorre.it/relazioni/Lenzspitze-pareteNordEst/451/",
-                  "siteName": null
-                }
-              ]
-            }
-          ],
-          "lat": 46.1077,
-          "lon": 7.8702
         }
       ],
       "lat": null,
